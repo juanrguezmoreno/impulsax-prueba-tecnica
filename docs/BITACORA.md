@@ -76,3 +76,65 @@ incidencia del servicio de datos abiertos del 25/11/2026 y redactar
 
 No se ha hecho ningún commit ni se ha publicado el repositorio. Pendiente de
 autorización del usuario.
+
+---
+
+## 2026-12-01 — Fase 2: extracción y filtrado
+
+### Petición del usuario
+
+Aprobados los resultados de la Fase 1. Implementar un pipeline en Python que
+reutilice los ZIP ya descargados, determine la primera publicación mediante
+el historial de `DOC_CN`, deduplique, aplique un cribado amplio por CPV y
+palabras clave (incluidas lenguas cooficiales), aplique el criterio económico
+definitivo (sin IVA < 70.000 €), separe fronterizos y lotes, revise
+individualmente los candidatos tecnológicos, contraste con la fuente oficial
+y haga una búsqueda complementaria independiente en el buscador. Generar
+`candidates.json` + 4 CSV + `research/validation.md`, con pruebas y recuentos
+por etapa. Antes: comprobar/crear `CLAUDE.md`, revisar `.gitignore`, y hacer
+un primer commit local.
+
+### Acciones previas
+
+- Confirmado que no existía `CLAUDE.md` propio del proyecto (solo el del
+  directorio padre, de otro proyecto). Creado con los hallazgos reales de la
+  Fase 1, especialmente la regla `min(DOC_CN)` para la fecha de publicación.
+- Verificado `.gitignore`: `.venv`, `.playwright-mcp`, `.env`, los dos ZIP y
+  los PDF quedan excluidos (`git check-ignore` confirmado para cada uno).
+- Primer commit local `ea0b77d`: `chore: initialize project and verify
+  procurement sources`. Sin push, sin publicar.
+
+### Resultado final
+
+**11 licitaciones confirmadas** (`data/processed/licitaciones.csv`) + **1 en
+`frontera.csv`** (2 lotes genuinos) + 1 pendiente de ámbito dudoso + 553
+excluidas del día exacto con motivo. Detalle completo, metodología y
+limitaciones en `research/validation.md`.
+
+### Hallazgo más importante: bug de colisión de `ContractFolderID`
+
+La búsqueda complementaria del paso 10 (CPV 48000000 en el buscador oficial)
+encontró un expediente (`2026-065`, Gerencia Calviá 2000) que estaba en el ZIP
+con `DOC_CN=24/11/2026` genuino pero no aparecía en `candidates.json`. Causa:
+`ContractFolderID` no es globalmente único dentro de una misma fuente —
+"2026-065" lo compartían Calviá y la Autoridad Portuaria de Algeciras, y la
+clave de agregación original (solo `ContractFolderID`) fusionaba sus
+historiales de `DOC_CN`, descartando el expediente en silencio. Corregido
+usando `(ContractFolderID, órgano)` como clave (`pipeline._clave_agregacion`).
+Impacto: +178 candidatos en la ventana de interés, +62 en el día exacto, +1 en
+el resultado final. Test de regresión añadido.
+
+### Otro hallazgo: campos de importe intercambiados (plataforma gallega)
+
+Verificado contra la ficha oficial de `PcPG/2026/829652`, en gallego y
+castellano: el XML trae `TaxExclusiveAmount` con el importe **con IVA** y
+`EstimatedOverallContractAmount` con el importe **sin IVA** — al revés de lo
+habitual. Confirmado por aritmética (24.000 × 1,21 = 29.040 exacto). Corregido
+puntualmente para ese expediente; no afecta a su clasificación final, pero
+queda documentado como limitación de la fuente 1044 para esa plataforma.
+
+### Estado al cierre de la fase
+
+No se ha hecho commit de la Fase 2 todavía (pendiente de aprobación del
+usuario). No se ha hecho el análisis de pliegos ni el Excel definitivo, tal
+como se pidió explícitamente no hacer en esta fase.

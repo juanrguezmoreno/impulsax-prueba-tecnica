@@ -1,0 +1,138 @@
+{
+  "comprobacion": "Verificacion oficial (Playwright) de los candidatos dia-24 con señal de ambito e importe < 70.000 EUR, mas los casos relevantes excluidos por importe que necesitaban confirmar texto",
+  "comprobado_utc": "2026-12-01T11:56:00Z a 2026-12-01T12:02:00Z",
+  "metodo": "Navegacion de solo lectura a la ficha oficial de cada expediente (PLACSP via deeplink, o la plataforma autonomica correspondiente: contractaciopublica.cat, contratacion.euskadi.eus, contratosdegalicia.gal)",
+  "campos_contrastados": [
+    "fecha de publicacion del anuncio de licitacion",
+    "presupuesto base de licitacion sin impuestos",
+    "presupuesto con IVA (cuando la ficha lo muestra)",
+    "valor estimado",
+    "CPV oficial"
+  ],
+  "resultado_global": "13 expedientes verificados; 13/13 con fecha de publicacion 24/11/2026 confirmada; 12/13 con presupuesto sin IVA EXACTO al del XML; 1/13 (PcPG/2026/829652, Galicia) con discrepancia real explicada abajo. Tras corregir un bug de colision de ContractFolderID, se añadio una 14a verificacion (2026-065).",
+  "verificaciones": [
+    {
+      "expediente": "006_26001719",
+      "fuente": "1044",
+      "plataforma": "contractaciopublica.cat",
+      "fecha_oficial": "24/11/2026 10:02",
+      "sin_iva_oficial": 57953.8,
+      "coincide_con_xml": true
+    },
+    {
+      "expediente": "2026/CO_SSUM/0046",
+      "fuente": "1044",
+      "plataforma": "contratacion.euskadi.eus",
+      "fecha_oficial": "24/11/2026 14:25",
+      "sin_iva_oficial": 44628.09,
+      "coincide_con_xml": true
+    },
+    {
+      "expediente": "2611MS04",
+      "fuente": "1044",
+      "plataforma": "contractaciopublica.cat",
+      "fecha_oficial": "24/11/2026 10:42",
+      "sin_iva_oficial": 22000.0,
+      "coincide_con_xml": true
+    },
+    {
+      "expediente": "8004330008-2026-0011604",
+      "fuente": "1044",
+      "plataforma": "contractaciopublica.cat",
+      "fecha_oficial": "24/11/2026 13:38",
+      "sin_iva_oficial": 57600.0,
+      "coincide_con_xml": true
+    },
+    {
+      "expediente": "914787/26",
+      "fuente": "1044",
+      "plataforma": "contractaciopublica.cat",
+      "fecha_oficial": "24/11/2026 12:04",
+      "sin_iva_oficial": 32793.0,
+      "coincide_con_xml": true
+    },
+    {
+      "expediente": "CONMIX-0310/2026",
+      "fuente": "1044",
+      "plataforma": "contractaciopublica.cat",
+      "fecha_oficial": "24/11/2026 12:30",
+      "sin_iva_oficial": 28181.76,
+      "coincide_con_xml": true
+    },
+    {
+      "expediente": "PcPG/2026/829652",
+      "fuente": "1044",
+      "plataforma": "contratosdegalicia.gal",
+      "fecha_oficial": "24-11-2026 13:25 (Fecha de difusion en la Plataforma de Contratos)",
+      "coincide_con_xml": false,
+      "discrepancia": "El XML trae TaxExclusiveAmount=29040.0 y EstimatedOverallContractAmount=24000.0. La ficha oficial (comprobada en gallego Y en castellano) dice literalmente: 'Orzamento base de licitacion: 29.040,00 con IVA' y 'Valor estimado: 24.000,00 sin IVA'. Es decir, el TaxExclusiveAmount del XML es en realidad el importe CON IVA, y el EstimatedOverallContractAmount es el importe SIN IVA real. Verificacion aritmetica: 24000.00 x 1.21 = 29040.00 EXACTO.",
+      "importe_sin_iva_real": 24000.0,
+      "importe_con_iva_real": 29040.0,
+      "valor_estimado_real": 24000.0,
+      "importancia": "Limitacion de la fuente 1044 para expedientes exportados desde la plataforma de Galicia: el campo TaxExclusiveAmount no es fiable como 'presupuesto sin IVA' sin contrastar con la ficha oficial. No se detecto en los Catalanes (5 verificados, todos coincidieron) ni en los Vascos (2 verificados, coincidieron), asi que no parece un problema sistemico de toda la fuente 1044, sino especifico de como esta plataforma gallega exporta sus datos."
+    },
+    {
+      "expediente": "2026000129/SERV/HAC",
+      "fuente": "643",
+      "plataforma": "contrataciondelestado.es (PLACSP)",
+      "fecha_oficial": "24/11/2026 11:33:23 (Anuncio de Licitacion)",
+      "sin_iva_oficial": 25200.0,
+      "valor_estimado_oficial": 42000.0,
+      "coincide_con_xml": true
+    },
+    {
+      "expediente": "2026CONTRA000112",
+      "fuente": "643",
+      "plataforma": "contrataciondelestado.es (PLACSP)",
+      "fecha_oficial": "24/11/2026 14:08:55 (Anuncio de Licitacion)",
+      "sin_iva_oficial": 33600.0,
+      "coincide_con_xml": true
+    },
+    {
+      "expediente": "26/ANT/59252",
+      "fuente": "643",
+      "plataforma": "contrataciondelestado.es (PLACSP)",
+      "fecha_oficial": "24/11/2026 10:26:02 (Anuncio de Licitacion)",
+      "sin_iva_oficial": 21098.0,
+      "coincide_con_xml": true
+    },
+    {
+      "expediente": "310/26",
+      "fuente": "643",
+      "plataforma": "contrataciondelestado.es (PLACSP)",
+      "fecha_oficial": "24/11/2026 10:01:02 (Anuncio de Licitacion)",
+      "sin_iva_oficial": 23170.0,
+      "coincide_con_xml": true
+    },
+    {
+      "expediente": "LIC_000014/2026",
+      "fuente": "643",
+      "plataforma": "contrataciondelestado.es (PLACSP)",
+      "fecha_oficial": "24/11/2026 15:13:09 (Anuncio de Licitacion)",
+      "sin_iva_oficial": 15185.56,
+      "coincide_con_xml": true,
+      "cpv_oficial_completo": "30200000-Equipo y material informatico, 30213100-Ordenadores portatiles, 30213300-Ordenadores de mesa, 30230000-Equipo relacionado con la informatica, 30237400-Accesorios introduccion datos, 32420000-Equipo de red, 32522000-Equipo de telecomunicaciones, 48000000-Paquetes de software, 72268000-Servicios (de suministro de software)",
+      "nota": "El CPV oficial confirma que el objeto esta dominado por hardware (ordenadores, red, telecomunicaciones) con un componente de software incidental (48000000, 72268000). Confirma la clasificacion como pendiente/dudoso."
+    },
+    {
+      "expediente": "S-04790-2026",
+      "fuente": "643",
+      "plataforma": "contrataciondelestado.es (PLACSP)",
+      "fecha_oficial": "24/11/2026 12:14:53 (Anuncio de Licitacion)",
+      "sin_iva_oficial": 2434.3,
+      "coincide_con_xml": true,
+      "cpv_oficial_completo": "72411000-Proveedor de servicios de Internet (PSI)",
+      "nota": "El CPV oficial es UNICAMENTE el de proveedor de servicios de Internet, sin ningun codigo de seguridad/software. Esto corrigio la decision inicial de ambito (de True a False): es un servicio de conectividad a Internet con firewall incluido como caracteristica del servicio, no un proyecto de software/ciberseguridad independiente."
+    },
+    {
+      "expediente": "2026-065",
+      "fuente": "643",
+      "plataforma": "contrataciondelestado.es (PLACSP)",
+      "fecha_oficial": "24/11/2026 14:43:52 (Anuncio de Licitacion)",
+      "sin_iva_oficial": 60450.0,
+      "coincide_con_xml": true,
+      "nota": "Encontrado tras corregir el bug de colision de ContractFolderID (ver pipeline._clave_agregacion). El codigo 2026-065 lo comparten Gerencia Calvia 2000 y la Autoridad Portuaria de Algeciras en la fuente 643; antes de la correccion, fusionar sus historiales de DOC_CN hacia que este expediente desapareciera por completo de candidates.json."
+    }
+  ],
+  "limitacion": "No se verificaron oficialmente los 17 candidatos dia-24 que ya estaban excluidos por importe (>=70.000 EUR) con ambito confirmado automaticamente de forma clara, salvo para confirmar que el texto del titulo/objeto sostiene la decision de ambito (lectura directa del XML, sin necesidad de contrastar fecha/importe porque el importe ya los excluye de forma inequivoca)."
+}

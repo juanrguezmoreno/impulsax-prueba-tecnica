@@ -36,19 +36,23 @@ secrets.json
 credentials.json
 
 # ---------------------------------------------------------------------------
-# Datos descargados y resultados generados
-# Son reproducibles ejecutando src/fetch_sources.py; el ZIP de la fuente 643
-# pesa ~183 MiB, así que no entra en git.
-# ---------------------------------------------------------------------------
+# Datos brutos descargados: SÍ se ignoran (reproducibles con
+# src/fetch_sources.py; el ZIP de la fuente 643 pesa ~183 MiB).
+# data/documents/ (PCAP/PPT descargados) es igual de pesado y reproducible.
 # Se ignora el CONTENIDO, no la carpeta: con "data/raw/" git no desciende al
 # directorio y el .gitkeep de dentro no se puede recuperar con una negacion.
+# ---------------------------------------------------------------------------
 data/raw/*
-data/processed/*
 data/documents/*
-output/*
 *.zip
 *.pdf
 *.part
+
+# ---------------------------------------------------------------------------
+# data/processed/ y output/ SÍ se versionan: son los entregables de cada
+# fase (candidates.json, licitaciones.csv, frontera.csv, excluidos.csv,
+# pendientes.csv...), no datos brutos reproducibles de gran tamaño.
+# ---------------------------------------------------------------------------
 
 # ---------------------------------------------------------------------------
 # Excepciones: la EVIDENCIA de las comprobaciones sí se versiona

@@ -28,16 +28,38 @@ CPV_DESTACADOS = {
     "73000000": "servicios de investigacion y desarrollo",
 }
 
+# El apostrofo catalan (l'aplicacio) se trata como separador, no como parte
+# de la palabra, asi que las claves se escriben sin el.
+# Cobertura razonada en castellano y en las tres lenguas cooficiales con mas
+# peso en la contratacion autonomica (catalan/valenciano, gallego, euskera), ya
+# que los organos de esas comunidades publican habitualmente en su lengua
+# propia. No es exhaustiva: un fallo aqui no descarta nada en silencio, solo
+# evita que ese expediente entre en el cribado automatico amplio (ver
+# motivos_ambito) y hay que confiar en el CPV o en la revision manual.
 KEYWORDS = re.compile(
-    r"intelig\w*\s+artificial|\bi\.?a\.?\b|\bai\b|machine\s+learning|"
-    r"aprendizaje\s+autom\w+|deep\s+learning|red\w*\s+neuronal\w*|"
-    r"\bllm\b|modelo\s+de\s+lenguaje|chatbot|algoritm\w+|vision\s+artificial|"
-    r"\bweb\b|sitio\s+web|p[aà]gina\s+web|portal\s+web|\bportal\b|"
-    r"\bsoftware\b|aplicaci[oó]\w*|aplicatiu\w*|aplicaci[óo]n\s+m[oó]vil|\bapp\b|"
-    r"desarrollo\s+(de\s+)?(software|aplicac|web)|desenvolupament|"
-    r"program\w+\s+inform[aà]tic\w+|inform[aà]tic\w+|digitalizaci\w+|"
-    r"\bapi\b|\bcloud\b|\berp\b|\bcrm\b|\bsaas\b|plataforma\s+digital|"
-    r"sede\s+electr[oó]nica|administraci[oó]n\s+electr[oó]nica|cibersegur\w+",
+    r"intelig\w*\s+artificial|intel\W?lig[eè]nci\w*\s+artificial|"  # es / ca
+    r"intelixenci\w*\s+artificial|adimen\s+artifizial\w*|"  # gl / eu
+    r"\bi\.?a\.?\b|\bai\b|machine\s+learning|"
+    r"aprendizaje\s+autom\w+|aprenentatge\s+autom\w+|"  # es / ca
+    r"aprendizaxe\s+autom\w+|ikaskuntza\s+automatik\w*|"  # gl / eu
+    r"deep\s+learning|red\w*\s+neuronal\w*|xarxa\w*\s+neuronal\w*|"  # es / ca
+    r"rede\s+neuronal\w*|sare\s+neuronal\w*|"  # gl / eu
+    r"\bllm\b|modelo\s+de\s+lenguaje|chatbot|algoritm\w+|"
+    r"vision\s+artificial|visi[oó]\w*\s+artificial|ikusmen\s+artifizial\w*|"
+    r"\bweb\b|sitio\s+web|p[aà]gina\s+web|p[aà]xina\s+web|webgune\w*|"  # es/ca / gl / eu
+    r"portal\s+web|\bportal\b|"
+    r"\bsoftware\b|programari\w*|informatika\w*|"  # es/en / ca / eu
+    r"aplicaci[oó]\w*|aplicatiu\w*|aplicaci\w*\s+m[oó]vil|\bapp\b|"
+    r"desarrollo\s+(de\s+)?(software|aplicac|web)|desenvolupament\w*|"  # es / ca
+    r"desenvolvemento\w*|garapen\w*|"  # gl / eu
+    r"program\w+\s+inform[aà]tic\w+|inform[aà]tic\w+|"
+    r"digitalizaci[oó]\w*|digitalitzaci[oó]\w*|digitalizazio\w*|"  # es / ca / eu
+    r"\bapi\b|\bcloud\b|n[uú]vol\s+inform[aà]tic\w*|"  # es/en / ca
+    r"\berp\b|\bcrm\b|\bsaas\b|plataforma\s+digital|"
+    r"seu\s+electr[oò]nica|"  # ca
+    r"sede\s+electr[oó]nica|egoitza\s+elektroniko\w*|"  # es/gl / eu
+    r"administraci[oó]\w*\s+electr[oó]nica|"  # es / ca (ambas en -ó)
+    r"cibersegur\w+|ciberseguretat\w*|zibersegurtasun\w*",  # es / ca / eu
     re.IGNORECASE,
 )
 
