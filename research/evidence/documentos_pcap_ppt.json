@@ -1,0 +1,42 @@
+{
+  "comprobacion": "Accesibilidad real de los documentos PCAP y PPT referenciados en el XML",
+  "comprobado_utc": "2026-12-01T11:07:00Z",
+  "metodo": "GET con curl y User-Agent de navegador; no se guardo el fichero, solo se midio la respuesta",
+  "hallazgo_principal": "Las dos fuentes referencian los documentos de forma DISTINTA y eso condiciona la fase de extraccion documental.",
+  "casos": [
+    {
+      "fuente": "1044 (plataformas agregadas)",
+      "patron_de_uri": "dominio propio de la plataforma autonomica",
+      "ejemplo_uri": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/1.-ppt_seguridad-intg.pdf",
+      "document_hash_presente": false,
+      "http_code": 200,
+      "content_type": "application/pdf",
+      "bytes": 737568,
+      "time_total_s": 0.32
+    },
+    {
+      "fuente": "643 (perfiles del contratante, PLACSP)",
+      "patron_de_uri": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=...&DocumentIdParam=...",
+      "ejemplo_id": "PCAP SC 71 2026.pdf",
+      "document_hash_presente": true,
+      "document_hash_ejemplo": "yWngaDIpVpSpbG/xkSUXvcawUFM=",
+      "http_code": 200,
+      "content_type": "application/pdf",
+      "content_disposition": "inline;filename=DOC20261008142815PCAP SC 71 2026.pdf",
+      "bytes": 423930,
+      "time_total_s": 3.64
+    }
+  ],
+  "implicaciones": [
+    "La descarga documental debe aceptar multiples dominios, no solo contrataciondelestado.es.",
+    "La verificacion por DocumentHash solo es posible en la fuente 643; en 1044 hay que conformarse con el SHA-256 propio del fichero descargado.",
+    "El parametro DocumentIdParam contiene '/' y '+' sin codificar: hay que pasar la URI tal cual viene en el XML, sin re-normalizar, o el servlet falla.",
+    "El servlet de PLACSP devuelve el nombre real en Content-Disposition, util para nombrar el fichero local.",
+    "La descarga desde el servlet de PLACSP es ~11x mas lenta que desde la plataforma autonomica (3,64 s vs 0,32 s): hay que limitar la concurrencia y espaciar las peticiones."
+  ],
+  "limitacion_de_cobertura": {
+    "fuente_1044_entries_con_PCAP_pct": 74.2,
+    "fuente_1044_entries_con_PPT_pct": 72.9,
+    "nota": "Aproximadamente 1 de cada 4 entries no referencia PCAP y algo mas de 1 de cada 4 no referencia PPT. Para esos expedientes habra que acudir a la ficha oficial del expediente, no se pueden descartar."
+  }
+}

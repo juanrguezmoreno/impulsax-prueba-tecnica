@@ -1,0 +1,794 @@
+{
+  "fuente": "1044",
+  "zip": "PlataformasAgregadasSinMenores_202611.zip",
+  "inspeccionado_utc": "2026-12-01T11:16:05Z",
+  "duracion_inspeccion_s": 8.4,
+  "ficheros_en_zip": 52,
+  "ficheros": [
+    {
+      "nombre": "PlataformasAgregadasSinMenores.atom",
+      "bytes_comprimido": 217460,
+      "bytes_original": 4109400,
+      "fecha_en_zip": "2026-12-01T06:00:58",
+      "entries": 396
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261103_030105.atom",
+      "bytes_comprimido": 257187,
+      "bytes_original": 4776751,
+      "fecha_en_zip": "2026-11-05T06:01:08",
+      "entries": 487
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261103_030105_1.atom",
+      "bytes_comprimido": 260452,
+      "bytes_original": 5255149,
+      "fecha_en_zip": "2026-11-04T06:00:56",
+      "entries": 430
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261104_030039.atom",
+      "bytes_comprimido": 276251,
+      "bytes_original": 5157690,
+      "fecha_en_zip": "2026-11-06T06:01:10",
+      "entries": 489
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261104_030039_1.atom",
+      "bytes_comprimido": 258076,
+      "bytes_original": 4838801,
+      "fecha_en_zip": "2026-11-05T06:01:08",
+      "entries": 450
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261105_030040.atom",
+      "bytes_comprimido": 279963,
+      "bytes_original": 5925052,
+      "fecha_en_zip": "2026-11-06T06:01:12",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261105_030040_1.atom",
+      "bytes_comprimido": 290891,
+      "bytes_original": 5582715,
+      "fecha_en_zip": "2026-11-06T06:01:12",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261105_030040_2.atom",
+      "bytes_comprimido": 248863,
+      "bytes_original": 5284733,
+      "fecha_en_zip": "2026-11-06T06:01:12",
+      "entries": 437
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261106_030103.atom",
+      "bytes_comprimido": 264898,
+      "bytes_original": 5124814,
+      "fecha_en_zip": "2026-11-07T06:01:02",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261106_030103_1.atom",
+      "bytes_comprimido": 239680,
+      "bytes_original": 4059521,
+      "fecha_en_zip": "2026-11-06T06:01:12",
+      "entries": 420
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261107_030037.atom",
+      "bytes_comprimido": 290933,
+      "bytes_original": 6034043,
+      "fecha_en_zip": "2026-11-11T06:00:56",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261107_030037_1.atom",
+      "bytes_comprimido": 296459,
+      "bytes_original": 5596260,
+      "fecha_en_zip": "2026-11-07T06:01:04",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261107_030037_2.atom",
+      "bytes_comprimido": 292239,
+      "bytes_original": 6103718,
+      "fecha_en_zip": "2026-11-07T06:01:04",
+      "entries": 498
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261110_030036.atom",
+      "bytes_comprimido": 265631,
+      "bytes_original": 4958848,
+      "fecha_en_zip": "2026-11-12T06:01:02",
+      "entries": 499
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261110_030036_1.atom",
+      "bytes_comprimido": 198826,
+      "bytes_original": 3473535,
+      "fecha_en_zip": "2026-11-11T06:00:56",
+      "entries": 361
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261111_030044.atom",
+      "bytes_comprimido": 297823,
+      "bytes_original": 6125594,
+      "fecha_en_zip": "2026-11-12T06:01:02",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261111_030044_1.atom",
+      "bytes_comprimido": 279525,
+      "bytes_original": 5282035,
+      "fecha_en_zip": "2026-11-12T06:01:02",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261111_030044_2.atom",
+      "bytes_comprimido": 233152,
+      "bytes_original": 4726270,
+      "fecha_en_zip": "2026-11-12T06:01:02",
+      "entries": 403
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261112_030032.atom",
+      "bytes_comprimido": 278692,
+      "bytes_original": 5399393,
+      "fecha_en_zip": "2026-11-14T06:01:00",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261112_030032_1.atom",
+      "bytes_comprimido": 268251,
+      "bytes_original": 5335154,
+      "fecha_en_zip": "2026-11-12T06:01:04",
+      "entries": 447
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261113_030042.atom",
+      "bytes_comprimido": 272149,
+      "bytes_original": 5296603,
+      "fecha_en_zip": "2026-11-14T06:01:00",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261113_030042_1.atom",
+      "bytes_comprimido": 247475,
+      "bytes_original": 4573448,
+      "fecha_en_zip": "2026-11-14T06:01:00",
+      "entries": 409
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261114_030035.atom",
+      "bytes_comprimido": 302918,
+      "bytes_original": 5795915,
+      "fecha_en_zip": "2026-11-15T06:00:42",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261114_030035_1.atom",
+      "bytes_comprimido": 267408,
+      "bytes_original": 5172561,
+      "fecha_en_zip": "2026-11-14T06:01:02",
+      "entries": 485
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261115_030027.atom",
+      "bytes_comprimido": 288778,
+      "bytes_original": 5750380,
+      "fecha_en_zip": "2026-11-18T06:01:12",
+      "entries": 498
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261117_023200.atom",
+      "bytes_comprimido": 268431,
+      "bytes_original": 4835415,
+      "fecha_en_zip": "2026-11-18T06:01:12",
+      "entries": 499
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261117_023200_1.atom",
+      "bytes_comprimido": 221505,
+      "bytes_original": 4552553,
+      "fecha_en_zip": "2026-11-18T06:01:12",
+      "entries": 330
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261118_030037.atom",
+      "bytes_comprimido": 302943,
+      "bytes_original": 6027725,
+      "fecha_en_zip": "2026-11-20T06:01:08",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261118_030037_1.atom",
+      "bytes_comprimido": 307880,
+      "bytes_original": 6536000,
+      "fecha_en_zip": "2026-11-18T06:01:14",
+      "entries": 499
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261118_030037_2.atom",
+      "bytes_comprimido": 252470,
+      "bytes_original": 5227187,
+      "fecha_en_zip": "2026-11-18T06:01:14",
+      "entries": 430
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261120_030048.atom",
+      "bytes_comprimido": 299569,
+      "bytes_original": 5581540,
+      "fecha_en_zip": "2026-11-21T06:01:02",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261120_030048_1.atom",
+      "bytes_comprimido": 282193,
+      "bytes_original": 5931980,
+      "fecha_en_zip": "2026-11-20T06:01:08",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261120_030048_2.atom",
+      "bytes_comprimido": 277460,
+      "bytes_original": 5345059,
+      "fecha_en_zip": "2026-11-20T06:01:08",
+      "entries": 498
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261120_030048_3.atom",
+      "bytes_comprimido": 285029,
+      "bytes_original": 5743228,
+      "fecha_en_zip": "2026-11-20T06:01:08",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261120_030048_4.atom",
+      "bytes_comprimido": 237073,
+      "bytes_original": 5102251,
+      "fecha_en_zip": "2026-11-20T06:01:10",
+      "entries": 415
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261121_030041.atom",
+      "bytes_comprimido": 301471,
+      "bytes_original": 5973639,
+      "fecha_en_zip": "2026-11-24T06:00:58",
+      "entries": 499
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261121_030041_1.atom",
+      "bytes_comprimido": 274141,
+      "bytes_original": 5435172,
+      "fecha_en_zip": "2026-11-21T06:01:02",
+      "entries": 428
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261123_030030.atom",
+      "bytes_comprimido": 266789,
+      "bytes_original": 5495323,
+      "fecha_en_zip": "2026-11-24T06:00:58",
+      "entries": 421
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261124_030042.atom",
+      "bytes_comprimido": 294243,
+      "bytes_original": 5792742,
+      "fecha_en_zip": "2026-11-27T06:01:26",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261124_030042_1.atom",
+      "bytes_comprimido": 244473,
+      "bytes_original": 4436071,
+      "fecha_en_zip": "2026-11-24T06:00:58",
+      "entries": 420
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261126_030048.atom",
+      "bytes_comprimido": 296068,
+      "bytes_original": 5977891,
+      "fecha_en_zip": "2026-11-27T06:01:26",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261126_030048_1.atom",
+      "bytes_comprimido": 293324,
+      "bytes_original": 5544609,
+      "fecha_en_zip": "2026-11-27T06:01:28",
+      "entries": 489
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261126_030048_2.atom",
+      "bytes_comprimido": 253655,
+      "bytes_original": 4897649,
+      "fecha_en_zip": "2026-11-27T06:01:28",
+      "entries": 443
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261126_030048_3.atom",
+      "bytes_comprimido": 271508,
+      "bytes_original": 5165915,
+      "fecha_en_zip": "2026-11-27T06:01:28",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261126_030048_4.atom",
+      "bytes_comprimido": 233687,
+      "bytes_original": 4502664,
+      "fecha_en_zip": "2026-11-27T06:01:28",
+      "entries": 399
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261127_030046.atom",
+      "bytes_comprimido": 278730,
+      "bytes_original": 5441252,
+      "fecha_en_zip": "2026-11-28T06:01:00",
+      "entries": 499
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261127_030046_1.atom",
+      "bytes_comprimido": 237428,
+      "bytes_original": 4246963,
+      "fecha_en_zip": "2026-11-27T06:01:28",
+      "entries": 428
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261128_030105.atom",
+      "bytes_comprimido": 291847,
+      "bytes_original": 5861294,
+      "fecha_en_zip": "2026-12-01T06:00:58",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261128_030105_1.atom",
+      "bytes_comprimido": 300331,
+      "bytes_original": 6004958,
+      "fecha_en_zip": "2026-11-28T06:01:00",
+      "entries": 500
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261128_030105_2.atom",
+      "bytes_comprimido": 295762,
+      "bytes_original": 5932337,
+      "fecha_en_zip": "2026-11-28T06:01:00",
+      "entries": 497
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261201_030043.atom",
+      "bytes_comprimido": 296345,
+      "bytes_original": 6033699,
+      "fecha_en_zip": "2026-12-01T06:00:58",
+      "entries": 499
+    },
+    {
+      "nombre": "PlataformasAgregadasSinMenores_20261201_030043_1.atom",
+      "bytes_comprimido": 198991,
+      "bytes_original": 3867726,
+      "fecha_en_zip": "2026-12-01T06:00:58",
+      "entries": 343
+    }
+  ],
+  "namespaces_declarados": {
+    "(default)": "http://www.w3.org/2005/Atom",
+    "cbc": "urn:dgpe:names:draft:codice:schema:xsd:CommonBasicComponents-2",
+    "cac": "urn:dgpe:names:draft:codice:schema:xsd:CommonAggregateComponents-2",
+    "cac-place-ext": "urn:dgpe:names:draft:codice-place-ext:schema:xsd:CommonAggregateComponents-2",
+    "cbc-place-ext": "urn:dgpe:names:draft:codice-place-ext:schema:xsd:CommonBasicComponents-2",
+    "at": "http://purl.org/atompub/tombstones/1.0",
+    "ns7": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2"
+  },
+  "total_entries": 24245,
+  "deleted_entries": 1740,
+  "expedientes_distintos_con_DOC_CN": 13151,
+  "atom_updated_min": "2026-10-30T15:11:30.985+01:00",
+  "atom_updated_max": "2026-12-01T02:00:04.334+01:00",
+  "tipos_de_anuncio_NoticeTypeCode": {
+    "DOC_CN": 47242,
+    "DOC_CAN_ADJ": 18760,
+    "DOC_FORM": 14432,
+    "DOC_MOD": 1417,
+    "DOC_PIN": 392,
+    "DESISTIMIENTO": 120,
+    "ANUL_CN": 31,
+    "ANUL_CAN_ADJ": 24,
+    "RENUNCIA": 14,
+    "ANUL_FORM": 5,
+    "ANUL_PIN": 3
+  },
+  "estados_ContractFolderStatusCode": {
+    "EV": 8218,
+    "RES": 5871,
+    "PUB": 5288,
+    "ADJ": 4743,
+    "PRE": 78,
+    "ANUL": 47
+  },
+  "cobertura_de_campos": {
+    "con_ValidNoticeInfo": {
+      "entries": 24245,
+      "pct": 100.0
+    },
+    "con_BudgetAmount": {
+      "entries": 24245,
+      "pct": 100.0
+    },
+    "con_CPV": {
+      "entries": 24245,
+      "pct": 100.0
+    },
+    "con_ProcurementProject_Name": {
+      "entries": 24245,
+      "pct": 100.0
+    },
+    "con_ContractFolderID": {
+      "entries": 24229,
+      "pct": 99.93
+    },
+    "con_TaxExclusiveAmount": {
+      "entries": 24214,
+      "pct": 99.87
+    },
+    "con_EstimatedOverallContractAmount": {
+      "entries": 24148,
+      "pct": 99.6
+    },
+    "con_TenderSubmissionDeadlinePeriod": {
+      "entries": 22001,
+      "pct": 90.74
+    },
+    "con_DurationMeasure": {
+      "entries": 20793,
+      "pct": 85.76
+    },
+    "con_LegalDocumentReference_PCAP": {
+      "entries": 17990,
+      "pct": 74.2
+    },
+    "con_TechnicalDocumentReference_PPT": {
+      "entries": 17674,
+      "pct": 72.9
+    },
+    "con_ProcurementProjectLot": {
+      "entries": 5898,
+      "pct": 24.33
+    },
+    "con_TotalAmount": {
+      "entries": 0,
+      "pct": 0.0
+    },
+    "con_ProcurementProject_Description": {
+      "entries": 0,
+      "pct": 0.0
+    },
+    "con_AdditionalDocumentReference": {
+      "entries": 0,
+      "pct": 0.0
+    },
+    "con_ContractExtension": {
+      "entries": 0,
+      "pct": 0.0
+    },
+    "con_AwardingCriteria": {
+      "entries": 0,
+      "pct": 0.0
+    },
+    "con_TenderRecipientParty": {
+      "entries": 0,
+      "pct": 0.0
+    },
+    "sin_ContractFolderStatus": {
+      "entries": 0,
+      "pct": 0.0
+    }
+  },
+  "unidades_de_duracion": {
+    "MON": 11488,
+    "ANN": 7158,
+    "DAY": 2147
+  },
+  "cpv_top30": {
+    "33100000": 528,
+    "79710000": 387,
+    "71000000": 377,
+    "33140000": 371,
+    "45000000": 365,
+    "79714000": 357,
+    "48000000": 352,
+    "90919300": 263,
+    "50610000": 260,
+    "72000000": 250,
+    "90911200": 249,
+    "33600000": 237,
+    "33696500": 212,
+    "71242000": 204,
+    "71240000": 198,
+    "50000000": 194,
+    "79711000": 175,
+    "79952000": 166,
+    "45200000": 166,
+    "92000000": 165,
+    "45233222": 162,
+    "71356200": 161,
+    "79341000": 160,
+    "33141000": 160,
+    "79340000": 159,
+    "90910000": 158,
+    "71317210": 155,
+    "72267100": 153,
+    "45233140": 149,
+    "72267000": 147
+  },
+  "cpv_por_division": {
+    "45": 5937,
+    "79": 3942,
+    "33": 3257,
+    "71": 3088,
+    "50": 2334,
+    "72": 2156,
+    "90": 1971,
+    "39": 1162,
+    "85": 1098,
+    "92": 971,
+    "34": 962,
+    "48": 866,
+    "30": 752,
+    "31": 656,
+    "44": 624,
+    "80": 616,
+    "42": 553,
+    "77": 547,
+    "66": 526,
+    "38": 486,
+    "32": 486,
+    "55": 483,
+    "98": 481,
+    "60": 454,
+    "18": 417,
+    "09": 367,
+    "15": 298,
+    "24": 283,
+    "64": 275,
+    "35": 243,
+    "51": 223,
+    "37": 218,
+    "73": 197,
+    "63": 167,
+    "03": 156,
+    "22": 124,
+    "70": 90,
+    "75": 85,
+    "43": 81,
+    "65": 46,
+    "14": 43,
+    "19": 38,
+    "16": 32,
+    "41": 8,
+    "76": 2
+  },
+  "analisis_huecos_publicacion_inicial": {
+    "metrica": "expedientes cuya PRIMERA publicacion DOC_CN cae ese dia",
+    "serie_diaria": {
+      "2026-11-01": 8,
+      "2026-11-02": 128,
+      "2026-11-03": 170,
+      "2026-11-04": 186,
+      "2026-11-05": 196,
+      "2026-11-06": 209,
+      "2026-11-07": 5,
+      "2026-11-08": 2,
+      "2026-11-09": 148,
+      "2026-11-10": 179,
+      "2026-11-11": 135,
+      "2026-11-12": 155,
+      "2026-11-13": 130,
+      "2026-11-14": 7,
+      "2026-11-15": 3,
+      "2026-11-16": 156,
+      "2026-11-17": 181,
+      "2026-11-18": 162,
+      "2026-11-19": 163,
+      "2026-11-20": 194,
+      "2026-11-21": 4,
+      "2026-11-22": 4,
+      "2026-11-23": 146,
+      "2026-11-24": 147,
+      "2026-11-25": 136,
+      "2026-11-26": 152,
+      "2026-11-27": 159,
+      "2026-11-29": 17,
+      "2026-11-30": 115
+    },
+    "serie_diaria_bloques_anuncio_DOC_CN": {
+      "2026-11-01": 22,
+      "2026-11-02": 745,
+      "2026-11-03": 1138,
+      "2026-11-04": 1062,
+      "2026-11-05": 931,
+      "2026-11-06": 1123,
+      "2026-11-07": 63,
+      "2026-11-08": 12,
+      "2026-11-09": 729,
+      "2026-11-10": 907,
+      "2026-11-11": 535,
+      "2026-11-12": 763,
+      "2026-11-13": 347,
+      "2026-11-14": 174,
+      "2026-11-15": 6,
+      "2026-11-16": 733,
+      "2026-11-17": 776,
+      "2026-11-18": 616,
+      "2026-11-19": 650,
+      "2026-11-20": 666,
+      "2026-11-21": 22,
+      "2026-11-22": 12,
+      "2026-11-23": 525,
+      "2026-11-24": 473,
+      "2026-11-25": 422,
+      "2026-11-26": 422,
+      "2026-11-27": 395,
+      "2026-11-28": 17,
+      "2026-11-29": 27,
+      "2026-11-30": 330
+    },
+    "mediana_dias_laborables": 156,
+    "umbral_anomalia_50pct": 78.0,
+    "dias_laborables_sin_ninguna_publicacion": [],
+    "dias_laborables_por_debajo_del_umbral": {},
+    "dia_objetivo": "2026-11-24",
+    "conteo_dia_objetivo": 147,
+    "conteo_ventana": {
+      "2026-11-23": 146,
+      "2026-11-24": 147,
+      "2026-11-25": 136
+    },
+    "diagnostico": "sin anomalia medible en el dia objetivo"
+  },
+  "analisis_generacion_diaria": {
+    "dias_con_generacion": [
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-12-01"
+    ],
+    "num_dias_con_generacion": 21,
+    "dias_laborables_SIN_generacion": [
+      "2026-11-02",
+      "2026-11-09",
+      "2026-11-16",
+      "2026-11-19",
+      "2026-11-25",
+      "2026-11-30"
+    ],
+    "dias_fin_de_semana_sin_generacion": [
+      "2026-11-01",
+      "2026-11-08",
+      "2026-11-22",
+      "2026-11-29"
+    ],
+    "ficheros_por_dia": {
+      "2026-11-03": [
+        "030105",
+        "030105"
+      ],
+      "2026-11-04": [
+        "030039",
+        "030039"
+      ],
+      "2026-11-05": [
+        "030040",
+        "030040",
+        "030040"
+      ],
+      "2026-11-06": [
+        "030103",
+        "030103"
+      ],
+      "2026-11-07": [
+        "030037",
+        "030037",
+        "030037"
+      ],
+      "2026-11-10": [
+        "030036",
+        "030036"
+      ],
+      "2026-11-11": [
+        "030044",
+        "030044",
+        "030044"
+      ],
+      "2026-11-12": [
+        "030032",
+        "030032"
+      ],
+      "2026-11-13": [
+        "030042",
+        "030042"
+      ],
+      "2026-11-14": [
+        "030035",
+        "030035"
+      ],
+      "2026-11-15": [
+        "030027"
+      ],
+      "2026-11-17": [
+        "023200",
+        "023200"
+      ],
+      "2026-11-18": [
+        "030037",
+        "030037",
+        "030037"
+      ],
+      "2026-11-20": [
+        "030048",
+        "030048",
+        "030048",
+        "030048",
+        "030048"
+      ],
+      "2026-11-21": [
+        "030041",
+        "030041"
+      ],
+      "2026-11-23": [
+        "030030"
+      ],
+      "2026-11-24": [
+        "030042",
+        "030042"
+      ],
+      "2026-11-26": [
+        "030048",
+        "030048",
+        "030048",
+        "030048",
+        "030048"
+      ],
+      "2026-11-27": [
+        "030046",
+        "030046"
+      ],
+      "2026-11-28": [
+        "030105",
+        "030105",
+        "030105"
+      ],
+      "2026-12-01": [
+        "030043",
+        "030043"
+      ]
+    },
+    "falta_el_dia_siguiente_al_objetivo": true,
+    "nota": "Las publicaciones del 24/11 se sindican en el snapshot generado el 25/11. Si ese snapshot falta, hay que comprobar si el siguiente snapshot generado recupera esas publicaciones."
+  },
+  "clasificacion_ventana": {
+    "publicacion_inicial_dia_objetivo": 147,
+    "publicacion_inicial_en_ventana": 282,
+    "republicacion_inicial_anterior": 427
+  },
+  "muestras_guardadas": [
+    "lotes",
+    "pcap_ppt"
+  ]
+}

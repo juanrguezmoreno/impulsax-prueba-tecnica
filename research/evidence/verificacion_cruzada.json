@@ -1,0 +1,64 @@
+{
+  "comprobacion": "Validacion de los datos del XML contra la ficha oficial de cada expediente",
+  "comprobado_utc": "2026-12-01T11:26:00Z",
+  "herramienta": "Playwright MCP (navegacion solo lectura)",
+  "proposito": "Comprobar que la regla de publicacion inicial (minimo IssueDate de los bloques DOC_CN) coincide con la fecha que declara la fuente oficial, y que los importes del XML son los de la ficha.",
+  "casos": [
+    {
+      "caso": "A - plataforma autonomica (fuente 1044). Detecta la trampa de la re-publicacion.",
+      "expediente": "1223/2026",
+      "organo": "Ayuntamiento de Galdakao",
+      "ficha_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso765570/es_doc/index.html",
+      "lo_que_dice_el_xml": {
+        "atom_updated": "2026-11-24T15:11:48.163+01:00",
+        "bloques_DOC_CN_en_el_snapshot_del_21_11": ["2026-11-20"],
+        "bloques_DOC_CN_en_el_snapshot_del_26_11": ["2026-11-20", "2026-11-24"],
+        "minimo_DOC_CN": "2026-11-20",
+        "TaxExclusiveAmount": 33057.85,
+        "TotalAmount": null,
+        "EstimatedOverallContractAmount": 132231.4
+      },
+      "lo_que_dice_la_ficha_oficial": {
+        "Fecha de la primera publicacion": "20/11/2026 12:20",
+        "Fecha de la ultima publicacion": "24/11/2026 14:21",
+        "Presupuesto del contrato sin IVA": "33.057,85",
+        "Estado de la tramitacion": "Abierto / Plazo de presentacion"
+      },
+      "veredicto": "COINCIDE. El minimo de los DOC_CN (2026-11-20) es exactamente la 'Fecha de la primera publicacion' oficial. Tomar cualquier DOC_CN habria dado 2026-11-24 y habria contado este expediente como publicado el dia objetivo, que es FALSO.",
+      "clasificacion_resultante": "republicacion_inicial_anterior"
+    },
+    {
+      "caso": "B - perfil del contratante en PLACSP (fuente 643). Confirma un positivo real.",
+      "expediente": "PAS 05 - 2026",
+      "organo": "Secretaria General Eixo Atlantico do Noroeste Peninsular",
+      "ficha_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vp87d%2B1PPE0wYTJJ03sHog%3D%3D",
+      "lo_que_dice_el_xml": {
+        "minimo_DOC_CN": "2026-11-24",
+        "TaxExclusiveAmount": 60000.0,
+        "TotalAmount": 72600.0,
+        "EstimatedOverallContractAmount": 72600.0,
+        "TenderSubmissionDeadlinePeriod": {"EndDate": "2026-12-09", "EndTime": "23:59:00"},
+        "CPV": ["73200000", "79311000"]
+      },
+      "lo_que_dice_la_ficha_oficial": {
+        "Anuncios y Documentos - Publicacion en plataforma": "24/11/2026 11:42:19  Anuncio de Licitacion",
+        "Publicacion del Pliego": "24/11/2026 11:43:00",
+        "Presupuesto base de licitacion sin impuestos": "60.000,00 Euros",
+        "Valor estimado del contrato": "72.600,00 Euros",
+        "Codigo CPV": "73200000-Servicios de consultoria en investigacion y desarrollo., 79311000-Servicios de estudios.",
+        "Fecha fin de presentacion de oferta": "09/12/2026 23:59",
+        "Estado de la Licitacion": "Publicada",
+        "Procedimiento de contratacion": "Abierto simplificado"
+      },
+      "veredicto": "COINCIDE en los cuatro campos comprobables: fecha de publicacion del Anuncio de Licitacion, presupuesto sin impuestos, valor estimado y fecha limite de presentacion.",
+      "clasificacion_resultante": "publicacion_inicial_dia_objetivo",
+      "observacion_de_ambito": "Es un falso positivo de ambito tecnologico: entro por la division CPV 73 pero el objeto es 'asistencia tecnica y asesoramiento en sostenibilidad urbana', no desarrollo web, software ni IA. Justifica la revision manual de los candidatos por CPV."
+    }
+  ],
+  "semantica_de_TotalAmount_confirmada_por_aritmetica": {
+    "pregunta": "TotalAmount es el presupuesto base CON IVA o el valor estimado?",
+    "evidencia": "Registro real del Ayuntamiento de Xirivella (expediente 3038056Y): TaxExclusiveAmount = 10029.15, TotalAmount = 12135.27, EstimatedOverallContractAmount = 10029.15. 10029.15 x 1.21 = 12135.27 exacto.",
+    "conclusion": "TotalAmount = presupuesto base de licitacion CON IVA (21%). EstimatedOverallContractAmount = valor estimado del contrato, independiente.",
+    "cautela": "La ficha oficial de PLACSP solo muestra 'Presupuesto base de licitacion sin impuestos' y 'Valor estimado del contrato'; no muestra el importe con IVA, asi que no es verificable desde la ficha. Para el resultado definitivo el importe con IVA debe confirmarse en el PCAP."
+  }
+}

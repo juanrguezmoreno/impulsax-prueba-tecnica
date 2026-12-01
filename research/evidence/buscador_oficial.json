@@ -1,0 +1,106 @@
+{
+  "comprobacion": "Contraste con el buscador oficial de licitaciones de la PLACSP",
+  "comprobado_utc": "2026-12-01T11:05:00Z",
+  "herramienta": "Playwright MCP (navegacion solo lectura, sin eludir restricciones)",
+  "url_entrada": "https://contrataciondelsectorpublico.gob.es/wps/portal/licitaciones",
+  "url_tras_redireccion": "https://contrataciondelestado.es/wps/portal/plataforma/buscadores/busqueda/",
+  "jsp_formulario": "com.ibm.faces.portlet.VIEWID!/jsp/busqueda/MainBusqueda.jsp",
+  "jsp_resultados": "com.ibm.faces.portlet.VIEWID!/jsp/busqueda/FormularioBusqueda.jsp",
+  "notas_acceso": [
+    "El portal se rediseno: hay un hub 'Buscadores' con tarjetas (Licitaciones, Contratos Menores, Encargos a medios propios, Consultas de mercado, Documentos).",
+    "La tarjeta 'Licitaciones' tiene href='#' y navega por JavaScript: no es accesible con peticiones HTTP planas, requiere navegador.",
+    "Es un portlet JSF/WebSphere con estado de sesion. Vaciar un campo y reenviar reinicia el formulario y pierde los resultados.",
+    "El prefijo de los identificadores de campo (viewns_Z7_...) depende de la instancia del portlet y puede cambiar entre sesiones; hay que localizar los campos por etiqueta o por 'title', no por id fijo."
+  ],
+  "campos_del_formulario": {
+    "text71ExpMAQ": "Expediente",
+    "menu1MAQ1": "Pais",
+    "combo1MAQ": "Tipo de contrato",
+    "textLugarEjecucion": "Lugar de ejecucion",
+    "cpvMultiple:codigoCpv": "Codigo CPV (multiple)",
+    "texoorganoMAQ": "Organo de contratacion",
+    "estadoLici": "Estado",
+    "textMinFecAnuncioMAQ2": "Fecha publicacion desde (title='Publicacion Plataforma')",
+    "textMaxFecAnuncioMAQ": "Fecha publicacion hasta (title='Publicacion Plataforma')",
+    "menu111MAQ": "Procedimiento",
+    "tipoSistemaContratacion": "Sistema de contratacion",
+    "textEstimadoDesde18MAQ": "Importe desde (title='Introduzca importe minimo')",
+    "textEstimado19MAQ": "Importe hasta (title='Introduzca importe maximo')",
+    "menuFormaPresentacionMAQ1_SistPresent": "Forma presentacion",
+    "textMinFecLimite": "Presentacion desde",
+    "textMaxFecLimite": "Presentacion hasta",
+    "Financiacion": "Financiacion UE",
+    "Fuente": "Fuente (de financiacion europea)",
+    "menuTipoTramitacionMAQ": "Tipo de tramitacion",
+    "texAdjudicatarioMAQ": "Adjudicatario",
+    "button1": "Buscar (submit)"
+  },
+  "formato_de_fecha_aceptado": "dd-mm-aaaa (se introdujo 24-11-2026 y el formulario lo conservo)",
+  "normalizacion_de_importe": "Se introdujo 70000 y el buscador lo devolvio como 70.000,00",
+  "columnas_de_resultados": [
+    "Expediente",
+    "Tipo de contrato",
+    "Estado",
+    "Importe",
+    "Presentacion",
+    "Organo de Contratacion"
+  ],
+  "consultas_realizadas": [
+    {
+      "id": "q1",
+      "filtros": {
+        "Fecha publicacion desde": "24-11-2026",
+        "Fecha publicacion hasta": "24-11-2026",
+        "Importe hasta": "70000"
+      },
+      "filtros_confirmados_en_la_pagina_de_resultados": {
+        "textMinFecAnuncioMAQ2": "24-11-2026",
+        "textMaxFecAnuncioMAQ": "24-11-2026",
+        "textEstimado19MAQ": "70.000,00"
+      },
+      "resultado_literal": "Pagina 1 de 72  Total: 1422",
+      "total": 1422,
+      "paginas": 72
+    },
+    {
+      "id": "q2",
+      "filtros": {
+        "Fecha publicacion desde": "24-11-2026",
+        "Fecha publicacion hasta": "24-11-2026"
+      },
+      "filtros_confirmados_en_la_pagina_de_resultados": {
+        "textMinFecAnuncioMAQ2": "24-11-2026",
+        "textMaxFecAnuncioMAQ": "24-11-2026"
+      },
+      "resultado_literal": "Pagina 1 de 146  Total: 2916",
+      "total": 2916,
+      "paginas": 146,
+      "captura": "buscador_24112026_sin_importe.png"
+    }
+  ],
+  "hallazgo_critico": {
+    "titulo": "El filtro 'Fecha publicacion' del buscador NO equivale a DOC_CN",
+    "evidencia": [
+      "Entre los resultados de q2 (publicacion = 24/11/2026) aparecen expedientes en estado 'Resuelta' con fecha de presentacion ya vencida: 'CP-2026-59' (Resuelta, presentacion 20/10/2026), 'SCC-22-2026' (Resuelta, presentacion 14/10/2026), 'E2686' (Resuelta, presentacion 16/11/2026).",
+      "Tambien aparece '1935' con presentacion 11/09/2026 y '2026/045' con presentacion 18/12/2026."
+    ],
+    "interpretacion": "El buscador filtra por cualquier publicacion ocurrida en la plataforma ese dia (incluida la del anuncio de adjudicacion o de formalizacion), no solo por el anuncio de licitacion inicial. Por eso 2916 no es comparable con el numero de anuncios DOC_CN del 24/11.",
+    "consecuencia": "La cifra del buscador sirve como cota superior y para verificar expedientes uno a uno, pero NO como cifra objetivo. El criterio DOC_CN del XML es el que identifica la publicacion inicial.",
+    "limitacion": "El formulario no ofrece ningun filtro por tipo de anuncio, asi que no es posible aislar DOC_CN desde el buscador."
+  },
+  "correccion_de_una_suposicion_previa": {
+    "suposicion": "Que el desplegable 'Fuente' permitiria separar PLACSP de las plataformas agregadas autonomicas.",
+    "realidad": "'Fuente' es la fuente de financiacion europea. Sus opciones son: -- Todas --, Asociado al Plan de Recuperacion Transformacion y Resiliencia, Ayuda a la Recuperacion para la cohesion y los territorios de Europa, Fondo Europeo Agricola del Desarrollo Rural, Fondo Europeo de Desarrollo Regional, Fondo Europeo Maritimo y de Pesca, Fondo Social Europeo Plus, Otros Fondos Europeos.",
+    "consecuencia": "No se puede filtrar por plataforma de origen desde el buscador. Sin embargo los resultados SI incluyen organos de plataformas autonomicas agregadas (se observaron UPV/EHU, CSUC, Institut Catala d'Oncologia, Salut Catalunya Central), por lo que el buscador cubre ambas fuentes de forma conjunta."
+  },
+  "opciones_de_estado_disponibles": [
+    "-- Todos --", "Creada", "Anuncio Previo", "Publicada", "Evaluacion Previa",
+    "Evaluacion", "Adjudicada", "Parcialmente Adjudicada", "Adjudicacion Provisional",
+    "Resuelta", "Parcialmente Resuelta", "Desistida", "Cerrada", "Anulada"
+  ],
+  "opciones_tipo_de_contrato": [
+    "Todos", "Suministros", "Servicios", "Obras", "Administrativo especial", "Privado",
+    "Gestion de Servicios Publicos", "Concesion de Servicios", "Concesion de Obras Publicas",
+    "Concesion de Obras", "Colaboracion entre el sector publico y sector privado", "Patrimonial"
+  ]
+}

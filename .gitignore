@@ -1,0 +1,78 @@
+# ---------------------------------------------------------------------------
+# Entorno virtual y Python
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Herramientas y cachés
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Credenciales y configuración local  (NUNCA al repositorio)
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+secrets.json
+credentials.json
+
+# ---------------------------------------------------------------------------
+# Datos descargados y resultados generados
+# Son reproducibles ejecutando src/fetch_sources.py; el ZIP de la fuente 643
+# pesa ~183 MiB, así que no entra en git.
+# ---------------------------------------------------------------------------
+# Se ignora el CONTENIDO, no la carpeta: con "data/raw/" git no desciende al
+# directorio y el .gitkeep de dentro no se puede recuperar con una negacion.
+data/raw/*
+data/processed/*
+data/documents/*
+output/*
+*.zip
+*.pdf
+*.part
+
+# ---------------------------------------------------------------------------
+# Excepciones: la EVIDENCIA de las comprobaciones sí se versiona
+# ---------------------------------------------------------------------------
+!research/evidence/
+!research/evidence/**
+!research/samples/
+!research/samples/**
+!**/.gitkeep
+
+# ---------------------------------------------------------------------------
+# Artefactos de herramientas y del sistema
+# ---------------------------------------------------------------------------
+.playwright-mcp/
+playwright-report/
+test-results/
+*.log
+Thumbs.db
+desktop.ini
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~

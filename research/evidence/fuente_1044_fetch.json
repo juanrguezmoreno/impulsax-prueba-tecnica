@@ -1,0 +1,56 @@
+{
+  "fuente": "1044",
+  "nombre": "Plataformas agregadas sin menores",
+  "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip",
+  "url_atom_vivo": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom",
+  "comprobado_utc": "2026-12-01T11:32:17Z",
+  "cliente": "curl (subprocess)",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+  "descarga": {
+    "resultado": "OMITIDA (--verify-only)"
+  },
+  "respuesta_http": [
+    {
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "Connection": "Keep-Alive",
+        "Date": "Tue, 01 Dec 2026 10:52:23 GMT",
+        "Last-Modified": "Tue, 01 Dec 2026 05:00:58 GMT",
+        "ETag": "\"d66074-6618b6984d37f\"",
+        "Vary": "Accept-Encoding",
+        "Content-Type": "application/zip",
+        "Set-Cookie": "(omitido: cookie de sesion del WAF)",
+        "Transfer-Encoding": "chunked"
+      }
+    }
+  ],
+  "verificacion_zip": {
+    "ruta": "data\\raw\\PlataformasAgregadasSinMenores_202611.zip",
+    "existe": true,
+    "tamano_bytes": 14049396,
+    "firma_hex": "504b0304",
+    "firma_pk_valida": true,
+    "is_zipfile": true,
+    "num_ficheros": 52,
+    "primer_crc_corrupto": null,
+    "zip_valido": true,
+    "tamano_descomprimido_bytes": 275231225,
+    "ratio_compresion": 19.59,
+    "extensiones": {
+      ".atom": 52
+    },
+    "muestra_nombres": [
+      "PlataformasAgregadasSinMenores.atom",
+      "PlataformasAgregadasSinMenores_20261103_030105.atom",
+      "PlataformasAgregadasSinMenores_20261103_030105_1.atom",
+      "PlataformasAgregadasSinMenores_20261104_030039.atom",
+      "PlataformasAgregadasSinMenores_20261104_030039_1.atom",
+      "PlataformasAgregadasSinMenores_20261105_030040.atom",
+      "PlataformasAgregadasSinMenores_20261105_030040_1.atom",
+      "PlataformasAgregadasSinMenores_20261105_030040_2.atom",
+      "PlataformasAgregadasSinMenores_20261106_030103.atom",
+      "PlataformasAgregadasSinMenores_20261106_030103_1.atom"
+    ],
+    "sha256": "e5289439fe3192c7f4dee2f2f17ecbef9493af1938c425b95f7bce9dd2883087"
+  }
+}

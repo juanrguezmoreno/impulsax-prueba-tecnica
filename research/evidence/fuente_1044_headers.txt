@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Connection: Keep-Alive
+Date: Tue, 01 Dec 2026 10:52:23 GMT
+Last-Modified: Tue, 01 Dec 2026 05:00:58 GMT
+ETag: "d66074-6618b6984d37f"
+Vary: Accept-Encoding
+Content-Type: application/zip
+Set-Cookie: TS01f2d743=01448a881b14385d6080ac8742ae600cde5f8ecc0fb242d48eee9881d3091113411eb5df52dc1ff440bcbaa47036ad54adcd351d88; Path=/; Domain=.contrataciondelsectorpublico.gob.es
+Set-Cookie: TS098d4aa3027=085231bf39ab2000707fe30c212d9352589a2763119ef0bf5c6d37985d71795613d3e83b62d5774308b565b90c113000756feedd55c8d5f0cf5bc9b864d32e809c2ecdd6d785ec336f340aa9402474138472847c0e38dac66a2b4434befa0f9e; Path=/
+Transfer-Encoding: chunked
+
