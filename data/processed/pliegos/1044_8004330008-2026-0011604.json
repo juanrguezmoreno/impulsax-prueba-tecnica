@@ -1,0 +1,62 @@
+{
+  "fuente": "1044",
+  "expediente": "8004330008-2026-0011604",
+  "carpeta": "data/documents/1044_8004330008-2026-0011604",
+  "documentos_analizados": [
+    {"fichero": "PCAP_01_PCA_8004330008_2026_0011604.pdf", "tipo": "PCAP", "paginas": 53, "legible": true},
+    {"fichero": "PPT_01_PPT_8004330008_2026_0011604.pdf", "tipo": "PPT", "paginas": 8, "legible": true}
+  ],
+  "bloque_1_que_piden": {
+    "resumen": "Suministro de la plataforma GLPI en modalidad SaaS (Software as a Service) —gestión de servicios TI/helpdesk en la nube— con sus licencias, mantenimiento y soporte, para la Diputació de Tarragona y los Consells Comarcals del Camp de Tarragona, Terres de l'Ebre y Baix Penedès.",
+    "trabajos": ["Suministro de licencias GLPI en la nube (SaaS)", "Mantenimiento y soporte técnico durante la vigencia"],
+    "citas": [
+      {"doc": "PCAP_01_PCA_8004330008_2026_0011604.pdf", "pagina": 1, "cita": "L'objecte d'aquest contracte és el subministrament de la plataforma GLPI en modalitat SaaS (Software as a Service), model de distribució on les aplicacions informàtiques s'allotgen al núvol"}
+    ]
+  },
+  "bloque_2_cuanto_pagan": {
+    "importe_sin_iva": 57600.00,
+    "importe_con_iva": 69696.00,
+    "iva_pct": 21,
+    "valor_estimado": 59904.00,
+    "duracion": "4 años, inicio previsto 1 de enero de 2027",
+    "prorrogas": "No",
+    "forma_de_pago": "Pagos anuales a la activación de la suscripción (2027, 2028, 2029 y 2030), previa comprobación técnica de la Diputació",
+    "citas": [
+      {"doc": "PCAP_01_PCA_8004330008_2026_0011604.pdf", "pagina": 3, "cita": "Pressupost base de licitació (IVA exclòs) Import IVA (IVA inclòs) 57.600,00€ 12.096,00€ 69.696,00€. VALOR ESTIMAT DEL CONTRACTE 59.904,00€ (inclou 2.304,00€ de modificacions previstes al 4%)"},
+      {"doc": "PCAP_01_PCA_8004330008_2026_0011604.pdf", "pagina": 4, "cita": "TERMINI EXECUCIÓ 4 anys. Pròrroga: NO"},
+      {"doc": "PCAP_01_PCA_8004330008_2026_0011604.pdf", "pagina": 5, "cita": "Pel que fa a les subscripcions dels productes en modalitat Cloud, es realitzaran pagaments anuals... Pagaments anuals a l'inici de la subscripció de la llicència, 2027, 2028, 2029 i 2030"}
+    ]
+  },
+  "bloque_3_baremo": {
+    "criterios": [
+      {"criterio": "Oferta econòmica", "puntos": "fins a 20", "como_se_calcula": "Fórmula automática; la oferta con mayor baja sobre el importe base de licitación (57.600,00€) obtiene la puntuación máxima. Las ofertas superiores al presupuesto base quedan excluidas."},
+      {"criterio": "Millora de la disponibilitat de la plataforma", "puntos": "0 a 10", "como_se_calcula": "Según el % de disponibilidad certificado por el proveedor cloud: 99,01-99,49% → 2 pts; 99,50-99,74% → 5 pts; ≥99,75% → 10 pts (mínimo obligatorio 99,00%)"},
+      {"criterio": "Millores de manteniment — ampliación horario", "puntos": "hasta 5", "como_se_calcula": "Opción A (L-J 8:30-17:30, V 8:30-15:00): 2 pts; Opción B (L-V 8:30-17:30 + sábados mañana): 3,5 pts; Opción C (L-V 8:00-20:00 + sábados completos): 5 pts"},
+      {"criterio": "Millores de manteniment — minimización paradas", "puntos": "hasta 5", "como_se_calcula": "No se pudo transcribir el detalle completo de la escala de puntos (ver PCAP Annex XII, p.41-42)"},
+      {"criterio": "Otras mejoras (interfaz web/móvil, notificaciones en tiempo real, gestión documental móvil)", "puntos": "resto hasta 80 (incluye notificaciones: 7 pts; gestión documental móvil: 3 pts)", "como_se_calcula": "No se transcribió completo el desglose de todos los subapartados por limitaciones de extracción del PDF (formato multicolumna); total declarado de 'Millores' es 80 puntos"}
+    ],
+    "formula_precio": "P = [1 − ((Ov − Om)/IL) × (1/VP)] × Pv, donde IL = 57.600,00€ (import de licitació) y VP = 1. Nota: la fórmula se extrajo de un PDF con formato de ecuación en columnas; se transcribe de la mejor forma posible pero puede no reproducir exactamente el formato original del pliego (ver PCAP p.41 para la fórmula original).",
+    "baja_temeraria": "Si concurre una sola empresa licitadora, se considera anormal si la oferta económica es un 25% más baja que el presupuesto de licitación (y cumple un segundo criterio no completamente transcrito). Para varias licitadoras rigen otros parámetros del Annex XII no transcritos en este extracto.",
+    "citas": [
+      {"doc": "PCAP_01_PCA_8004330008_2026_0011604.pdf", "pagina": 41, "cita": "1 - CRITERI: Oferta econòmica, fins a 20 punts. Les ofertes econòmiques superiors a l'import base de licitació estaran excloses. L'oferta amb una baixa major sobre el l'import base de licitació tindrà la puntuació màxima (20 punts)"},
+      {"doc": "PCAP_01_PCA_8004330008_2026_0011604.pdf", "pagina": 41, "cita": "2 - CRITERI: Millores, fins a 80 punts. 2.1. Millora de la disponibilitat de la plataforma... de 0 a 10 punts... Nivell Excel·lent (10 punts): disponibilitat igual o superior al 99,75%"},
+      {"doc": "PCAP_01_PCA_8004330008_2026_0011604.pdf", "pagina": 43, "cita": "Que l'oferta econòmica sigui un 25% més baixa que el pressupost de licitació"}
+    ]
+  },
+  "bloque_4_cierre": {
+    "fecha_limite": "2026-12-02",
+    "hora_limite": null,
+    "lugar_presentacion": "Plataforma de Serveis de Contractació Pública de Catalunya, electrónica",
+    "origen_fecha": "XML (candidates.json)",
+    "citas": []
+  },
+  "naturaleza_del_contrato": "compra_licencias_puro",
+  "discrepancias": [
+    {"campo": "importe_con_iva", "valor_pliego": "69696.00", "valor_xml": "no publicado (fuente 1044 no incluye TotalAmount)", "nota": "Confirma de nuevo la limitación de la fuente 1044."},
+    {"campo": "valor_estimado", "valor_pliego": "59904.00", "valor_xml": "ver candidates.json", "nota": "El pliego desglosa 57.600,00 (gasto) + 2.304,00 (4% modificaciones previstas) = 59.904,00"}
+  ],
+  "campos_no_encontrados": ["desglose exacto y completo de los subapartados de 'Millores' hasta sumar los 80 puntos declarados", "parámetros de baja temeraria para pluralidad de licitadores"],
+  "notas": [
+    "GLPI es un software SaaS de gestión de servicios TI/helpdesk; es suministro de suscripción, sin desarrollo propio por parte del licitador más allá de parametrización."
+  ]
+}

@@ -193,6 +193,15 @@ def clasificar(candidatos: list[dict]) -> dict[str, list[dict]]:
     return buckets
 
 
+# AVISO (encontrado en la auditoría de la Fase 3): (fuente, expediente) NO es
+# clave única dentro de excluidos.csv ni pendientes.csv. ContractFolderID no es
+# globalmente único (ver pipeline._clave_agregacion); dos expedientes de
+# órganos distintos pueden compartir el mismo número simple y, si ambos caen
+# fuera del resultado final, ambas filas aparecen en el mismo CSV con el
+# mismo (fuente, expediente) pero "organo" distinto. No están fusionados —
+# cada fila es correcta y completa — pero un consumidor que busque por
+# (fuente, expediente) debe desambiguar también por "organo". No ocurre en
+# licitaciones.csv ni frontera.csv (0 colisiones verificadas ahí).
 CAMPOS_CSV = [
     "fuente",
     "expediente",

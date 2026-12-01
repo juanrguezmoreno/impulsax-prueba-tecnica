@@ -1,0 +1,67 @@
+{
+  "fuente": "1044",
+  "expediente": "006_26001719",
+  "carpeta": "data/documents/1044_006_26001719",
+  "documentos_analizados": [
+    {"fichero": "PCAP_01_006_26001719_PCAP.pdf", "tipo": "PCAP", "paginas": 65, "legible": true},
+    {"fichero": "PPT_01_006_26001719_PPT.pdf", "tipo": "PPT", "paginas": null, "legible": true}
+  ],
+  "bloque_1_que_piden": {
+    "resumen": "Servicio de oficina técnica especializada en la planificación, coordinación y seguimiento de proyectos web, aplicaciones y otros servicios digitales dirigidos a la ciudadanía, con apoyo en la definición de soluciones tecnológicas en el ámbito digital, para el Institut de Cultura de Barcelona (ICUB).",
+    "trabajos": [
+      "Planificación, coordinación y seguimiento de proyectos web y aplicaciones",
+      "Soporte a la definición de soluciones tecnológicas digitales",
+      "Facturación por precios unitarios (hora de ingeniero sénior/coordinador y hora de ingeniero junior)"
+    ],
+    "citas": [
+      {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 3, "cita": "Les prestacions consisteixen en el servei d'oficina tècnica especialitzada per donar suport a la planificació, coordinació i seguiment dels projectes web"},
+      {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 4, "cita": "Preu hora enginyer sènior / coordinador: 66,44€. Preu hora enginyer junior: 27,18€"}
+    ]
+  },
+  "bloque_2_cuanto_pagan": {
+    "importe_sin_iva": 57953.80,
+    "importe_con_iva": 70124.10,
+    "iva_pct": 21,
+    "valor_estimado": 278178.24,
+    "duracion": "1 año desde el 1 de enero de 2027 (o fecha de acta de inicio si es posterior)",
+    "prorrogas": "Hasta 3 años adicionales (obligatoria para la empresa si se avisa con al menos 2 meses de antelación); puede prorrogarse hasta 9 meses más en determinados supuestos",
+    "forma_de_pago": "Por precios unitarios (hora de ingeniero); no se transcribe un apartado específico adicional de periodicidad de facturación",
+    "citas": [
+      {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 4, "cita": "el PBL... és de 70.124,10 euros (IVA inclòs)... 57.953,80 euros, pressupost net. 12.170,30 euros en concepte d'IVA al tipus del 21%"},
+      {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 6, "cita": "El VEC és de 278.178,24 euros (IVA exclòs). Aquesta xifra inclou l'import total que pot ser retribuït a la contractista, incloent-hi possibles pròrrogues"},
+      {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 7, "cita": "La durada del contracte serà d'1 any... Es preveu la possibilitat de prorrogar el contracte fins a 3 anys addicionals"}
+    ]
+  },
+  "bloque_3_baremo": {
+    "criterios": [
+      {"criterio": "B1. Propuesta metodológica y de organización del servicio (juicio de valor)", "puntos": "hasta 15", "como_se_calcula": "Escala general: Excelente 100%, Muy buena 80%, Buena 60%, Aceptable 40%, Insuficiente 0% de la puntuación del subcriterio; 3 subcriterios (metodología 6, organización 5, adaptación al contexto ICUB 4)"},
+      {"criterio": "B2. Propuesta de coordinación y gobernanza del servicio (juicio de valor)", "puntos": "hasta 15", "como_se_calcula": "Misma escala de valoración cualitativa (Excelente/Muy buena/Buena/Aceptable/Insuficiente)"},
+      {"criterio": "B3. Propuesta técnica en definición de soluciones digitales (juicio de valor)", "puntos": "hasta 15", "como_se_calcula": "Misma escala de valoración cualitativa"},
+      {"criterio": "C1. Oferta económica (precio unitario, automático)", "puntos": "hasta 25", "como_se_calcula": "Máxima puntuación al precio unitario más bajo admisible (no anormalmente bajo, no superior al máximo); resto proporcional según fórmula de la Instrucción municipal. Reparto: hora ingeniero sénior/coordinador 15 pts (máx. 66,44€/h), hora ingeniero junior 10 pts (máx. 27,18€/h)"},
+      {"criterio": "C2. Mejora en los mecanismos de seguimiento de proyectos (automático)", "puntos": "hasta 10", "como_se_calcula": "5 pts por implantar sistema de indicadores avanzado (KPIs/cuadros de mando); 5 pts por mecanismos automatizados de monitorización (dashboards/integración)"},
+      {"criterio": "C3. Mejora en periodicidad y detalle del reporting (automático)", "puntos": "hasta 10", "como_se_calcula": "No se transcribió el detalle íntegro en el extracto revisado"},
+      {"criterio": "C4. Mejora en la gestión [texto cortado en el extracto]", "puntos": "parte de los 55 automáticos restantes", "como_se_calcula": "No se transcribió el detalle íntegro"}
+    ],
+    "formula_precio": "Fórmula de reparto proporcional establecida por Instrucción de la Gerencia Municipal (Decreto de Alcaldía de 22/06/2017, modificado 22/02/2018): máxima puntuación al precio unitario más bajo admisible; el resto de licitadores se puntúa proporcionalmente. El precio nunca supera el 35% de la puntuación total (límite del Decret de contractació pública sostenible de 2017).",
+    "baja_temeraria": "Diferencial del 10% por debajo de la media aritmética de las ofertas presentadas (varios licitadores) o bajada superior al 20% respecto al presupuesto neto de licitación (único licitador). Se rechaza si no cumple obligaciones de subcontratación/ambientales/sociales/laborales, o si los salarios unitarios considerados son inferiores al precio de mercado.",
+    "citas": [
+      {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 17, "cita": "B) Criteris d'adjudicació avaluables en base a judicis de valor. 45 punts... C) Criteris d'adjudicació avaluables automàticament. 55 punts"},
+      {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 21, "cita": "La puntuació que s'atorga pel preu no supera el 35% de la puntuació total... Preu/hora enginyer sènior/coordinador 15 punts 66,44€/h. Preu/hora enginyer junior 10 punts 27,18€/h"},
+      {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 23, "cita": "un diferencial de 10% per sota de la mitjana aritmètica de les ofertes presentades i, en cas de tractar-se d'un únic licitador, aquelles que representin una baixada de preu superior al 20% respecte del pressupost net"}
+    ]
+  },
+  "bloque_4_cierre": {
+    "fecha_limite": "2026-12-28",
+    "hora_limite": "12:00",
+    "lugar_presentacion": "Plataforma de Serveis de Contractació Pública de Catalunya, presentación electrónica obligatoria",
+    "origen_fecha": "XML",
+    "citas": []
+  },
+  "naturaleza_del_contrato": "web_explicita",
+  "discrepancias": [],
+  "campos_no_encontrados": ["detalle completo de los criterios C3 y C4 (periodicidad de reporting y mejora en gestión)", "periodicidad exacta de facturación"],
+  "notas": [
+    "Es un contrato de servicio profesional de coordinación de proyectos web/digitales (oficina técnica), con precios unitarios por hora; no es desarrollo de software directo, pero sí gestión y definición de soluciones web/digitales explícitamente.",
+    "El valor estimado (278.178,24€) es mucho mayor que el presupuesto base porque incluye hasta 3 años de posibles prórrogas; el presupuesto base sin IVA del periodo inicial (57.953,80€) es el que determina la inclusión en el resultado."
+  ]
+}

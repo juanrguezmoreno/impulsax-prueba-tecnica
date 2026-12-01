@@ -1,0 +1,64 @@
+{
+  "fuente": "643",
+  "expediente": "310/26",
+  "carpeta": "data/documents/643_310_26",
+  "documentos_analizados": [
+    {"fichero": "PCAP_01_Pliego_de_clausulas_administrativas_particulares.pdf", "tipo": "PCAP", "paginas": 38, "legible": true},
+    {"fichero": "PPT_01_Pliego_de_prescripciones_tecnicas.pdf", "tipo": "PPT", "paginas": null, "legible": true},
+    {"fichero": "ANEXO_01_Cuadro_de_caracteristicas.pdf", "tipo": "ANEXO", "paginas": 19, "legible": true},
+    {"fichero": "ANEXO_02_Anexos.pdf", "tipo": "ANEXO", "paginas": 2, "legible": true}
+  ],
+  "bloque_1_que_piden": {
+    "resumen": "Suministro de licencias DocuWare (plataforma de gestión documental) y una bolsa de 50 horas para actuaciones técnicas de actualización, adaptación o migración de la plataforma, para el Servicio de Informática y Comunicaciones del Ayuntamiento de Santander.",
+    "trabajos": [
+      "Suministro/renovación de licencias DocuWare para 3 años (2027-2029)",
+      "Bolsa de 50 horas técnicas para actualización, adaptación o migración de la plataforma"
+    ],
+    "citas": [
+      {"doc": "ANEXO_01_Cuadro_de_caracteristicas.pdf", "pagina": 1, "cita": "OBJETO DEL CONTRATO. Suministro de licencias DocuWare y bolsa de horas para actuaciones técnicas de actualización, adaptación o migración de la plataforma"}
+    ]
+  },
+  "bloque_2_cuanto_pagan": {
+    "importe_sin_iva": 23170.0,
+    "importe_con_iva": 28035.70,
+    "iva_pct": 21,
+    "valor_estimado": 23170.0,
+    "duracion": "36 meses desde la fecha de aceptación de la resolución de adjudicación",
+    "prorrogas": "No procede ampliación de plazo",
+    "forma_de_pago": "Una única factura por cada año de licencia; las horas técnicas utilizadas se justifican y facturan; presentación vía FACe o Sede Electrónica del Ayuntamiento, conformada por el responsable del servicio",
+    "citas": [
+      {"doc": "ANEXO_01_Cuadro_de_caracteristicas.pdf", "pagina": 4, "cita": "Presupuesto de Licitación: 23.170€ más IVA en total: 28.035,70€. Licencias 2027 5.600,00€ 6.776,00€; Licencias 2028 5.720,00€ 6.921,20€; Licencias 2029 5.850,00€ 7.078,50€; Bolsa de horas (50 horas) 6.000,00€ 7.260,00€; TOTAL 23.170,00€ 28.035,70€"},
+      {"doc": "ANEXO_01_Cuadro_de_caracteristicas.pdf", "pagina": 5, "cita": "DURACIÓN DEL CONTRATO El plazo de duración será de 36 meses... Ampliación de plazo: no procede"},
+      {"doc": "ANEXO_01_Cuadro_de_caracteristicas.pdf", "pagina": 14, "cita": "REGIMEN DE PAGOS DEL PRECIO Periodicidad: una única factura por cada año de licencia, así como las horas técnicas que en su caso sean utilizadas"}
+    ]
+  },
+  "bloque_3_baremo": {
+    "criterios": [
+      {"criterio": "Precio", "puntos": "hasta 75", "como_se_calcula": "P = 75 × (PL − Pov) / (PL − Pob), donde P=puntuación, PL=precio de licitación, Pov=precio de la oferta a valorar, Pob=precio de la oferta más baja"},
+      {"criterio": "Experiencia de años en DocuWare (partner acreditada)", "puntos": "hasta 25", "como_se_calcula": "Más de 5 años de partner acreditada: 2 puntos; más de 10 años: 5 puntos; más de 15 años: 8 puntos; más de 20 años: 10 puntos; más experiencia adicional en entornos on-premise de complejidad equivalente (puntuación adicional no completamente transcrita)"}
+    ],
+    "formula_precio": "P = 75 × (PL − Pov) / (PL − Pob)  [P=puntuación; PL=precio de licitación; Pov=precio de la oferta a valorar; Pob=precio de la oferta más baja]",
+    "baja_temeraria": "Se considera anormalmente baja o desproporcionada cuando la oferta es inferior en más de diez unidades porcentuales a la media aritmética de las ofertas admitidas (art. 149 LCSP)",
+    "citas": [
+      {"doc": "ANEXO_01_Cuadro_de_caracteristicas.pdf", "pagina": 8, "cita": "CRITERIOS CUANTIFICABLES POR FÓRMULAS: PRECIO hasta 75 puntos. Se aplicará la siguiente fórmula: P = 75 * (PL-Pov) / (PL-Pob)"},
+      {"doc": "ANEXO_01_Cuadro_de_caracteristicas.pdf", "pagina": 9, "cita": "EXPERIENCIA DE AÑOS EN DOCUWARE hasta 25 puntos. Más de 5 años de Partner acreditada: 2 puntos; Más de 10 años: 5 puntos; Más de 15 años: 8 puntos; Más de 20 años: 10 puntos"},
+      {"doc": "ANEXO_01_Cuadro_de_caracteristicas.pdf", "pagina": 11, "cita": "Se considerará que una oferta puede ser anormalmente baja o desproporcionada cuando su cuantía sea inferior en más de diez unidades porcentuales a la media aritmética de las ofertas admitidas"}
+    ]
+  },
+  "bloque_4_cierre": {
+    "fecha_limite": "2026-12-10",
+    "hora_limite": "23:59",
+    "lugar_presentacion": "Plataforma de Contratación del Sector Público, de forma electrónica exclusivamente (procedimiento abierto súper-simplificado, art. 159.6 LCSP)",
+    "origen_fecha": "pliego (10 días hábiles desde publicación, finaliza 23:59h) y XML (fecha exacta coincidente)",
+    "citas": [
+      {"doc": "ANEXO_01_Cuadro_de_caracteristicas.pdf", "pagina": 6, "cita": "PLAZO DE PRESENTACIÓN DE PROPOSICIONES PROCEDIMIENTO ABIERTO SÚPER-SIMPLIFICADO (Artículo 159.6 LCSP). 10 días hábiles desde publicación. El plazo finaliza a las 23:59 horas"}
+    ]
+  },
+  "naturaleza_del_contrato": "licencias_con_servicios",
+  "discrepancias": [],
+  "campos_no_encontrados": ["detalle completo de la escala de puntos de la experiencia por encima de 20 años / en entornos on-premise adicionales"],
+  "notas": [
+    "A diferencia de los otros dos de este lote (Autodesk, ChemDraw), aquí el baremo SÍ incluye un segundo criterio técnico (experiencia del proveedor), no solo precio.",
+    "Incluye una bolsa de horas técnicas de actualización/adaptación/migración, lo que añade un componente de servicio sobre la pura compra de licencia."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "fuente": "1044",
+  "expediente": "2611MS04",
+  "carpeta": "data/documents/1044_2611MS04",
+  "documentos_analizados": [
+    {"fichero": "PCAP_01_PCA_QC_2611MS04.pdf", "tipo": "PCAP", "paginas": 25, "legible": true},
+    {"fichero": "PPT_01_PPT_2611MS04.pdf", "tipo": "PPT", "paginas": null, "legible": true}
+  ],
+  "bloque_1_que_piden": {
+    "resumen": "Suministro de la suscripción/renovación de licencias de Red Hat para la Corporació Catalana de Mitjans Audiovisuals (CCMA, SA): suscripciones de Red Hat Enterprise Linux Server y de JBoss Enterprise Application Platform (servidor de aplicaciones/middleware).",
+    "trabajos": ["Suscripción de licencias Red Hat Enterprise Linux Server", "Suscripción de licencias JBoss Enterprise Application Platform"],
+    "citas": [
+      {"doc": "PCAP_01_PCA_QC_2611MS04.pdf", "pagina": 18, "cita": "L'objecte d'aquesta concurrència és la contractació... del subministrament de la subscripció de les llicències dels productes de RedHat"},
+      {"doc": "PCAP_01_PCA_QC_2611MS04.pdf", "pagina": 18, "cita": "Subscripcions llicències RedHat Enterprise Linux Server. Subscripcions llicències JBoss Enterprise Application Platform"}
+    ]
+  },
+  "bloque_2_cuanto_pagan": {
+    "importe_sin_iva": 22000.00,
+    "importe_con_iva": 26620.00,
+    "iva_pct": 21,
+    "valor_estimado": 22000.00,
+    "duracion": "1 año",
+    "prorrogas": "No",
+    "forma_de_pago": "No se transcribe un apartado específico de régimen de pagos distinto al presupuesto desglosado (despeses directes 17.600€, indirectes 3.080€, benefici industrial 1.320€ al 6%)",
+    "citas": [
+      {"doc": "PCAP_01_PCA_QC_2611MS04.pdf", "pagina": 18, "cita": "B1. Valor estimat del contracte: 22.000,00€, IVA no inclòs. B2. Pressupost base de licitació: 22.000,00€ + 21% IVA = 26.620,00€"},
+      {"doc": "PCAP_01_PCA_QC_2611MS04.pdf", "pagina": 19, "cita": "C. DURADA DEL CONTRACTE Durada inicial: 1 any. Pròrrogues: NO"}
+    ]
+  },
+  "bloque_3_baremo": {
+    "criterios": [
+      {"criterio": "Precio (único criterio)", "puntos": "100", "como_se_calcula": "P = N × (Om/Ov), donde P=puntuación resultante, N=puntuación máxima, Om=oferta más económica, Ov=precio de la oferta a puntuar. Precio máximo de licitación: 22.000,00€ sin IVA."}
+    ],
+    "formula_precio": "P = N × (Om/Ov) [N=puntuación máxima (100); Om=oferta más económica; Ov=precio de la oferta que se puntúa]",
+    "baja_temeraria": "Se considera temeraria cuando el precio de la oferta es un 20% inferior a la media de las ofertas presentadas (art. 149 LCSP). Se requiere informe justificativo de viabilidad en plazo máximo de 5 días hábiles antes de excluirla.",
+    "citas": [
+      {"doc": "PCAP_01_PCA_QC_2611MS04.pdf", "pagina": 20, "cita": "El preu màxim de licitació és de 22.000,00€, IVA no inclòs... fórmula: P = N·(Om/Ov)"},
+      {"doc": "PCAP_01_PCA_QC_2611MS04.pdf", "pagina": 21, "cita": "quan una oferta sigui un 20% inferior al de la mitjana de les ofertes presentades... es considerarà la temeritat de la proposta"}
+    ]
+  },
+  "bloque_4_cierre": {
+    "fecha_limite": "2026-12-09",
+    "hora_limite": "13:00",
+    "lugar_presentacion": "Plataforma de Serveis de Contractació Pública de Catalunya (eina de Sobre Digital), electrónica",
+    "origen_fecha": "XML",
+    "citas": []
+  },
+  "naturaleza_del_contrato": "compra_licencias_puro",
+  "discrepancias": [],
+  "campos_no_encontrados": ["régimen de pagos/facturación específico (periodicidad)"],
+  "notas": [
+    "Red Hat Enterprise Linux + JBoss son infraestructura/middleware de servidores; suministro de licencias sin desarrollo propio.",
+    "CPV 48700000 (utilidades de paquetes de software)."
+  ]
+}

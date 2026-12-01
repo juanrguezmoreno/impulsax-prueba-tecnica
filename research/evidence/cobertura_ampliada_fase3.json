@@ -1,0 +1,59 @@
+{
+  "comprobado_utc": "2026-12-01T18:17:28Z",
+  "metodo": "Playwright MCP, navegacion de solo lectura. Objetivo: ampliar la busqueda complementaria del paso 10 (research/validation.md §8) probando los CPV listados en la limitacion explicita de §9 (72212224, 72212218, 72262000, 72267000, 72500000, 72590000, 73000000, 72000000, 48900000, 48450000), cada uno con fecha de publicacion 24-11-2026 a 24-11-2026 e importe hasta 70000, igual que q1/q2 de la Fase 2. Para cada expediente no reconocido se preveia cruzarlo contra data/processed/candidates.json y, si no estaba, buscarlo en los ZIP crudos de data/raw/ con research/evidence/_lookup_expediente.py (script de apoyo escrito en esta fase, que reutiliza las mismas rutas XML/espacios de nombres que src/pipeline.py: itera con ET.iterparse sobre los .atom del zip, localiza <ContractFolderStatus> por ContractFolderID y lee sus bloques ValidNoticeInfo/NoticeTypeCode/IssueDate). Ese script se probo y verifico correctamente contra el caso ya documentado en §3.2/§8 ('2026-065', Gerencia Calvia 2000): reproduce exactamente el DOC_CN=2026-11-24 genuino y el DOC_CN=2026-08-25 del expediente homonimo de otro organo.",
+  "busquedas": [
+    {"cpv": "72212224", "total_resultados": null, "paginas_recorridas": 0, "expedientes": [], "nota": "no ejecutada: bloqueo de acceso al formulario, ver bloqueos_de_acceso"},
+    {"cpv": "72212218", "total_resultados": null, "paginas_recorridas": 0, "expedientes": [], "nota": "no ejecutada: bloqueo de acceso al formulario, ver bloqueos_de_acceso"},
+    {"cpv": "72262000", "total_resultados": null, "paginas_recorridas": 0, "expedientes": [], "nota": "no ejecutada: bloqueo de acceso al formulario, ver bloqueos_de_acceso"},
+    {"cpv": "72267000", "total_resultados": null, "paginas_recorridas": 0, "expedientes": [], "nota": "no ejecutada: bloqueo de acceso al formulario, ver bloqueos_de_acceso"},
+    {"cpv": "72500000", "total_resultados": null, "paginas_recorridas": 0, "expedientes": [], "nota": "no ejecutada: bloqueo de acceso al formulario, ver bloqueos_de_acceso"},
+    {"cpv": "72590000", "total_resultados": null, "paginas_recorridas": 0, "expedientes": [], "nota": "no ejecutada: bloqueo de acceso al formulario, ver bloqueos_de_acceso"},
+    {"cpv": "73000000", "total_resultados": null, "paginas_recorridas": 0, "expedientes": [], "nota": "no ejecutada: bloqueo de acceso al formulario, ver bloqueos_de_acceso"},
+    {"cpv": "72000000", "total_resultados": null, "paginas_recorridas": 0, "expedientes": [], "nota": "no ejecutada: bloqueo de acceso al formulario, ver bloqueos_de_acceso"},
+    {"cpv": "48900000", "total_resultados": null, "paginas_recorridas": 0, "expedientes": [], "nota": "no ejecutada: bloqueo de acceso al formulario, ver bloqueos_de_acceso"},
+    {"cpv": "48450000", "total_resultados": null, "paginas_recorridas": 0, "expedientes": [], "nota": "no ejecutada: bloqueo de acceso al formulario, ver bloqueos_de_acceso"}
+  ],
+  "expedientes_no_reconocidos": [],
+  "huecos_de_cobertura_reales": [],
+  "documentos_PcPG_2026_829652": {
+    "organo": "Instituto de Medicina Legal de Galicia / AMTEGA (Xunta de Galicia)",
+    "plataforma": "contratosdegalicia.gal",
+    "url_ficha": "https://www.contratosdegalicia.gal/licitacion?N=829652",
+    "hallazgo": "A diferencia de lo que indica la tarea, el expediente SI tiene PCAP y PPT publicados en la ficha oficial, en la pestana 'Documentos' > panel 'Pregos' (visible tras desplegar, no en la pestana por defecto). Es el XML sindicado a la fuente 1044 el que carece de ellos (consistente con la limitacion de 'CODICE reducido' ya documentada en validation.md §9), no la plataforma de origen.",
+    "documentos_listados_en_Pregos": [
+      {"titulo": "Memoria xustificativa do contrato", "fecha": "24-11-2026 13:25:32", "estado": "Vixente", "formato": "pdf", "tamano": "328.45 KB", "tipo_doc_param_T": 206},
+      {"titulo": "Aprobacion do expediente", "fecha": "24-11-2026 13:25:32", "estado": "Vixente", "formato": "pdf", "tamano": "99.69 KB", "tipo_doc_param_T": 209},
+      {"titulo": "Clausulas administrativas - Version en galego (PCAP galego)", "fecha": "24-11-2026 13:25:32", "estado": "Vixente", "formato": "pdf", "tamano": "443.81 KB", "tipo_doc_param_T": 201},
+      {"titulo": "Clausulas administrativas - Version en castelan (PCAP castellano)", "fecha": "24-11-2026 13:25:32", "estado": "Vixente", "formato": "pdf", "tamano": "512.89 KB", "tipo_doc_param_T": 203},
+      {"titulo": "Prego de prescripcions tecnicas ou documento tecnico - Version en galego (PPT galego)", "fecha": "24-11-2026 13:25:32", "estado": "Vixente", "formato": "pdf", "tamano": "159.91 KB", "tipo_doc_param_T": 202},
+      {"titulo": "Prego de prescripcions tecnicas ou documento tecnico - Version en castelan (PPT castellano)", "fecha": "24-11-2026 13:25:32", "estado": "Vixente", "formato": "pdf", "tamano": "125.54 KB", "tipo_doc_param_T": 204},
+      {"titulo": "Correccion de erros da Resolucion de aprobacion", "fecha": "24-11-2026 13:25:32", "estado": "Vixente", "formato": "pdf", "tamano": "64.12 KB", "tipo_doc_param_T": 205, "version_param_V": 1},
+      {"titulo": "Anexos PCAP galego - formato editable", "fecha": "24-11-2026 13:25:32", "estado": "Vixente", "formato": "odt", "tamano": "2.78 MB", "tipo_doc_param_T": 205, "version_param_V": 2},
+      {"titulo": "Anexos PCAP castelan", "fecha": "24-11-2026 13:25:32", "estado": "Vixente", "formato": "pdf", "tamano": "553.62 KB", "tipo_doc_param_T": 205, "version_param_V": 3}
+    ],
+    "url_directa_disponible": false,
+    "motivo_sin_url_directa": "La plataforma no publica una URL estatica por documento. Cada enlace invoca mostrarTabla(tipo, numero, version, concurso) en JS, que rellena un formulario oculto (#formDescargaG, campos T=tipo, F=numero, V=version, N=concurso) protegido por Google reCAPTCHA v3 (accion invisible) y lo envia por POST a https://www.contratosdegalicia.gal/descargaG. El token de reCAPTCHA se genera por peticion y no es reutilizable como URL fija, asi que no existe un enlace directo y estable que se pueda entregar sin repetir la interaccion con el formulario cada vez.",
+    "verificacion_funcional": "Se pulso el enlace del PPT en castellano como prueba de que el mecanismo funciona (lectura/descarga de un documento publico, sin enviar ningun formulario de licitacion real): disparo correctamente la descarga de 'FTC829652_1.pdf' via el POST protegido por reCAPTCHA v3 descrito arriba.",
+    "reconstruccion_de_la_peticion": "Quien necesite el documento exacto puede reproducir la descarga visitando la ficha, pestana Documentos > Pregos, y pulsando el enlace correspondiente (los valores T de la tabla anterior identifican cada documento); no hay URL GET equivalente."
+  },
+  "bloqueos_de_acceso": [
+    {
+      "plataforma": "contrataciondelestado.es (buscador oficial de licitaciones, formulario de busqueda)",
+      "descripcion": "El formulario de busqueda de licitaciones (JSP interno 'MainBusqueda.jsp', accesible solo haciendo clic en la tarjeta 'Licitaciones' del hub de Buscadores) quedo bloqueado por el WAF del sitio ('Request Rejected... The requested URL was rejected. Please consult with your administrator') durante toda esta sesion. El bloqueo es especifico de esa ruta: las paginas estaticas del portal (home, hub de Buscadores en su primer nivel) cargaron con normalidad en varios intentos intercalados, pero cada intento de alcanzar el formulario de busqueda en si (sea por navegacion directa a la URL con el token de estado del portlet, sea haciendo clic en la tarjeta 'Licitaciones' desde la UI) termino en el mismo bloqueo.",
+      "intentos_documentados": [
+        {"hora_utc": "~18:02:21", "metodo": "click en tarjeta Licitaciones tras click previo en Buscadores", "resultado": "Request Rejected", "support_id": "3390707819260073438"},
+        {"hora_utc": "~18:14:32", "metodo": "click en tarjeta Licitaciones tras click previo en Buscadores, tras espera de ~3 minutos y comprobacion de que la home si cargaba", "resultado": "Request Rejected", "support_id": "17408663676703333640"},
+        {"hora_utc": "~18:17:20", "metodo": "click en el propio enlace 'Buscadores' de la barra de navegacion, tras nueva espera de ~90s y comprobacion de que la home si cargaba", "resultado": "Request Rejected (bloqueo ya no limitado al formulario de Licitaciones, sino a todo /wps/portal/plataforma/buscadores/busqueda/)"}
+      ],
+      "patron_observado": "Tras cada bloqueo en la ruta de busqueda, incluso la pagina de inicio del dominio completo quedo bloqueada durante un periodo (~70-90s) antes de volver a responder con normalidad; pero el acceso a la ruta de busqueda en si nunca se recupero en ningun intento, incluidos los que siguieron a esas esperas.",
+      "medidas_probadas_sin_exito": [
+        "Esperar entre 20 y 90 segundos antes de reintentar (varias veces)",
+        "Navegar directamente a la URL del formulario vs. hacer clic en la UI paso a paso (hub -> tarjeta Licitaciones)",
+        "Probar el dominio alternativo documentado en la Fase 2 (contrataciondelsectorpublico.gob.es), que redirige al mismo endpoint y sufre el mismo bloqueo",
+        "Reiniciar el flujo completo desde la pagina de inicio varias veces"
+      ],
+      "conclusion": "No se pudo acceder al formulario de busqueda en ningun momento de esta sesion. Las 10 busquedas por CPV solicitadas (72212224, 72212218, 72262000, 72267000, 72500000, 72590000, 73000000, 72000000, 48900000, 48450000) no se pudieron ejecutar. No hay envío de ningún formulario de licitación real en ningún momento: todos los intentos fueron de solo lectura y se detuvieron en la pantalla de rechazo del WAF."
+    }
+  ],
+  "limitaciones": "Esta fase NO pudo ampliar la busqueda complementaria del paso 10: el formulario de busqueda del buscador oficial (contrataciondelestado.es) estuvo bloqueado por el WAF del sitio durante toda la sesion, en todos los intentos (ver bloqueos_de_acceso). Por tanto, de los 10 CPV pendientes identificados en validation.md §9, ninguno se pudo probar, y no se encontro (ni se descarto) ningun hueco_de_cobertura nuevo en esta fase -- la limitacion de cobertura de la busqueda complementaria original (§9 de validation.md) sigue vigente sin cambios y no se pudo reducir. El resultado final (licitaciones.csv/frontera.csv, 11+1 expedientes) no se ve afectado por esto: no se ha encontrado ninguna evidencia nueva que lo contradiga, pero tampoco se ha podido buscar mas evidencia que lo respalde o lo cuestione via estos CPV. Si se consulta de nuevo, se recomienda volver a intentarlo en otra sesion/IP o mas adelante, por si el bloqueo es temporal. Por otro lado, la tarea sobre PcPG/2026/829652 SI se completo con exito: la ficha oficial de contratosdegalicia.gal tiene PCAP y PPT (en galego y castellano) en su pestana Documentos > Pregos, contrariamente a lo que se suponia en el encargo; solo el XML sindicado a la fuente 1044 carece de ellos. No existe una URL directa y estable por documento porque la descarga esta protegida por reCAPTCHA v3 y se sirve via POST a un endpoint comun (descargaG) con parametros por documento, documentados arriba junto con el funcionamiento verificado del mecanismo."
+}

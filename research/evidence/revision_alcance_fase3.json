@@ -1,0 +1,222 @@
+{
+  "revisado_utc": "2026-12-01T18:00:00Z",
+  "criterio_global": {
+    "pregunta": "El enunciado pide licitaciones 'relacionadas con desarrollo web, software e inteligencia artificial'. 7 de los 13 expedientes revisados son compra/renovación de licencias de software de terceros (Autodesk, ChemDraw, Red Hat/JBoss, BIMcollab, DocuWare, CA-PLEX, Invox) sin desarrollo propio. ¿Cuenta una compra/renovación de licencias de software comercial como 'software' a efectos del reto?",
+    "argumentos_a_favor": [
+      "El enunciado dice literalmente 'software', no 'desarrollo de software': una licitación de licencias de software es, por definición léxica, una licitación de software.",
+      "El propio pliego de 2026CONTRA000112 (Autodesk) titula el contrato 'CONTRATO MIXTO DE SUMINISTRO Y SERVICIOS... DE LICENCIAS DE SOFTWARE AUTODESK' y el de 2026/CO_SSUM/0046 (CA-PLEX) usa CPV 48218000 (paquetes de software), exactamente la división CPV 48 que el propio proyecto (src/criterios.py) ya trata como ámbito de software en su lista blanca — sería incoherente aplicar la lista blanca de CPV 48 en la fase de cribado y luego excluir en bloque los resultados que caen justo en esa división por no tener desarrollo.",
+      "Varias de estas licencias no son mera 'caja cerrada': llevan servicios reales asociados -- DocuWare (310/26) incluye 'bolsa de horas para actuaciones técnicas de actualización, adaptación o migración de la plataforma' y puntúa hasta 25 puntos la experiencia en 'implantación, mantenimiento, soporte, actualización e integración'; A3NNUVA (2026-065) incluye análisis funcional, migración de datos y configuración -- quedan dentro de cualquier lectura razonable de 'software'.",
+      "El propio equipo ya trató el CA-PLEX de EJIE-2026-154 (Microsoft) y ARC-2027-48 como 'ámbito confirmado' en revision_manual.py para candidatos excluidos solo por importe, aplicando el mismo criterio amplio; ser consistente exige aplicarlo también a los que sí quedan bajo 70.000€."
+    ],
+    "argumentos_en_contra": [
+      "El contexto del enunciado ('desarrollo web, software e inteligencia artificial') sugiere un interés en proyectos de construcción/implementación de tecnología, no en compras administrativas rutinarias de licencias de terceros (una universidad comprando ChemDraw o ayuntamiento renovando RedHat es indistinguible, en esencia, de comprar Windows o Office).",
+      "Si se interpreta 'software' en sentido amplio, prácticamente cualquier administración que compre o renueve cualquier licencia (antivirus, ERP, ofimática) entraría en el resultado, lo que diluye el objetivo aparente del reto (sondear el mercado de desarrollo/consultoría tecnológica) y generaría un listado dominado por compras de poca relación con 'desarrollo'.",
+      "Varios casos son renovaciones de soporte de licencias YA compradas hace años (CA-PLEX, RedHat, BIMcollab): no hay ni siquiera una decisión de compra nueva de software, solo continuidad administrativa -- más lejos aún del espíritu de 'desarrollo web, software e IA'.",
+      "El propio pliego de Autodesk (2026CONTRA000112) declara explícitamente que NO hay desarrollo, adaptación, personalización ni implantación de soluciones adicionales (PCAP p.11) -- es la prueba documental más clara de que, en ese caso concreto, 'software' se agota en la venta de una licencia sin ningún servicio de valor añadido."
+    ],
+    "postura_recomendada": "Mantener la interpretación amplia ya aplicada en el pipeline (CPV división 48 = ámbito software), por ser la más fiel al texto literal del enunciado y la más defendible frente a terceros, pero declarar explícitamente esta decisión y su alcance en el informe final de resultados (no dejarla implícita). Dentro de esa interpretación amplia, SÍ conviene distinguir en el propio resultado (p.ej. una columna o nota) entre 'compra/renovación de licencia pura' y 'licencia con desarrollo/implantación/IA', porque la diferencia es real y relevante para quien use el listado (un proveedor de desarrollo de software no tiene nada que ofrecer a un ayuntamiento que renueva RedHat).",
+    "riesgos": "Sobre-inclusión: el resultado final (11 licitaciones) queda compuesto en más de un 60% (7 de 11) por compras/renovaciones de licencias sin desarrollo, lo que puede decepcionar a un lector que esperaba 'proyectos de desarrollo web/software/IA' y encuentra mayoritariamente compras administrativas de licencias de terceros. Omisión: la alternativa (excluir compra de licencias) habría dejado el resultado final con solo 4 licitaciones (2026-065, PcPG/829652 con matiz, CONMIX-0310/2026, 006_26001719), arriesgando quedarse corto frente a licitaciones legítimamente relacionadas con 'software' que el enunciado sí quería capturar. No hay manera de resolver la ambigüedad sin una decisión editorial explícita; se recomienda declararla, no ocultarla en un CSV sin comentario."
+  },
+  "expedientes": [
+    {
+      "fuente": "643",
+      "expediente": "2026-065",
+      "titulo": "Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de recursos humanos y nóminas A3NNUVA y servicio de mantenimiento",
+      "naturaleza_dominante": "licencias_con_servicios",
+      "hay_desarrollo": false,
+      "hay_ia": false,
+      "hay_web": true,
+      "hay_servicios_asociados": true,
+      "evidencia": [
+        {"doc": "PPT_01_2026-065---PPT.pdf", "pagina": 1, "cita": "Tal implantación conlleva el análisis funcional, la configuración y puesta en funcionamiento de A3INNUVA, incluida la migración de los datos existentes, hasta su total operatividad."},
+        {"doc": "PPT_01_2026-065---PPT.pdf", "pagina": 2, "cita": "El contratista será responsable de prestar un servicio personalizado de migración y traspaso completo de la base de datos del actual software A3EQUIPO a la solución A3INNUVA... deberá ofrecer atención mediante una plataforma web para la gestión de consultas operativas."}
+      ],
+      "recomendacion": "MANTENER_EN_RESULTADO",
+      "motivo": "SaaS con implantación, migración de datos y configuración reales (no es mera entrega de clave de licencia); incluye un componente web (WebServices, plataforma web de soporte). Importe sin IVA 60.450 € < 70.000 €."
+    },
+    {
+      "fuente": "643",
+      "expediente": "2026CONTRA000112",
+      "titulo": "Adquisición de tres licencias de Autodesk AEC Collection con soporte técnico (Ayuntamiento de Antequera)",
+      "naturaleza_dominante": "compra_licencias_puro",
+      "hay_desarrollo": false,
+      "hay_ia": false,
+      "hay_web": false,
+      "hay_servicios_asociados": true,
+      "evidencia": [
+        {"doc": "PCAP_01_PCAP_2026-112.pdf", "pagina": 11, "cita": "El objeto del contrato consiste en el suministro de tres licencias de Autodesk AutoCAD, con unas características y condiciones de utilización concretas, sin que se contemple el desarrollo, adaptación, personalización o implantación de soluciones informáticas adicionales."},
+        {"doc": "PCAP_01_PCAP_2026-112.pdf", "pagina": 4, "cita": "También será objeto del contrato el mantenimiento de dichas licencias bajo el cual el proveedor deberá prestar... a) Soporte técnico: Resolución de problemas y dudas a través de personal especialista."}
+      ],
+      "recomendacion": "MANTENER_EN_RESULTADO",
+      "motivo": "El propio pliego excluye expresamente desarrollo/adaptación/personalización: es compra de licencia de software comercial (CAD/BIM) con soporte técnico estándar, sin ningún componente de desarrollo, web o IA. Se mantiene por aplicación del criterio amplio (CPV división 48 = software), con el riesgo señalado en el criterio global."
+    },
+    {
+      "fuente": "643",
+      "expediente": "26/ANT/59252",
+      "titulo": "Licencia Signals ChemDraw University Edition con mantenimiento y soporte (Universidad de Sevilla)",
+      "naturaleza_dominante": "compra_licencias_puro",
+      "hay_desarrollo": false,
+      "hay_ia": false,
+      "hay_web": false,
+      "hay_servicios_asociados": true,
+      "evidencia": [
+        {"doc": "PPT_01_06_PPT.pdf", "pagina": 1, "cita": "El objeto del contrato es el suministro de licencia Signals Chemdraw University con cobertura de servicios de mantenimiento y soporte de un año, para uso con fines docentes... Soporte técnico telefónico... Actualización de versiones automáticas del software durante la vigencia del contrato."}
+      ],
+      "recomendacion": "MANTENER_EN_RESULTADO",
+      "motivo": "Renovación de licencia de software científico especializado (edición de moléculas químicas) con soporte/actualizaciones estándar; no hay desarrollo, web ni IA. Se mantiene por el criterio amplio de 'software', no es un caso de desarrollo."
+    },
+    {
+      "fuente": "643",
+      "expediente": "310/26",
+      "titulo": "Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma (Ayuntamiento de Santander)",
+      "naturaleza_dominante": "licencias_con_servicios",
+      "hay_desarrollo": false,
+      "hay_ia": false,
+      "hay_web": false,
+      "hay_servicios_asociados": true,
+      "evidencia": [
+        {"doc": "ANEXO_01_Cuadro_de_caracteristicas.pdf", "pagina": 1, "cita": "Suministro de licencias DocuWare y bolsa de horas para actuaciones técnicas de actualización, adaptación o migración de la plataforma."},
+        {"doc": "ANEXO_01_Cuadro_de_caracteristicas.pdf", "pagina": 9, "cita": "Se valorará con un máximo de 25 puntos la experiencia específica acreditada del licitador en la implantación, mantenimiento, soporte, actualización e integración de soluciones DocuWare, especialmente en entornos on premise."}
+      ],
+      "recomendacion": "MANTENER_EN_RESULTADO",
+      "motivo": "Licencias de software de gestión documental con bolsa de horas para adaptación/migración/integración: hay un componente real de servicios técnicos (no es solo clave de licencia), aunque sin desarrollo a medida ni web ni IA."
+    },
+    {
+      "fuente": "1044",
+      "expediente": "2026/CO_SSUM/0046",
+      "titulo": "Renovación soporte y mantenimiento de 10 licencias perpetuas CA-PLEX (Ayuntamiento de Vitoria-Gasteiz)",
+      "naturaleza_dominante": "servicio_mantenimiento_software",
+      "hay_desarrollo": false,
+      "hay_ia": false,
+      "hay_web": false,
+      "hay_servicios_asociados": true,
+      "evidencia": [
+        {"doc": "PPT_01_5994839_CO_Pliego_Prescripciones_Tecnicas_Particulares.pdf", "pagina": 2, "cita": "El objeto de este pliego es definir las condiciones técnicas para la contratación del soporte y mantenimiento hasta el 31 de diciembre de 2029 de 10 licencias CA-Plex 7 perpetuas que el Ayuntamiento de Vitoria-Gasteiz tiene en propiedad y con soporte vigente hasta diciembre de 2026... Para permitir la evolución de los desarrollos ante cambios de sistemas operativos es necesaria la contratación del soporte y mantenimiento."}
+      ],
+      "recomendacion": "MANTENER_EN_RESULTADO",
+      "motivo": "No es compra de licencia nueva ni desarrollo: es renovación de soporte de una plataforma de desarrollo de aplicaciones (CA-Plex) ya en propiedad, para mantener vivo el 'patrimonio de aplicaciones' existente. Mantenimiento de software en sentido estricto."
+    },
+    {
+      "fuente": "1044",
+      "expediente": "PcPG/2026/829652",
+      "titulo": "Suscripciones del software comercial de textualización y dictado Invox (Instituto de Medicina Legal de Galicia)",
+      "naturaleza_dominante": "compra_licencias_puro",
+      "hay_desarrollo": false,
+      "hay_ia": false,
+      "hay_web": false,
+      "hay_servicios_asociados": false,
+      "evidencia": [],
+      "recomendacion": "MANTENER_EN_RESULTADO",
+      "motivo": "No tiene pliego descargado (tiene_pcap=False, tiene_ppt=False en licitaciones.csv); se valora solo por título y CPV (48000000, paquetes de software). El título menciona 'textualización y dictado' (reconocimiento de voz): es software comercial que PUEDE incorporar IA (ASR), pero el título no lo afirma explícitamente -- no consta en la evidencia disponible que use o se comercialice como 'inteligencia artificial'. Se marca hay_ia=False por falta de constancia explícita, no por negación de que pueda tener componente de IA bajo el capó."
+    },
+    {
+      "fuente": "1044",
+      "expediente": "8004330008-2026-0011604",
+      "titulo": "Suministro de la plataforma GLPI en modalidad SaaS (Diputació de Tarragona)",
+      "naturaleza_dominante": "licencias_con_servicios",
+      "hay_desarrollo": false,
+      "hay_ia": false,
+      "hay_web": true,
+      "hay_servicios_asociados": true,
+      "evidencia": [
+        {"doc": "PPT_01_PPT_8004330008_2026_0011604.pdf", "pagina": 3, "cita": "L'objecte del contracte és el subministrament de la plataforma GLPI en modalitat SaaS (Software as a Service), model de distribució on les aplicacions informàtiques s'allotgen al núvol i s'utilitzen a través d'internet, amb la subscripció de les llicències dels productes GLPI i de manteniment i suport."}
+      ],
+      "recomendacion": "MANTENER_EN_RESULTADO",
+      "motivo": "Suscripción SaaS de una plataforma de gestión de TI (ticketing/ITSM), con hosting, licencias y mantenimiento avanzado reales como servicios asociados; aplicación web (se usa 'a través de internet'), sin desarrollo a medida ni IA."
+    },
+    {
+      "fuente": "1044",
+      "expediente": "914787/26",
+      "titulo": "Subscripció de llicències del programari BIMcollab (Àrea Metropolitana de Barcelona)",
+      "naturaleza_dominante": "compra_licencias_puro",
+      "hay_desarrollo": false,
+      "hay_ia": false,
+      "hay_web": false,
+      "hay_servicios_asociados": false,
+      "evidencia": [
+        {"doc": "PPT_01_914787-26_plec_t_cnic.pdf", "pagina": 2, "cita": "L'objecte de la contractació és el subministrament de les subscripcions de llicències dels programaris BIMcollab Zoom Pro (2 llicències concurrents o flotants) i BIMcollab Nexus Premium Plan (50 usuaris)."}
+      ],
+      "recomendacion": "MANTENER_EN_RESULTADO",
+      "motivo": "Renovación pura de suscripciones de software de colaboración BIM ya en uso; no hay implantación, desarrollo, web ni IA en el objeto del contrato."
+    },
+    {
+      "fuente": "1044",
+      "expediente": "CONMIX-0310/2026",
+      "titulo": "Sistema de digitalización y clasificación automática de documentos con IA + chatbot web (Ajuntament de Reus)",
+      "naturaleza_dominante": "ia_explicita",
+      "hay_desarrollo": true,
+      "hay_ia": true,
+      "hay_web": true,
+      "hay_servicios_asociados": true,
+      "evidencia": [
+        {"doc": "PCAP_01_PCAP_dilignciat.pdf", "pagina": 4, "cita": "Subministrament d'un sistema de digitalització i classificació automatitzat de documents en format paper de l'arxiu de RRHH usant IA... Subministrament d'un Assistent Virtual web o Xatbot conversacional integrat a l'espai laboral de la intranet municipal... explotant de forma intel·ligent la documentació prèviament carregada usant IA Generativa."},
+        {"doc": "PCAP_01_PCAP_dilignciat.pdf", "pagina": 6, "cita": "El pressupost s'ha calculat a partir de les hores estimades dels perfils... que participaran en la implantació del projecte i en el suport i manteniment (cap de projecte, consultor/a, programador/a...)."},
+        {"doc": "PCAP_01_PCAP_dilignciat.pdf", "pagina": 11, "cita": "Cap de projecte d'implantació: El contractista designarà un/a cap de projecte... que s'encarregarà de la direcció material del projecte d'implantació."}
+      ],
+      "recomendacion": "MANTENER_EN_RESULTADO",
+      "motivo": "Caso más fuerte de los 13: IA explícita (digitalización con IA + IA Generativa en un chatbot), componente web (asistente virtual web/intranet) y una fase de implantación real con perfil de programador asignado. Cumple los tres ejes del enunciado (software, web, IA) simultáneamente."
+    },
+    {
+      "fuente": "1044",
+      "expediente": "2611MS04",
+      "titulo": "Renovació subscripció llicències Red Hat Enterprise Linux + JBoss (CCMA)",
+      "naturaleza_dominante": "compra_licencias_puro",
+      "hay_desarrollo": false,
+      "hay_ia": false,
+      "hay_web": false,
+      "hay_servicios_asociados": false,
+      "evidencia": [
+        {"doc": "PPT_01_PPT_2611MS04.pdf", "pagina": 1, "cita": "L'objecte d'aquesta concurrència és la contractació... del Subministrament de La subscripció de llicències de Redhat per a la Corporació Catalana de Mitjans Audiovisuals, SA... Renovar per una any més les subscripcions de les llicències de RedHat."}
+      ],
+      "recomendacion": "MANTENER_EN_RESULTADO",
+      "motivo": "Renovación simple de suscripciones de licencias de sistema operativo/middleware (software de infraestructura), sin ningún servicio adicional, desarrollo, web ni IA."
+    },
+    {
+      "fuente": "1044",
+      "expediente": "006_26001719",
+      "titulo": "Servei d'oficina tècnica per a projectes web i solucions tecnològiques digitals (Institut de Cultura de Barcelona)",
+      "naturaleza_dominante": "web_explicita",
+      "hay_desarrollo": false,
+      "hay_ia": false,
+      "hay_web": true,
+      "hay_servicios_asociados": true,
+      "evidencia": [
+        {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 1, "cita": "Servei d'oficina tècnica especialitzada en la planificació, coordinació i seguiment de projectes web, aplicacions i altres... suport a la definició de solucions tecnològiques en l'àmbit digital."},
+        {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 3, "cita": "El servei es configura com un suport especialitzat a les funcions pròpies dels equips interns de l'ICUB, SENSE INCLOURE EN CAP CAS LA REALITZACIÓ DIRECTA DE DESENVOLUPAMENTS TECNOLÒGICS, i amb l'objectiu de reforçar el model de gestió dels projectes digitals mitjançant l'aportació de capacitat tècnica i de coordinació."}
+      ],
+      "recomendacion": "MANTENER_EN_RESULTADO",
+      "motivo": "HALLAZGO IMPORTANTE: el PCAP (p.3) dice literalmente que el servicio NO incluye en ningún caso la realización directa de desarrollos tecnológicos -- es oficina técnica de coordinación/supervisión de proyectos web ajenos, no desarrollo web en sí. Se recomienda mantener porque sigue siendo un servicio 'relacionado con desarrollo web' (coordinación y definición de soluciones tecnológicas digitales) en el sentido amplio del enunciado, pero debe documentarse que no es desarrollo directo -- la clasificación previa en revision_manual.py ('ámbito confirmado... web explícito') se apoyaba en el título sin citar esta matización del PCAP."
+    },
+    {
+      "fuente": "643",
+      "expediente": "2026000129/SERV/HAC",
+      "titulo": "Servicio de mantenimiento del sistema de firma electrónica biométrica (VIDsigner) y control de presencia (Evalos 8) (Ayuntamiento de Burgos)",
+      "naturaleza_dominante": "servicio_mantenimiento_software",
+      "hay_desarrollo": false,
+      "hay_ia": false,
+      "hay_web": false,
+      "hay_servicios_asociados": true,
+      "evidencia": [
+        {"doc": "PCAP_01_PCAP.pdf", "pagina": 3, "cita": "Lote 1: Mantenimiento de la aplicación de firma electrónica biométrica VIDsigner (Validated ID). Lote 2: Mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek). CPV: Lote 1: 72500000 (Servicios informáticos), 72200000 (Servicios de programación de software y consultoría); Lote 2: 72267000 (Servicios de mantenimiento y reparación de software)."}
+      ],
+      "recomendacion": "MANTENER_EN_RESULTADO",
+      "motivo": "Mantenimiento de software con nombre de producto explícito en ambos lotes (software = CPV de mantenimiento de software); sin desarrollo nuevo, web ni IA. Se separó a frontera.csv por tener 2 lotes reales, no por duda de ámbito (ambos lotes son software)."
+    },
+    {
+      "fuente": "643",
+      "expediente": "LIC_000014/2026",
+      "titulo": "Subministrament d'equipament informàtic i llicència d'Autocad LT (Consell Insular de Menorca)",
+      "naturaleza_dominante": "mixto_hardware_software",
+      "hay_desarrollo": false,
+      "hay_ia": false,
+      "hay_web": false,
+      "hay_servicios_asociados": false,
+      "evidencia": [
+        {"doc": "PCAP_01_PCAP.pdf", "pagina": 2, "cita": "1.1 Objecte del contracte: Subministrament d'equipament informàtic i llicència d'Autocad LT."},
+        {"doc": "PPT_01_PPT.pdf", "pagina": 9, "cita": "El programari subministrat AutoCAD LT ha de permetre l'accés, l'extracció i la reutilització de tota la informació generada... Suport a la instal·lació, configuració i activació al lloc de feina corresponent."}
+      ],
+      "recomendacion": "MANTENER_PENDIENTE",
+      "motivo": "Contrato de 7 lotes: 6 lotes de hardware (portátiles, sobremesa, monitor, apuntador, mochilas, punto de acceso Wi-Fi) por 13.685,56 € y solo el lote 4 (licencia AutoCAD LT) es software, por 1.500,00 € -- menos del 10% del importe total (15.185,56 €). El objeto está claramente dominado por equipamiento informático; la licencia de software es incidental. Se mantiene en pendientes.csv sin forzar una decisión, de acuerdo con la decisión original en revision_manual.py (confirmado con el detalle exacto de importes por lote, no disponible en la revisión original)."
+    }
+  ]
+}

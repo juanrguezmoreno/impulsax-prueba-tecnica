@@ -1,0 +1,166 @@
+{
+  "auditado_utc": "2026-12-01T18:30:00Z",
+  "resumen": {
+    "criticos": 0,
+    "importantes": 2,
+    "menores": 2,
+    "ok": 11
+  },
+  "hallazgos": [
+    {
+      "gravedad": "OK",
+      "area": "Coherencia de recuentos",
+      "fichero": "data/processed/candidates.json, licitaciones.csv, frontera.csv, pendientes.csv, excluidos.csv",
+      "afirmacion_auditada": "meta.recuentos = {licitaciones:11, frontera:1, excluidos:1443, pendientes:104}, num_candidatos_totales=1559",
+      "observado": "11+1+1443+104 = 1559 filas reales contadas en los 4 CSV con csv.DictReader; coincide exactamente con num_candidatos_totales y con len(candidatos) en candidates.json.",
+      "esperado": "Igual",
+      "comprobacion": "python: suma de filas de los 4 CSV == len(data['candidatos']) == meta.num_candidatos_totales",
+      "recomendacion": "Ninguna."
+    },
+    {
+      "gravedad": "OK",
+      "area": "Coherencia del día objetivo",
+      "fichero": "validation.md §6 ('566 candidatos del día objetivo en total, de los cuales 40 tuvieron CPV o keyword')",
+      "afirmacion_auditada": "566 candidatos con en_dia_objetivo=True; 40 de ellos con tiene_senal_ambito=True",
+      "observado": "Recalculado directamente sobre candidates.json: 566 candidatos con en_dia_objetivo=True, de los cuales exactamente 40 tienen tiene_senal_ambito=True. También se comprobó que la suma de filas con en_dia_objetivo=True en los 4 CSV es 566.",
+      "esperado": "Igual",
+      "comprobacion": "python: filter(candidatos, en_dia_objetivo) -> 566; filter adicional tiene_senal_ambito -> 40",
+      "recomendacion": "Ninguna."
+    },
+    {
+      "gravedad": "OK",
+      "area": "motivo_final",
+      "fichero": "los 4 CSV de data/processed/",
+      "afirmacion_auditada": "Implícita: todo registro final debe llevar un motivo documentado.",
+      "observado": "0 filas con motivo_final vacío o ausente en licitaciones.csv (11/11), frontera.csv (1/1), pendientes.csv (104/104) y excluidos.csv (1443/1443).",
+      "esperado": "100% de las filas con motivo_final no vacío",
+      "comprobacion": "python: csv.DictReader sobre los 4 ficheros, comprobando r['motivo_final'].strip()",
+      "recomendacion": "Ninguna."
+    },
+    {
+      "gravedad": "OK",
+      "area": "Importe < 70.000 € en licitaciones.csv",
+      "fichero": "data/processed/licitaciones.csv",
+      "afirmacion_auditada": "Criterio definitivo: presupuesto sin IVA estrictamente inferior a 70.000 €",
+      "observado": "Las 11 filas de licitaciones.csv tienen importe_sin_iva entre 21.098,00 € y 60.450,00 €; ninguna >= 70.000 €.",
+      "esperado": "Ninguna fila con importe_sin_iva >= 70000",
+      "comprobacion": "python: float(r['importe_sin_iva']) for r in licitaciones.csv, max = 60450.0",
+      "recomendacion": "Ninguna."
+    },
+    {
+      "gravedad": "OK",
+      "area": "ambito_confirmado vs src/revision_manual.py",
+      "fichero": "data/processed/*.csv vs src/revision_manual.py (REVISION dict)",
+      "afirmacion_auditada": "El campo ambito_confirmado de cada CSV refleja fielmente la decisión manual documentada en revision_manual.py.",
+      "observado": "0 discrepancias en los 40 expedientes presentes en REVISION al comparar contra las 4 columnas CSV (True/False/'' se mapean exactamente a True/False/None).",
+      "esperado": "0 discrepancias",
+      "comprobacion": "python: import revision_manual; comparar REVISION[(fuente,expediente)]['ambito_confirmado'] contra el valor de la columna para cada fila de los 4 CSV",
+      "recomendacion": "Ninguna."
+    },
+    {
+      "gravedad": "OK",
+      "area": "fecha_publicacion_inicial vs en_dia_objetivo",
+      "fichero": "los 4 CSV",
+      "afirmacion_auditada": "en_dia_objetivo=True implica fecha_publicacion_inicial=2026-11-24",
+      "observado": "0 filas con en_dia_objetivo=True y fecha_publicacion_inicial distinta de 2026-11-24, entre las 566 filas con en_dia_objetivo=True.",
+      "esperado": "0 discrepancias",
+      "comprobacion": "python: filtrar en_dia_objetivo=='True' y comprobar fecha_publicacion_inicial=='2026-11-24'",
+      "recomendacion": "Ninguna."
+    },
+    {
+      "gravedad": "OK",
+      "area": "Duplicados entre CSV (cross-file)",
+      "fichero": "los 4 CSV",
+      "afirmacion_auditada": "Implícita: un expediente no debería aparecer en más de un CSV de salida.",
+      "observado": "0 pares (fuente, expediente) presentes en más de uno de los 4 CSV.",
+      "esperado": "0",
+      "comprobacion": "python: construir set de ficheros por clave (fuente,expediente) y comprobar que cada clave está en un solo fichero",
+      "recomendacion": "Ninguna."
+    },
+    {
+      "gravedad": "IMPORTANTE",
+      "area": "Duplicados DENTRO del mismo CSV (colisión de expediente entre órganos distintos)",
+      "fichero": "data/processed/excluidos.csv (12 pares), data/processed/pendientes.csv (1 par)",
+      "afirmacion_auditada": "validation.md §3.2 documenta y da por corregido el bug de colisión de ContractFolderID citando UN solo caso resuelto ('2026-065' / Gerencia Calviá 2000 vs Autoridad Portuaria de Bahía de Algeciras) mediante la clave de agregación (ContractFolderID, órgano); no se menciona que el mismo patrón de colisión de número de expediente entre órganos DISTINTOS sigue presente, de forma esperada y correcta, en el resultado final.",
+      "observado": "13 pares (fuente, expediente) aparecen DOS VECES dentro del mismo CSV de salida, correspondiendo cada vez a un órgano distinto con título distinto (p.ej. ('643','1520/2026') = 'Mancomunidad Ribera Izquierda del Ebro, suministro gasóleo' Y 'Ayuntamiento de Puebla de la Calzada, actuación musical Mojinos Escozóos'; 12 pares en excluidos.csv, 1 en pendientes.csv -- ('1044','2026/121') = 'Andalucía Emprende' y 'Universitat de Barcelona'). Son registros correctos y distintos (la deduplicación por (ContractFolderID, órgano) funciona bien, no están fusionados), pero la columna 'expediente' por sí sola NO es una clave única dentro de un CSV de salida.",
+      "esperado": "O bien (a) el informe documenta explícitamente que (fuente, expediente) no es clave única y que hace falta añadir 'organo' para desambiguar, o (b) se añade una columna de identificador único interno.",
+      "comprobacion": "python: agrupar filas de cada CSV por (fuente, expediente) y listar los grupos con más de una fila; se verificó manualmente que corresponden a órganos y títulos distintos, no a una fusión incorrecta.",
+      "recomendacion": "Añadir una nota en validation.md (o en el propio CSV, como columna adicional) advirtiendo que (fuente, expediente) no es una clave única dentro de excluidos.csv/pendientes.csv, para evitar que un consumidor del CSV (p.ej. un script de búsqueda por expediente) recupere la fila equivocada. No afecta a licitaciones.csv ni frontera.csv (0 colisiones ahí)."
+    },
+    {
+      "gravedad": "IMPORTANTE",
+      "area": "Consistencia de la frase de alcance en revision_manual.py",
+      "fichero": "src/revision_manual.py (docstring) y validation.md §6",
+      "afirmacion_auditada": "El docstring de revision_manual.py dice 'Alcance de la revisión: TODOS los expedientes cuya primera publicación es exactamente el 24/11/2026... y que tienen alguna señal automática de ámbito (36 candidatos)'.",
+      "observado": "El número correcto, verificado contra candidates.json y contra el propio diccionario REVISION, es 40, no 36. validation.md §6 SÍ usa la cifra correcta (40) y aclara explícitamente '40 candidatos... de los cuales 40 tuvieron CPV o keyword' (25 confirmados + 13 descartados + 2 dudosos = 40). El mismo docstring (línea 21) dice también '13 de estos 36 candidatos se verificaron ADEMÁS contra su ficha oficial', pero el recuento real de entradas con verificado_oficialmente=True en REVISION es 14, no 13 -- coincide exactamente con las 14 verificaciones de verificacion_oficial_fase2.json. Los dos números (36 y 13) son consistentes entre sí y con una versión anterior del fichero: validation.md §3.2 explica que 4 candidatos nuevos entraron tras corregir el bug de colisión de ContractFolderID (36+4=40), y uno de ellos (2026-065) se verificó oficialmente (13+1=14). El docstring simplemente no se actualizó tras ese fix.",
+      "esperado": "El docstring debería decir 40 candidatos y 14 verificados, igual que validation.md y que el recuento real.",
+      "comprobacion": "python: len(revision_manual.REVISION) == 40; sum(verificado_oficialmente==True) == 14; grep '36 candidatos' en src/revision_manual.py líneas 11 y 21",
+      "recomendacion": "Corregir el docstring de src/revision_manual.py de '36 candidatos' a '40 candidatos' para que coincida con el código y con validation.md. Es un desajuste de documentación, no de datos: el diccionario REVISION en sí tiene las 40 entradas correctas y el CSV final es correcto; solo el comentario está desactualizado."
+    },
+    {
+      "gravedad": "MENOR",
+      "area": "Verificación de hash de documentos (fuente 1044)",
+      "fichero": "research/evidence/documentos_descargados.json",
+      "afirmacion_auditada": "Implícita: todo documento descargado se verifica contra su hash.",
+      "observado": "Los 12 documentos (PCAP+PPT) de los 6 expedientes de la fuente 1044 presentes en licitaciones.csv/frontera.csv tienen document_hash_xml=None (no se pudo comprobar integridad porque la plataforma autonómica de origen no publica DocumentHash en el XML), frente a los documentos de la fuente 643, que sí llevan document_hash_coincide=True en todos los casos. No se detectó ningún document_hash_coincide=False (ninguna discrepancia real) ni ningún curl_exit/http_code distinto de éxito en los 13 expedientes revisados.",
+      "esperado": "Esto ya está documentado explícitamente como limitación conocida en research/sources.md línea 392 ('Sin verificación de integridad en la fuente 1044: no publica DocumentHash') y línea 455, así que no es un hallazgo nuevo -- se registra aquí solo para confirmar que la limitación documentada se cumple exactamente como se describe, sin sorpresas (p.ej. ningún documento de 643 sin hash, ningún documento de 1044 con hash).",
+      "comprobacion": "python: iterar documentos_descargados.json, contar document_hash_xml is None agrupado por fuente",
+      "recomendacion": "Ninguna acción necesaria; es una limitación ya documentada y correctamente delimitada a la fuente 1044."
+    },
+    {
+      "gravedad": "MENOR",
+      "area": "Tamaños y hashes de los ZIP de origen (research/sources.md / CLAUDE.md)",
+      "fichero": "data/raw/*.zip",
+      "afirmacion_auditada": "sources.md y CLAUDE.md citan tamaños exactos (191.929.970 B y 14.049.396 B) y SHA-256 (37f6ba6f...9727 y e5289439...7087) de los dos ZIP de origen.",
+      "observado": "Se recalcularon ambos: tamaño en disco coincide exactamente byte a byte; SHA-256 recalculado con hashlib coincide exactamente con el citado en ambos documentos para ambos ficheros.",
+      "esperado": "Coincidencia exacta",
+      "comprobacion": "python: hashlib.sha256 sobre los dos ficheros de data/raw/, comparado con el texto literal de CLAUDE.md y sources.md",
+      "recomendacion": "Ninguna; se incluye como verificación positiva (OK), reclasificado aquí como MENOR solo porque implicó releer y volcar un hash completo, no porque haya ningún defecto."
+    },
+    {
+      "gravedad": "OK",
+      "area": "verificacion_oficial_fase2.json -- cobertura e importes",
+      "fichero": "research/evidence/verificacion_oficial_fase2.json",
+      "afirmacion_auditada": "'14 expedientes verificados... los 12 candidatos que acabaron en licitaciones.csv o frontera.csv, más S-04790-2026 y el caso de importes intercambiados' (validation.md §7); '14/14 con fecha... confirmada; 13/14 con presupuesto exacto, 1/14 con la discrepancia de §4'",
+      "observado": "El fichero tiene exactamente 14 entradas en 'verificaciones'. Se comprobó que corresponden a: los 11 expedientes de licitaciones.csv + el 1 de frontera.csv + LIC_000014/2026 (pendientes.csv) + S-04790-2026 (excluidos.csv) = 14. El único con coincide_con_xml=false es PcPG/2026/829652, con la discrepancia de importes IVA ya documentada (24.000€ sin IVA / 29.040€ con IVA, exactamente como aparece corregido en licitaciones.csv). Los importes de las otras 13 verificaciones coinciden exactamente (diferencia < 0,01 €) con los valores de importe_sin_iva en los CSV correspondientes.",
+      "esperado": "Igual",
+      "comprobacion": "python: cruzar verificaciones[] contra licitaciones.csv/frontera.csv/pendientes.csv/excluidos.csv por (fuente,expediente); comparar importe_sin_iva",
+      "recomendacion": "Ninguna."
+    },
+    {
+      "gravedad": "OK",
+      "area": "documentos_descargados.json -- fallos y cobertura PCAP/PPT",
+      "fichero": "research/evidence/documentos_descargados.json",
+      "afirmacion_auditada": "Implícita: todo expediente de licitaciones.csv/frontera.csv con tiene_pcap/tiene_ppt=True debería tener su PCAP/PPT realmente descargado y sin fallos; PcPG/2026/829652 es el único sin pliegos.",
+      "observado": "13 expedientes en el fichero (los 11 de licitaciones.csv + 1 de frontera.csv + 1 de pendientes.csv revisado). 0 documentos con resultado distinto de 'OK', 0 con curl_exit distinto de 0, 0 con document_hash_coincide=False (salvo el caso ya conocido sin hash disponible). PcPG/2026/829652 tiene 0 documentos listados, consistente con tiene_pcap=False/tiene_ppt=False en licitaciones.csv. Ningún expediente de licitaciones.csv carece de PCAP o PPT.",
+      "esperado": "Igual",
+      "comprobacion": "python: iterar documentos_descargados.json, filtrar por resultado != 'OK' y por document_hash_coincide == False explícito",
+      "recomendacion": "Ninguna."
+    },
+    {
+      "gravedad": "OK",
+      "area": "Tests automatizados",
+      "fichero": "tests/",
+      "afirmacion_auditada": "validation.md: '57 tests (41 nuevos + 16 de la Fase 1)'",
+      "observado": "`.venv/Scripts/python.exe -m unittest discover -s tests` ejecuta 57 tests, todos OK (0 fallos, 0 errores). No se ejecutó pipeline.py ni clasificar.py, conforme a la instrucción de no sobrescribir datos.",
+      "esperado": "57 tests, todos OK",
+      "comprobacion": "Ejecución directa del comando; salida: 'Ran 57 tests in 0.013s \\n OK'",
+      "recomendacion": "Ninguna."
+    },
+    {
+      "gravedad": "OK",
+      "area": "Afirmaciones de cobertura total ('todos'/'completo'/'exhaustivo')",
+      "fichero": "research/validation.md, research/sources.md",
+      "afirmacion_auditada": "Búsqueda de frases que afirmen cobertura completa/exhaustiva sin respaldo.",
+      "observado": "Todas las ocurrencias de 'exhaustiv-' encontradas niegan explícitamente la exhaustividad ('cobertura razonada, no exhaustiva'; 'las keywords no son exhaustivas en ningún idioma'; 'no es una re-derivación exhaustiva del resultado por otra vía... no se puede afirmar con esto que no queden más huecos de cobertura'). El único 'todos' potencialmente fuerte es 'en los 14 casos verificados ninguno mostró una fecha anterior' y 'todos los CRC correctos' (ZipFile.testzip, comprobación objetiva y correcta) y 'todos coincidieron exactamente con su XML' (5 catalanes + 2 vascos, referido explícitamente solo a esa muestra, no a toda la fuente 1044). validation.md §9 dedica una sección completa a enumerar limitaciones de cobertura no cerradas (búsqueda complementaria acotada a 2 de ~12 filtros CPV posibles; riesgo de publicación anterior al mes no cerrado para los 566 candidatos no verificados oficialmente; posibles colisiones de ContractFolderID no detectadas).",
+      "esperado": "Ninguna afirmación de cobertura total sin matizar su alcance real.",
+      "comprobacion": "grep -n -i 'todos\\|completo\\|exhaustiv' sobre ambos ficheros, lectura de cada ocurrencia en contexto",
+      "recomendacion": "Ninguna; el informe es consistentemente cauto y declara sus propios límites. Único matiz: el docstring desactualizado de revision_manual.py (ver hallazgo IMPORTANTE arriba) sí usa una cifra ('36 candidatos') que ya no es la real, aunque no es una afirmación de 'cobertura total' sino un número concreto desactualizado."
+    }
+  ],
+  "tests": {
+    "ejecutados": 57,
+    "resultado": "OK -- 57/57 tests pasan (0 fallos, 0 errores). Ejecutado con `.venv/Scripts/python.exe -m unittest discover -s tests`; no se ejecutó pipeline.py ni clasificar.py por instrucción explícita."
+  },
+  "conclusion": "No se encontraron hallazgos CRÍTICOS: todos los recuentos declarados en sources.md y validation.md (tamaños y SHA-256 de los ZIP de origen, 1559 candidatos totales, 566 del día objetivo, 40 con señal de ámbito, 14 verificaciones oficiales, 57 tests) se reprodujeron exactamente al recalcularlos de forma independiente contra los ficheros reales, y los 4 CSV de salida son internamente consistentes (motivo_final siempre presente, ambito_confirmado fiel a revision_manual.py, ningún importe>=70.000€ en licitaciones.csv, ninguna fecha fuera del 24/11 en filas en_dia_objetivo=True, 0 duplicados entre CSV distintos). Se encontraron 2 hallazgos IMPORTANTES, ninguno de los cuales afecta al resultado final (las 11 licitaciones y la fila de frontera siguen siendo correctas): (1) 13 pares (fuente, expediente) duplicados DENTRO de excluidos.csv/pendientes.csv por colisión del número de expediente entre órganos distintos -- el mismo patrón de bug ya documentado y corregido en el pipeline para un caso (2026-065), pero no advertido como seguir presente, de forma esperada, en otros 13 pares del resultado; y (2) el docstring de src/revision_manual.py dice '36 candidatos' cuando el recuento real y correcto (confirmado en el código y en validation.md) es 40. Ambos son desajustes de documentación/advertencia, no errores de los datos o del cálculo."
+}

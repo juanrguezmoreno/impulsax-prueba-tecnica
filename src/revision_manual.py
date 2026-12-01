@@ -8,7 +8,8 @@ revisión, expediente por expediente, leyendo título/objeto/lotes.
 
 Alcance de la revisión: TODOS los expedientes cuya primera publicación es
 exactamente el 24/11/2026 (`en_dia_objetivo`) y que tienen alguna señal
-automática de ámbito (36 candidatos). Para los de la ventana de contexto
+automática de ámbito (40 candidatos: 25 confirmados, 13 descartados como
+falsos positivos, 2 dudosos). Para los de la ventana de contexto
 (23/25-11, sin ser el día exacto) no se hizo revisión individual uno a uno:
 quedan en `pendientes.csv` con la señal automática tal cual, sin
 `ambito_confirmado` — es una decisión de alcance explícita (ver
@@ -18,7 +19,7 @@ Cada entrada documenta el MOTIVO de la decisión, citando qué del título/objet
 lotes la sostiene. `None` significa "revisado, pero no se puede decidir sin
 más información" -> va a pendientes.csv, nunca a licitaciones ni excluidos.
 
-13 de estos 36 candidatos se verificaron ADEMÁS contra su ficha oficial vía
+14 de estos 40 candidatos se verificaron ADEMÁS contra su ficha oficial vía
 Playwright (fecha de publicación y presupuesto exactos) — ver
 `research/evidence/verificacion_oficial_fase2.json`. Uno de ellos reveló un
 hallazgo importante: el expediente `PcPG/2026/829652` (Galicia, fuente 1044)

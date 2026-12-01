@@ -1,0 +1,60 @@
+{
+  "fuente": "1044",
+  "expediente": "2026/CO_SSUM/0046",
+  "carpeta": "data/documents/1044_2026_CO_SSUM_0046",
+  "documentos_analizados": [
+    {"fichero": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "tipo": "PCAP", "paginas": 65, "legible": true},
+    {"fichero": "PPT_01_5994839_CO_Pliego_Prescripciones_Tecnicas_Particulares.pdf", "tipo": "PPT", "paginas": null, "legible": true}
+  ],
+  "bloque_1_que_piden": {
+    "resumen": "Renovación del soporte y mantenimiento de 10 licencias perpetuas del software CA-PLEX (herramienta de desarrollo de aplicaciones) para el Departamento de Modernización de la Administración (TI) del Ayuntamiento de Vitoria-Gasteiz.",
+    "trabajos": ["Renovación anual de soporte y mantenimiento de 10 licencias perpetuas CA-PLEX durante 2027-2029"],
+    "citas": [
+      {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 5, "cita": "Objeto del contrato: RENOVACIÓN SOPORTE Y MANTENIMIENTO DE 10 LICENCIAS PERPETUAS CA-PLEX. Código CPV: 48218000"}
+    ]
+  },
+  "bloque_2_cuanto_pagan": {
+    "importe_sin_iva": 44628.09,
+    "importe_con_iva": 54000.00,
+    "iva_pct": 21,
+    "valor_estimado": 44628.09,
+    "duracion": "36 meses, del 1 de enero de 2027 al 31 de diciembre de 2029",
+    "prorrogas": "No",
+    "forma_de_pago": "Pago anual, sin abonos a cuenta",
+    "citas": [
+      {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 6, "cita": "Presupuesto base de licitación (IVA incluido) Tipo de licitación: 44.628,09€ IVA: 9.371,91€ TOTAL: 54.000,00€. Valor estimado del contrato (IVA excluido) Tipo de licitación: 44.628,09€. Importe de eventuales prórrogas: 0,00€"},
+      {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 6, "cita": "Plazos de ejecución y plazos parciales: 36 meses desde el 1 de enero de 2027 al 31 de diciembre de 2029. Prórrogas: No"},
+      {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 8, "cita": "Régimen de abono del precio: Abonos a cuenta: NO. Periodicidad del pago: Pago anual"}
+    ]
+  },
+  "bloque_3_baremo": {
+    "criterios": [
+      {"criterio": "Oferta económica", "puntos": "máximo 75,00", "como_se_calcula": "Puntuación oferta = puntuación máxima × (Baja oferta / Baja máxima). Si la baja máxima ofertada es inferior al 10%, se fija ese parámetro en 10%."},
+      {"criterio": "Mejoras — años de experiencia", "puntos": "hasta 10,00", "como_se_calcula": "2 puntos por año de experiencia que supere los 5 años (no se admiten fracciones de año)"},
+      {"criterio": "Mejoras — consultas fuera de soporte oficial", "puntos": "hasta 15,00", "como_se_calcula": "0,5 puntos por cada consulta que pueda realizarse fuera del soporte oficial durante el periodo de ejecución del contrato"}
+    ],
+    "formula_precio": "Puntuación oferta = Puntuación máxima × (Baja oferta / Baja máxima), donde Baja oferta = % de baja de la oferta a valorar y Baja máxima = mayor % de baja de las ofertas admitidas (mínimo 10% si la baja máxima real es menor)",
+    "baja_temeraria": "El Departamento gestor, según el artículo 149 LCSP 2017, puede apreciar anormalidad; se rechazan ofertas anormalmente bajas que vulneren normativa de subcontratación o incumplan obligaciones medioambientales, sociales o laborales (art. 201 LCSP 2017). No se transcribe el umbral porcentual exacto en el extracto disponible.",
+    "citas": [
+      {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 11, "cita": "CRITERIO: Oferta económica Puntuación Máxima: máximo 75,00 puntos. CRITERIO: Mejoras Puntuación Máxima: máximo 25,00 puntos. 2.1. 2 puntos por año de experiencia que supere los 5 años... 10,00 puntos. 2.2. 0,5 puntos por cada consulta... 15,00 puntos. TOTAL PUNTUACIÓN: 100,00 puntos"},
+      {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 13, "cita": "se comprueba que son anormalmente bajas porque vulneran la normativa sobre subcontratación o no cumplen las obligaciones aplicables en materia medioambiental, social o laboral"}
+    ]
+  },
+  "bloque_4_cierre": {
+    "fecha_limite": "2026-12-16",
+    "hora_limite": "14:00",
+    "lugar_presentacion": "Plataforma de Contratación de Euskadi, https://www.contratacion.euskadi.eus, exclusivamente electrónica",
+    "origen_fecha": "XML",
+    "citas": [
+      {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 19, "cita": "La dirección de la Plataforma de contratación de Euskadi para la presentación de ofertas electrónicas es la siguiente: https://www.contratacion.euskadi.eus"}
+    ]
+  },
+  "naturaleza_del_contrato": "compra_licencias_puro",
+  "discrepancias": [
+    {"campo": "importe_con_iva", "valor_pliego": "54000.00", "valor_xml": "no publicado (fuente 1044 no incluye TotalAmount)", "nota": "El importe con IVA solo se obtiene del pliego; confirma la limitación ya documentada de la fuente 1044."}
+  ],
+  "campos_no_encontrados": ["umbral porcentual exacto de la baja temeraria"],
+  "notas": [
+    "CA-PLEX es una plataforma de desarrollo de aplicaciones (bajo código / low-code) de Broadcom/CA Technologies; es renovación de licencias de una herramienta de desarrollo de software, sin desarrollo propio en este contrato."
+  ]
+}

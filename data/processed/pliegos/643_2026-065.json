@@ -1,0 +1,271 @@
+{
+  "fuente": "643",
+  "expediente": "2026-065",
+  "carpeta": "data/documents/643_2026-065",
+  "documentos_analizados": [
+    {
+      "fichero": "PCAP_01_2026-065-PCAP.pdf",
+      "tipo": "PCAP",
+      "paginas": 20,
+      "legible": true
+    },
+    {
+      "fichero": "PPT_01_2026-065---PPT.pdf",
+      "tipo": "PPT",
+      "paginas": 7,
+      "legible": true
+    },
+    {
+      "fichero": "ANEXO_01_20260331_DECLARACION_RESPONSABLE.pdf",
+      "tipo": "ANEXO",
+      "paginas": 3,
+      "legible": true
+    },
+    {
+      "fichero": "ANEXO_02_MODELO_OFERTA.xlsx.pdf",
+      "tipo": "ANEXO",
+      "paginas": null,
+      "legible": false
+    }
+  ],
+  "bloque_1_que_piden": {
+    "resumen": "Calvia 2000, S.A. licita un contrato mixto de suministro y servicio para migrar su gestion de RRHH y nominas desde A3EQUIPO (instalado en intranet) a A3INNUVA Laboral-Nominas en modalidad SaaS, para hasta 800 trabajadores y 8 usuarios concurrentes, incluyendo los modulos de gestion de la formacion y de WebServices. El adjudicatario debe hacer el analisis funcional, la configuracion, la migracion completa de los datos y la puesta en marcha en un maximo de 30 dias naturales. Durante los 3 anos de contrato debe prestar soporte y mantenimiento anual (actualizaciones, cambios legales, atencion al usuario e incidencias) con disponibilidad del 99,9% y ANS con penalidades. Se exige ser Partner Gold de Wolters Kluwer para A3INNUVA, certificaciones ISO 9001/14001/27001 y ENS nivel medio, mas formacion continua a los usuarios finales.",
+    "trabajos": [
+      "Implantacion de A3Innuva Laboral - Nominas (hasta 800 trabajadores) en modalidad de suscripcion SaaS para 8 usuarios concurrentes",
+      "Suministro del modulo de gestion de la formacion y del modulo de WebServices (integracion con aplicaciones externas)",
+      "Analisis funcional, configuracion y puesta en funcionamiento hasta total operatividad (maximo 30 dias naturales desde el inicio)",
+      "Migracion y traspaso completo de la base de datos de A3EQUIPO a A3INNUVA, con revision de datos migrados y acompanamiento de tecnico especialista",
+      "Servicio anual de soporte y mantenimiento: instalacion de actualizaciones y cambios legales, atencion al usuario e incidencias",
+      "Atencion al cliente minimo de lunes a viernes de 9:00 a 16:00 en castellano, por telefono, correo electronico y plataforma web",
+      "Cumplimiento de ANS: disponibilidad mensual del 99,9%; incidencias clasificadas en critica/alta/media/baja con tiempos de respuesta 30 min/2 h/1 dia habil/1 semana y resolucion 2 h/1 dia habil/1 semana/2 semanas",
+      "Formacion gradual y a demanda sobre A3INNUVA, impartida por especialista con experiencia minima de 5 anos",
+      "Aportacion de equipo de trabajo con perfiles, funciones y CV; demostracion practica como parte de los criterios de adjudicacion",
+      "Tratamiento de datos personales como encargado de tratamiento (RGPD) y firma simultanea del contrato de acceso a datos"
+    ],
+    "citas": [
+      {
+        "doc": "PPT_01_2026-065---PPT.pdf",
+        "pagina": 1,
+        "cita": "El objetivo del presente pliego tecnico es describir las especificaciones, caracteristicas y necesidades tecnicas para la implantacion del programa informatico de gestion de recursos humanos A3Innuva Laboral - Nominas (hasta 800 trabajadores) junto con el modulo de gestion de la formacion y el modulo de WebServices (que permitira integrarlo con aplicaciones externas) en la modalidad de suscripcion (SaaS) para 8 usuarios concurrentes."
+      },
+      {
+        "doc": "PPT_01_2026-065---PPT.pdf",
+        "pagina": 1,
+        "cita": "Tal implantacion conlleva el analisis funcional, la configuracion y puesta en funcionamiento de A3INNUVA, incluida la migracion de los datos existentes, hasta su total operatividad. Asimismo, la empresa adjudicataria debera ofrecer un servicio de mantenimiento dando soporte tecnico a la misma durante la totalidad del periodo de servicio que se exige."
+      },
+      {
+        "doc": "PPT_01_2026-065---PPT.pdf",
+        "pagina": 2,
+        "cita": "El contratista sera responsable de prestar un servicio personalizado de migracion y traspaso completo de la base de datos del actual software A3EQUIPO a la solucion A3INNUVA."
+      },
+      {
+        "doc": "PPT_01_2026-065---PPT.pdf",
+        "pagina": 4,
+        "cita": "Prioridad Critica Alta Media Baja / Tiempo respuesta 30 minutos 2 horas 1 dia habil 1 semana / Tiempo resolucion 2 horas* 1 dia habil 1 semana 2 semanas"
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 1,
+        "cita": "OBJETO DEL CONTRATO: CONTRATO MIXTO DE SUMINISTRO EN MODALIDAD SAAS DE LA APLICACION DE GESTION DE RECURSOS HUMANOS Y NOMINAS A3INNUVA Y SERVICIO DE MANTENIMIENTO"
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 6,
+        "cita": "F.5. HABILITACION EMPRESARIAL O PROFESIONAL EXIGIDA: Partner Gold de Wolters Kluwer para la solucion A3INNUVA"
+      }
+    ]
+  },
+  "bloque_2_cuanto_pagan": {
+    "importe_sin_iva": 60450.0,
+    "importe_con_iva": 73144.5,
+    "iva_pct": 21.0,
+    "valor_estimado": 60450.0,
+    "duracion": "3 anos desde la formalizacion del contrato. El plazo maximo para la migracion y puesta en funcionamiento es de 30 dias naturales desde el inicio del contrato. Anualidades: 2027 22.150,00 EUR; 2028 19.150,00 EUR; 2029 19.150,00 EUR (IVA no incluido).",
+    "prorrogas": "No se admite prorroga del contrato (casilla 'Admision de prorroga del contrato: SI [ ] NO [X]'). El PCAP mantiene el texto generico de condiciones de prorroga con el plazo de preaviso sin rellenar ('con una antelacion minima de XX meses').",
+    "forma_de_pago": "Calvia 2000 aprueba o rechaza los documentos de conformidad en un maximo de 30 dias desde la entrega efectiva, y abona el precio en un maximo de 30 dias desde la aprobacion de dichos documentos. El contratista debe presentar factura mensual en el registro de Calvia 2000 o en facturas@calvia2000.es, en el plazo de 30 dias desde la entrega efectiva. Las penalidades por incumplimiento de ANS se deducen de la facturacion o de la garantia definitiva. No procede revision de precios.",
+    "citas": [
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 2,
+        "cita": "A.2. Otros sistemas de determinacion del precio ... Por los precios maximos unitarios indicados en modelo de oferta economica anexado como plantilla en la herramienta de presentacion electronica de ofertas. 60.450,00 EUR IVA: 12.694,50 EUR Total: 73.144,50"
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 3,
+        "cita": "A.5. Valor estimado. Valor estimado del contrato (IVA excluido): 60.450,00 EUR ... 60.450,00 EUR (Contrato inicial 3 anos)"
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 3,
+        "cita": "B.1. Distribucion por anualidades. Ano Total (IVA no incluido) Partida presupuestaria 2027 22.150,00 EUR 2 2028 19.150,00 EUR 2 2029 19.150,00 EUR 2"
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 3,
+        "cita": "D. DURACION DEL CONTRATO. PLAZO DE EJECUCION. PRORROGA. Duracion del contrato: Sera de 3 anos desde la formalizacion del contrato."
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 4,
+        "cita": "Admision de prorroga del contrato [ ]SI [X]NO"
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 8,
+        "cita": "O. PAGO DEL PRECIO (art. 198 LCSP) ... CALVIA 2000 abonara el precio comprometido por medio de contrato, en el plazo maximo de treinta dias (30) siguientes a la fecha de APROBACION de los documentos de conformidad ... El contratista debera presentar la factura mensualmente en el registro de CALVIA 2000, en la direccion de correo electronico facturas@calvia2000.es, en el plazo de treinta (30) dias desde la fecha de ENTREGA EFECTIVA"
+      },
+      {
+        "doc": "PPT_01_2026-065---PPT.pdf",
+        "pagina": 5,
+        "cita": "El plazo maximo para llevar a cabo el proceso de migracion y puesta en funcionamiento de la solucion sera de un maximo de 30 dias naturales desde el inicio del contrato. El contrato tendra una duracion de 3 anos."
+      }
+    ]
+  },
+  "bloque_3_baremo": {
+    "criterios": [
+      {
+        "criterio": "Valoracion economica (precio)",
+        "puntos": "80 puntos (80 %)",
+        "como_se_calcula": "Formula proporcional inversa sobre la oferta menor valida: (OfM / OfP) x PUN. Se oferta por precios maximos unitarios segun el modelo de oferta anexado en la herramienta electronica. Se presenta en el sobre de criterios cuantificables automaticamente."
+      },
+      {
+        "criterio": "Criterios evaluables mediante juicios de valor (demostracion practica de la capacidad tecnica y funcional del equipo)",
+        "puntos": "20 puntos (20 %) en total",
+        "como_se_calcula": "Demostracion practica sobre la aplicacion A3INNUVA, en entorno de pruebas con datos ficticios, resolviendo supuestos practicos comunes a todos los licitadores planteados por la entidad. La realizan los perfiles comprometidos para la ejecucion del contrato. Se graba integramente en soporte audiovisual y se incorpora al expediente. Se agenda de mutuo acuerdo en la semana siguiente a la apertura del sobre mixto. Se desglosa en los 5 subcriterios siguientes."
+      },
+      {
+        "criterio": "2.1 Conocimiento funcional de la aplicacion",
+        "puntos": "Hasta 4 puntos (20 % del bloque de juicio de valor)",
+        "como_se_calcula": "Se valora la capacidad para localizar y usar correctamente las funcionalidades necesarias (altas y modificaciones de trabajadores, conceptos retributivos, calculo y regularizacion de nominas, incidencias laborales, cotizacion, tributacion, rectificacion de errores) y el uso de herramientas de inteligencia artificial para la gestion de consultas; se valora el manejo efectivo, no la descripcion verbal. Escala: Excelente 100 % = 4,0; Buena 75 % = 3,0; Suficiente 50 % = 2,0; Insuficiente 25 % = 1,0; No realizada o inadecuada 0 % = 0,0."
+      },
+      {
+        "criterio": "2.2 Diagnostico y resolucion de incidencias",
+        "puntos": "Hasta 5 puntos (25 % del bloque de juicio de valor)",
+        "como_se_calcula": "Se valora la metodologia seguida para identificar el origen de la incidencia, efectuar las comprobaciones necesarias, determinar las consecuencias del error, ejecutar o proponer la solucion tecnicamente adecuada y comprobar despues que la incidencia ha quedado resuelta. Solo capacidad tecnica; los procedimientos organizativos de registro, asignacion o escalado se valoran en 2.4. El PCAP no publica la escala de tramos porcentuales para este subcriterio."
+      },
+      {
+        "criterio": "2.3 Conocimiento de la normativa laboral, fiscal y de Seguridad Social aplicada a la gestion de nominas",
+        "puntos": "Hasta 3 puntos (15 % del bloque de juicio de valor)",
+        "como_se_calcula": "Capacidad para identificar las implicaciones de los supuestos planteados, explicar su tratamiento en la aplicacion y determinar cuando es necesaria la intervencion de un especialista. Escala: Excelente 100 % = 3,00; Buena 75 % = 2,25; Suficiente 50 % = 1,50; Insuficiente 25 % = 0,75; No realizada o inadecuada 0 %."
+      },
+      {
+        "criterio": "2.4 Organizacion del soporte, priorizacion y escalado de incidencias",
+        "puntos": "Hasta 5 puntos (25 % del bloque de juicio de valor)",
+        "como_se_calcula": "Se valora la metodologia propuesta y demostrada para gestionar una incidencia desde su recepcion hasta su cierre: registro y trazabilidad, clasificacion, determinacion de prioridad, asignacion al nivel de soporte, identificacion de incidencias criticas que comprometan calculo/cierre/pago de nominas, coordinacion con niveles tecnicos o especialistas y seguimiento hasta la resolucion y cierre. Atencion especial a la respuesta ante incidencias que comprometan el cierre mensual de nomina, el pago de salarios o las obligaciones con la Seguridad Social o la Administracion tributaria. El PCAP no publica la escala de tramos porcentuales para este subcriterio."
+      },
+      {
+        "criterio": "2.5 Comunicacion y atencion al usuario",
+        "puntos": "Hasta 3 puntos (15 % del bloque de juicio de valor)",
+        "como_se_calcula": "Claridad de las explicaciones, capacidad para identificar las necesidades del usuario y adecuacion de las instrucciones facilitadas. Escala: Excelente 100 % = 3,00; Buena 75 % = 2,25; Suficiente 50 % = 1,50; Insuficiente 25 % = 0,75; No realizada o inadecuada 0 % = 0,00."
+      }
+    ],
+    "formula_precio": "(OfM / OfP) x PUN -- PUN: Puntos que se reparten por el criterio PRECIO; OfM: Importe de la Oferta MENOR valida; OfP: Importe de la Oferta del Licitante.",
+    "baja_temeraria": "El PCAP no fija parametros propios: 'K. PARAMETROS OBJETIVOS PARA IDENTIFICAR OFERTAS ANORMALMENTE BAJAS (art. 149 LCSP): Los indicados reglamentariamente'. Es decir, se remite a los criterios del reglamento de desarrollo de la LCSP, sin concretar porcentajes ni umbrales en el pliego.",
+    "citas": [
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 12,
+        "cita": "A. CRITERIOS DE ADJUDICACION ... Criterio Ponderacion. Valoracion economica 80 %. Valoracion criterios sujetos a juicios de valor 20 %"
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 12,
+        "cita": "1. Valoracion economica (Hasta 80 puntos) (OfM / OfP) x PUN. PUN: Puntos que se reparten por el criterio PRECIO. OfM: Importe de la Oferta MENOR valida. OfP: Importe de la Oferta del Licitante."
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 12,
+        "cita": "2.1 Conocimiento funcional de la aplicacion. Hasta 4 puntos. (20 %) ... Excelente - 100 % de los puntos (4,0 puntos) ... Buena - 75 % de los puntos (3,0 puntos)"
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 13,
+        "cita": "2.2 Diagnostico y resolucion de incidencias. Hasta 5 puntos (25 %) ... 2.3. Conocimiento de la normativa laboral, fiscal y de Seguridad Social aplicada a la gestion de nominas. Hasta 3 puntos (15 %) ... 2.4 Organizacion del soporte, priorizacion y escalado de incidencias. Hasta 5 puntos (25 %)"
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 14,
+        "cita": "2.5. Comunicacion y atencion al usuario. Hasta 3 puntos (15 %): claridad de las explicaciones, capacidad para identificar las necesidades del usuario y adecuacion de las instrucciones facilitadas para la resolucion de los problemas."
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 7,
+        "cita": "K. PARAMETROS OBJETIVOS PARA IDENTIFICAR OFERTAS ANORMALMENTE BAJAS (art. 149 LCSP). Los indicados reglamentariamente"
+      }
+    ]
+  },
+  "bloque_4_cierre": {
+    "fecha_limite": "2026-12-09",
+    "hora_limite": "23:59",
+    "lugar_presentacion": "Licitacion electronica obligatoria, mediante la herramienta de presentacion electronica de ofertas de la Plataforma de Contratacion del Sector Publico (https://contrataciondelestado.es), en el perfil del contratante de Calvia 2000, S.A. Solo en caso de licitacion no electronica o electronica parcial: c/ Illes Balears, 25, 07180 Calvia (fax 971 69 92 12; contratacion@calvia2000.es). Las consultas sobre los pliegos se admiten hasta dos dias habiles antes del fin del plazo.",
+    "origen_fecha": "XML",
+    "citas": [
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 6,
+        "cita": "Fecha limite de presentacion. Procedimiento abierto / abierto simplificado: ... [X] Si NO estan sujetos a regulacion armonizada, 15 dias naturales a contar desde el dia siguiente en que aparezca publicado en el perfil del contratante"
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 7,
+        "cita": "Hora limite: 23:59 h"
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 6,
+        "cita": "I. PRESENTACION DE PROPOSICIONES. Forma de presentacion (clausula 12.1) [X] Licitacion electronica"
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 7,
+        "cita": "Lugar de presentacion en caso de licitacion no electronica o licitacion electronica parcial. Lugar: c/Illes Balears, 25 07180 Calvia"
+      },
+      {
+        "doc": "PCAP_01_2026-065-PCAP.pdf",
+        "pagina": 7,
+        "cita": "Plazo para solicitar informacion adicional sobre los pliegos y otra documentacion (clausula 12.4). Hasta dos dias habiles antes de la finalizacion del plazo de presentacion de ofertas indicado en la Plataforma de Contratacion del Sector Publico."
+      }
+    ]
+  },
+  "naturaleza_del_contrato": "licencias_con_servicios",
+  "discrepancias": [
+    {
+      "campo": "desglose del baremo de criterios sujetos a juicio de valor",
+      "valor_pliego": "20 puntos repartidos en 2.1 Conocimiento funcional 4 pts (20 %), 2.2 Diagnostico y resolucion de incidencias 5 pts (25 %), 2.3 Normativa laboral/fiscal/SS 3 pts (15 %), 2.4 Organizacion del soporte y escalado 5 pts (25 %), 2.5 Comunicacion y atencion al usuario 3 pts (15 %)",
+      "valor_xml": "Mismos 5 criterios SUBJ con ponderaciones 4, 5, 3, 5 y 3, mas 'Precio mas bajo' 80",
+      "nota": "Coinciden en puntos absolutos, pero el XML publica las ponderaciones de los subcriterios en valor absoluto (4, 5, 3, 5, 3) mientras el pliego las expresa a la vez en puntos y en porcentaje relativo al bloque de 20 puntos (20 %, 25 %, 15 %, 25 %, 15 %). Quien lea solo el XML puede interpretar que suman 100 cuando suman 20 sobre 100."
+    },
+    {
+      "campo": "fecha_limite / hora_limite",
+      "valor_pliego": "No hay fecha cerrada: '15 dias naturales a contar desde el dia siguiente en que aparezca publicado en el perfil del contratante'; hora limite 23:59 h",
+      "valor_xml": "2026-12-09 23:59:00",
+      "nota": "La fecha del bloque 4 proviene del XML, no del pliego. Es coherente con el plazo relativo: publicacion 2026-11-24 + 15 dias naturales = 2026-12-09. La hora 23:59 si consta expresamente en el PCAP."
+    },
+    {
+      "campo": "presupuesto base de licitacion",
+      "valor_pliego": "Las casillas 'Precio total' y 'A.1 Precio por un tanto alzado' del cuadro A estan vacias; el importe 60.450,00 EUR / IVA 12.694,50 EUR / Total 73.144,50 EUR figura en 'A.2 Otros sistemas de determinacion del precio' como presupuesto maximo indicativo por precios maximos unitarios",
+      "valor_xml": "importe_sin_iva 60450.0, importe_con_iva 73144.5, valor_estimado 60450.0",
+      "nota": "Los importes coinciden exactamente, pero no es un precio cerrado a tanto alzado: el contrato se determina por precios maximos unitarios del modelo de oferta, por lo que el gasto real podria ser inferior al presupuesto maximo."
+    }
+  ],
+  "campos_no_encontrados": [
+    "Escala de tramos de valoracion (porcentajes/puntos por nivel) de los subcriterios 2.2 Diagnostico y resolucion de incidencias y 2.4 Organizacion del soporte, priorizacion y escalado: el PCAP describe que se valorara pero no publica los tramos, a diferencia de 2.1, 2.3 y 2.5",
+    "Parametros concretos de oferta anormalmente baja: el PCAP solo remite a 'los indicados reglamentariamente' (art. 149 LCSP) sin porcentajes ni umbrales",
+    "Plazo maximo para efectuar la adjudicacion (letra L del cuadro, en blanco)",
+    "Compensacion en caso de no adjudicar o desistimiento (letra L del cuadro, en blanco)",
+    "Alcance y limites de la modificacion del contrato (letra S del cuadro, en blanco)",
+    "Lugar de entrega (letra Q del cuadro, en blanco)",
+    "Umbrales minimos por fase y criterios de desempate (letras D y G del cuadro de criterios, en blanco)",
+    "Precios maximos unitarios por partida: estan en el anexo MODELO OFERTA, que no es legible (no es un PDF)"
+  ],
+  "notas": [
+    "El fichero ANEXO_02_MODELO_OFERTA.xlsx.pdf no es un PDF: su cabecera es 'PK\\x03\\x04', es decir un libro XLSX renombrado con extension .pdf. No se ha podido extraer texto y, por tanto, no se han leido los precios maximos unitarios del modelo de oferta economica. No se ha inventado su contenido.",
+    "El contrato se califica expresamente como contrato mixto de suministro y servicio, con procedimiento abierto simplificado, tramitacion ordinaria, no sujeto a regulacion armonizada y licitacion electronica.",
+    "El PCAP se apoya en unas clausulas administrativas generales aprobadas por el Consejo de Administracion de Calvia 2000 el 23 de noviembre de 2023 y publicadas en su perfil del contratante: ese documento no esta en la carpeta, por lo que algunas remisiones (clausulas 12.1, 12.4, 21.3, 27.5, 35.1) no se han podido verificar.",
+    "No procede revision de precios ni garantia provisional. Garantia definitiva: 5 % del importe final ofrecido (IVA excluido). Plazo de garantia: 1 mes desde la finalizacion del contrato.",
+    "Solvencia economica exigida: volumen anual de negocio minimo de 90.675,00 EUR (1,5 veces el valor anual del valor estimado) en alguno de los tres ultimos ejercicios.",
+    "Penalidades por incumplimiento de ANS cuantificadas en el PCAP: critica 150 EUR, alta 75 EUR, media 35 EUR, baja 15 EUR por incidencia; disponibilidad mensual < 99,9 % 150 EUR/mes y < 99,5 % 300 EUR/mes, incrementadas un 50 % si el incumplimiento se produce en la segunda quincena del mes.",
+    "Se exige habilitacion Partner Gold de Wolters Kluwer para A3INNUVA y certificaciones ISO 9001, ISO 14001, ISO 27001 y ENS nivel medio: barrera de entrada muy relevante que restringe de facto el contrato a partners del fabricante.",
+    "Atencion: el PPT escribe la aplicacion como 'A3INNUVA' / 'A3Innuva' mientras el titulo del expediente en el XML la escribe 'A3NNUVA'. Es un error tipografico del anuncio oficial, no una aplicacion distinta."
+  ]
+}

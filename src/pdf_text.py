@@ -16,8 +16,15 @@ Uso como modulo:
 from __future__ import annotations
 
 import argparse
+import io
 import re
 import sys
+
+# La consola de Windows usa cp1252 por defecto, que no cubre caracteres como
+# el signo menos matematico (U+2212) que aparecen en formulas de los pliegos.
+# Forzar UTF-8 en stdout evita que el volcado de texto crashee a mitad.
+if sys.platform == "win32":
+    sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -90,7 +97,20 @@ def main() -> int:
         return 1
 
     for pdf in objetivos:
-        paginas = texto_por_pagina(pdf)
+        with pdf.open("rb") as fh:
+            es_pdf_real = fh.read(5) == b"%PDF-"
+        if not es_pdf_real:
+            print(
+                f"\n{'=' * 78}\n### {pdf.name}\n{'=' * 78}\n"
+                "  [NO ES UN PDF REAL: firma de fichero distinta (p.ej. .docx/.xlsx "
+                "renombrado). Omitido; ver research/evidence/documentos_descargados.json]"
+            )
+            continue
+        try:
+            paginas = texto_por_pagina(pdf)
+        except Exception as e:  # pragma: no cover - PDF corrupto o cifrado
+            print(f"\n{'=' * 78}\n### {pdf.name}\n{'=' * 78}\n  [ERROR AL ABRIR: {e}]")
+            continue
         aviso = "  [SIN CAPA DE TEXTO: posible escaneo]" if es_escaneado(paginas) else ""
         print(f"\n{'=' * 78}\n### {pdf.name} ({len(paginas)} paginas){aviso}\n{'=' * 78}")
 
