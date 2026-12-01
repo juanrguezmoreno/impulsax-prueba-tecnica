@@ -138,3 +138,61 @@ queda documentado como limitación de la fuente 1044 para esa plataforma.
 No se ha hecho commit de la Fase 2 todavía (pendiente de aprobación del
 usuario). No se ha hecho el análisis de pliegos ni el Excel definitivo, tal
 como se pidió explícitamente no hacer en esta fase.
+
+---
+
+## 2026-12-01 — Fase 3: pliegos, Excel definitivo, README y entregables finales
+
+### Petición del usuario
+
+Continuar autónomamente desde CLAUDE.md usando subagentes en paralelo
+(máximo 2 simultáneos tras un límite de sesión) para: ampliar el contraste
+con fuentes oficiales, revisar las 11 licitaciones (sobre todo compras de
+licencias sin desarrollo), descargar y analizar los pliegos extrayendo los 4
+bloques exactos de Impulsax, auditar resultados y referencias, y generar el
+Excel definitivo, el README, la propuesta de automatización y el guion del
+vídeo. Trabajar sin pararse entre fases.
+
+### Incidencia y recuperación
+
+Los 6 subagentes del primer lanzamiento (3 de extracción de pliegos +
+alcance + auditoría + búsqueda complementaria) cayeron por límite de sesión
+de la cuenta a mitad de trabajo. Se recuperó lo que había quedado guardado
+(1 pliego completo) y se relanzó con Sonnet y máximo 2 subagentes en
+paralelo, completando el resto manualmente (11 pliegos restantes) en lugar
+de repetir el lanzamiento masivo, para no desperdiciar más cuota de sesión.
+
+### Resultado
+
+- **12/12 pliegos analizados** con los 4 bloques exactos del enunciado (Qué
+  piden / Cuánto pagan / Baremo / Cierre), cada dato con cita de documento y
+  página. 6 discrepancias encontradas entre pliego y XML, todas explicadas
+  por la ausencia de `TotalAmount` en la fuente 1044 (el pliego sí lo trae).
+- `output/licitaciones_24-11-2026_web_software_IA.xlsx` (47 KB, 7 hojas).
+  Bug real encontrado y corregido en `exportar_excel.py`: fijar
+  `freeze_panes` con `ws.cell(row, col)` en vez de la cadena `"A{n}"` creaba
+  una fila fantasma vacía antes de los datos en todas las hojas tabulares.
+- Revisión de alcance (subagente): postura razonada de mantener la
+  interpretación amplia de "software" (incluye compra/renovación de
+  licencias), declarando explícitamente el riesgo de sobre-inclusión
+  (7 de 11 resultados son licencias sin desarrollo propio).
+- Auditoría independiente (subagente): 0 críticos, 2 importantes — ambos
+  corregidos: docstring desactualizado en `revision_manual.py` (decía 36/13,
+  el real es 40/14 tras el fix del bug de colisión de `ContractFolderID`), y
+  aviso añadido en `clasificar.py` sobre que `(fuente, expediente)` no es
+  clave única dentro de `excluidos.csv`/`pendientes.csv`.
+- Búsqueda complementaria ampliada: bloqueada por el WAF del buscador
+  oficial en todos los intentos de los 10 CPV pendientes; limitación
+  documentada, no resuelta. Sí se localizó el mecanismo de PCAP/PPT de la
+  plataforma de Galicia (protegido por reCAPTCHA v3, no descargado).
+- README.md, `docs/automatizacion.md` (automatización diaria + escalado a
+  plataformas autonómicas + enfoque SaaS) y `docs/guion_video.md` (guion de
+  vídeo de 2-4 minutos) escritos.
+
+### Pendiente para el usuario
+
+- Grabar el vídeo siguiendo `docs/guion_video.md`.
+- Exportar la conversación con la IA (TXT/MD/JSON/JSONL/HTML/PDF) — no es
+  algo que se pueda generar desde dentro de la sesión.
+- Decidir la fronteriza (`2026000129/SERV/HAC`, 2 lotes) y la pendiente
+  (`LIC_000014/2026`, mixto hardware/software).
