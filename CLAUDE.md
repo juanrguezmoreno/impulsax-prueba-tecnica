@@ -6,14 +6,36 @@ agentes en Next.js) y **no aplica aquí**.
 
 ## Objetivo
 
-Localizar las licitaciones publicadas en España el **24/11/2026** relacionadas con
-desarrollo web, software e inteligencia artificial, con importe **inferior a
-70.000 €**, y extraer de sus PCAP/PPT: expediente, órgano, título, enlace, objeto,
-presupuesto (sin/con IVA y estimado), duración, prórrogas, forma de pago, criterios
-de adjudicación, puntuación/fórmulas, criterio de baja temeraria, fecha/hora límite
-y lugar de presentación.
+Enunciado oficial, literal:
 
-Enunciado oficial: https://impulsax.es/trabaja-con-nosotros/fde-licitaciones/
+> «Saca todas las licitaciones publicadas el 24 de noviembre de 2026 en España
+> relacionadas con desarrollo web, software e inteligencia artificial, con un
+> importe inferior a 70.000 €.»
+
+Fuente: https://impulsax.es/trabaja-con-nosotros/fde-licitaciones/
+
+### Los cuatro bloques exactos que hay que extraer de cada PCAP/PPT
+
+Literal del enunciado. **Respetar estos nombres y este agrupamiento**; no
+reorganizar los campos por cuenta propia:
+
+1. **Qué piden**: objeto y trabajos, en 3-4 líneas.
+2. **Cuánto pagan**: importe sin y con IVA, duración, prórrogas y forma de pago.
+3. **Baremo**: tabla `criterio | puntos | cómo se calcula`, incluyendo la fórmula
+   del precio y el criterio de anormalidad / baja temeraria.
+4. **Cierre**: fecha y hora exacta, y dónde se presenta.
+
+Más, por licitación, los **datos básicos**: número de expediente, órgano de
+contratación, título y enlace directo.
+
+### Entregables que pide el enunciado
+
+- Resultado del reto en un archivo (PDF, Excel o MD), máx. 10 MB.
+- Vídeo explicativo de **2 a 4 minutos**: metodología, filtrado, acceso a los
+  PCAP y herramientas usadas.
+- Conversación con la IA exportada (TXT, MD, JSON, JSONL, HTML o PDF, máx. 15 MB).
+- Respuesta escrita (mín. 100 caracteres) sobre cómo automatizarlo a diario y
+  cómo escalarlo a las plataformas autonómicas / enfoque SaaS.
 
 ## Entorno
 
