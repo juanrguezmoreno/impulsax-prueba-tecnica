@@ -196,3 +196,54 @@ de repetir el lanzamiento masivo, para no desperdiciar más cuota de sesión.
   algo que se pueda generar desde dentro de la sesión.
 - Decidir la fronteriza (`2026000129/SERV/HAC`, 2 lotes) y la pendiente
   (`LIC_000014/2026`, mixto hardware/software).
+
+## 2026-12-01 (cont.) — Revisión independiente del Excel: 6 correcciones
+
+Petición del usuario: corregir 6 deficiencias detectadas en una revisión
+independiente del Excel, reutilizando todo el trabajo existente, sin repetir
+el pipeline completo (`src/pipeline.py`) ni inventar datos no verificables.
+
+- PCAP/PPT de `PcPG/2026/829652` (Invox, Galicia) descargados vía Playwright
+  (reCAPTCHA v3 detrás de un POST oculto) y analizados por completo.
+- Baremos/fórmulas/bajas temerarias completados en 5 pliegos (GLPI,
+  ChemDraw, Menorca, BIMcollab, Reus) releyendo el PDF por posición de
+  carácter donde el texto corrido era ambiguo. Hallazgo relevante: el
+  baremo de GLPI tiene 20 de 100 puntos explícitamente de IA.
+- Fórmula de Burgos (`2026000129/SERV/HAC`) verificada carácter por
+  carácter: es un error real del pliego (`Pi=Pmax×(Ofx/Ofi)` supera 100
+  puntos para cualquier oferta no ganadora), no un artefacto de extracción.
+  Documentado como advertencia, sin sustituir el texto oficial.
+- Expediente `2026-02` (Mobility Lab) investigado a fondo: el PPT sí tiene
+  desarrollo web real (apartado 3.7), pero no se encontró el CPV secundario
+  de "diseño web"/"desarrollo de aplicaciones" que se había señalado. Ámbito
+  dudoso, sin forzar la decisión: añadido a `pendientes.csv` vía un override
+  explícito en `revision_manual.py` (`forzar_revision`), no tenía señal
+  automática.
+- Los dos casos fronterizos por lotes se resolvieron definitivamente
+  (`revision_manual.py`, campo `bucket_forzado` + `clasificar.decidir_bucket`):
+  Burgos (2 lotes, ambos software) → `licitaciones.csv`; Menorca (7 lotes,
+  90,1 % hardware) → `excluidos.csv`. Resultado final: **12 licitaciones, 0
+  fronterizos** (antes 11/1).
+- Excel (`src/exportar_excel.py`): autofiltro en las 5 hojas de tabla,
+  altura de fila automática según el texto con `wrap_text`, y traducción de
+  `naturaleza_del_contrato` (snake_case) a etiquetas legibles en español.
+- Regenerado `output/licitaciones_24-11-2026_web_software_IA.xlsx` (54 KB).
+  Los 57 tests siguen en verde. No se ejecutó `src/pipeline.py` en ningún
+  momento de esta revisión — solo `src/clasificar.py` (paso de
+  clasificación, no el recorrido de los ZIP) y `src/exportar_excel.py`.
+
+## 2026-12-01 (cont. 2) — Segunda revisión: 2026-02 confirmado, resultado final 13
+
+- Expediente `2026-02` (Mobility Lab): la Carátula/«Cuadro de Características»
+  del PCAP no estaba referenciada en el XML ni en la pestaña «Objeto Contrato»;
+  se localizó en la pestaña «Ficheros» de contratacion.euskadi.eus y se
+  descargó con Playwright. Declara 5 CPV, incluidos 72413000 (diseño de sitios
+  web) y 72421000 (desarrollo de aplicaciones de Internet). Esto corrige la
+  conclusión previa («no se encontró CPV secundario»), que era una falta de
+  evidencia por un documento no descargado, no una ausencia real.
+  Pasa de pendiente a `licitaciones.csv` (`bucket_forzado`).
+- Resultado final del Excel: **13 licitaciones, 0 fronterizos, 0 pendientes
+  del día exacto**, 553 descartados con motivo. 57 tests en verde.
+- README y `docs/guion_video.md` actualizados de 11 a 13 (estaban desfasados).
+  Siguen pendientes del usuario: grabar el vídeo y exportar la conversación.
+- Sin commitear (el repositorio exige permiso explícito).

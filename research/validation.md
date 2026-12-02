@@ -365,3 +365,149 @@ Tiempo real del pipeline completo (dos fuentes, streaming): **~66 segundos**
 por ejecución de `src/pipeline.py` (se ejecutó 4 veces durante el desarrollo:
 versión inicial, tras el refactor de testabilidad, y dos veces tras el fix del
 bug de colisión).
+
+---
+
+## 12. Revisión independiente del Excel (2026-12-01, misma sesión)
+
+Tras entregar el Excel inicial, una revisión independiente señaló 6 deficiencias
+puntuales. Se corrigieron **reutilizando todo el trabajo ya hecho**: no se volvió
+a ejecutar `src/pipeline.py` (recorrido de los ZIP, ~66 s); solo se tocaron los
+pliegos JSON ya extraídos, `src/revision_manual.py` + `src/clasificar.py` (paso de
+clasificación, <1 s, lee `candidates.json` ya generado) y `src/exportar_excel.py`.
+
+### 12.1 PCAP/PPT de PcPG/2026/829652 (Invox, Galicia)
+
+Los documentos no estaban en el XML (plataforma gallega protegida con
+reCAPTCHA v3 detrás de un formulario POST oculto). Se descargaron con Playwright
+disparando el evento real de descarga del navegador (no con `curl`, que no puede
+resolver el reCAPTCHA). Carpeta: `data/documents/1044_PcPG_2026_829652/`.
+Análisis completo en `data/processed/pliegos/1044_PcPG_2026_829652.json`: confirma
+por tercera vez (ahora con el propio PCAP, no solo con la ficha web) el bug de
+campos de importe intercambiados de esta plataforma (ver §12.2 más abajo y la
+hoja 7 del Excel). El exponente exacto de la fórmula de puntuación no se pudo
+verificar por un problema de codificación de fuente en el PDF; se documenta la
+imposibilidad en vez de inventar el valor.
+
+### 12.2 Baremos, fórmulas y bajas temerarias incompletos o cortados
+
+Se completaron 6 pliegos cuyos extractos habían quedado truncados en la primera
+pasada (releyendo el PDF original con `pdfplumber`, por posición de carácter
+cuando el texto corrido resultaba ambiguo):
+
+- **GLPI** (`1044_8004330008-2026-0011604.json`): el baremo completo tiene 12
+  criterios (no 6), con 20 de los 100 puntos explícitamente de IA (apartado
+  2.3.II: automatización, chatbot de IA generativa, mantenimiento predictivo).
+  `naturaleza_del_contrato` se corrigió de `compra_licencias_puro` a
+  `licencias_con_mejoras_IA`.
+- **ChemDraw** (`643_26_ANT_59252.json`) y **Menorca** (`643_LIC_000014_2026.json`):
+  fórmula de precio completada (estaba marcada como campo no encontrado).
+- **BIMcollab** (`1044_914787_26.json`) y **Reus/CONMIX** (`1044_CONMIX-0310_2026.json`):
+  la baja temeraria no estaba realmente incompleta — remite íntegramente al
+  art. 85 RGLCAP sin cifra propia; se reclasificó la nota en vez de dejarla como
+  "cortada". Reus sí tenía una tabla propia de baja temeraria graduada por nº de
+  licitadores que faltaba transcribir; se añadió completa.
+- **ICUB** (`1044_006_26001719.json`): los criterios automáticos C3 (mejora de
+  periodicidad/detalle del reporting) y C4 (mejora en gestión de riesgos e
+  incidencias) estaban cortados ("no se transcribió el detalle íntegro"); se
+  completaron con el desglose exacto de puntos de la página 22 del PCAP.
+
+### 12.3 Fórmula económica de Burgos (2026000129/SERV/HAC)
+
+Verificado carácter por carácter (posición x0/top de cada token en el PDF, no solo
+el texto extraído): el PCAP dice literalmente `Pi = Pmax × (Ofx/Ofi)`, con Ofx (la
+mayor baja) en el numerador. Es un error real del pliego, no un artefacto de
+extracción: con esta fórmula cualquier oferta que no sea la ganadora supera los
+100 puntos (ejemplo numérico incluido en el JSON). Se documentó la advertencia
+matemática sin sustituir el texto oficial por la fórmula que debería ser —esa
+corrección se etiqueta explícitamente como inferencia propia, nunca como dato
+verificado (`643_2026000129_SERV_HAC.json`, campo `formula_precio`).
+
+### 12.4 Expediente 2026-02 (Mobility Lab Vitoria-Gasteiz)
+
+Investigado a fondo descargando el PCAP y el PPT completos
+(`data/documents/1044_2026-02/`). Resultado: el PPT sí contiene un apartado 3.7
+"Desarrollo, gestión y evolución del entorno web y digital" con tareas reales de
+desarrollo (nuevas páginas y secciones, nuevas funcionalidades, UX) y un apartado
+3.8 de coordinación de una solución CRM — pero **no se encontró ningún CPV
+secundario de "diseño web" o "desarrollo de aplicaciones"**, ni en el XML ni en el
+PCAP (el Cuadro de Características con esos datos no venía en el PDF descargado).
+El CPV único del XML es 79340000 (publicidad) y el objeto principal del contrato es
+un servicio de comunicación/difusión; el desarrollo web es solo 1 de 8 apartados,
+sin desglose económico propio.
+
+No se forzó la inclusión ni la exclusión: se añadió una entrada en
+`src/revision_manual.py` con `forzar_revision=True` (el expediente no tenía ninguna
+señal automática de CPV/keyword, así que `decidir_bucket()` lo habría descartado
+sin llegar nunca a la revisión manual) y `ambito_confirmado=None`. Tras reclasificar
+(`src/clasificar.py`, sin tocar el pipeline), pasó de `excluidos.csv` a
+`pendientes.csv` como ámbito dudoso, con el motivo completo citado arriba.
+
+### 12.5 Resolución de los casos fronterizos por lotes
+
+Los dos expedientes con lotes reales, que llevaban toda la Fase 3 sin una decisión
+final, se resolvieron explícitamente en `src/revision_manual.py` (campo nuevo
+`bucket_forzado`, aplicado en `clasificar.decidir_bucket` antes de cualquier otra
+regla) y se reclasificaron con `src/clasificar.py`:
+
+- **`643/2026000129/SERV/HAC`** (Burgos, 2 lotes): ambos lotes son mantenimiento de
+  software (VIDsigner y Evalos 8, ninguno de hardware). Se traslada de
+  `frontera.csv` a **`licitaciones.csv`** (12ª licitación del resultado final).
+- **`643/LIC_000014/2026`** (Menorca, 7 lotes): el único lote de software (licencia
+  AutoCAD LT) es el 9,9 % del importe total (1.500 € de 15.185,56 €); el 90,1 %
+  restante es hardware sin relación con el ámbito pedido. Se traslada de
+  `pendientes.csv` a **`excluidos.csv`**, con el motivo cuantitativo documentado.
+
+Recuento final tras la reclasificación: **12 licitaciones, 0 fronterizos**, 104
+pendientes, 1.443 excluidos (antes: 11 / 1 / 105 / 1.442).
+
+### 12.6 Búsquedas completadas frente a búsquedas bloqueadas (cobertura)
+
+Distinción explícita, ya reflejada en la hoja 7 del Excel y en
+`research/evidence/`:
+
+- **Completadas**: las 2 búsquedas por CPV de la Fase 2 original
+  (`research/evidence/verificacion_oficial_fase2.json`), contrastadas una a una
+  contra la ficha oficial.
+- **Bloqueadas**: las 10 búsquedas complementarias por CPV de la Fase 3
+  (`research/evidence/cobertura_ampliada_fase3.json`) — el WAF del buscador oficial
+  devolvió "Request Rejected" en las 15+ reintentos registrados, con los support ID
+  conservados como evidencia. **0 de 10 se completaron.** Esto NO se cuenta como
+  cobertura comprobada: la hoja 7 del Excel y este fichero las marcan como
+  intentadas y bloqueadas, no como validadas.
+
+### 12.7 Legibilidad del Excel
+
+En `src/exportar_excel.py`:
+
+- **Autofiltro** (`ws.auto_filter.ref`) en las hojas 2 (Licitaciones), 3 (Baremo),
+  4 (Frontera y pendientes), 5 (Descartados) y 6 (Trazabilidad), limitado a las
+  filas de tabla real (sin incluir las notas finales fuera de la tabla).
+- **Altura de fila automática** (`ajustar_altura_fila`): estima el número de
+  líneas que necesita cada celda con `wrap_text` a partir del ancho de columna ya
+  fijado (se corrigió el orden de llamada: los anchos de columna se fijan *antes*
+  de calcular alturas, nunca después) y ajusta `row_dimensions[fila].height` en
+  vez de dejar la altura de una sola línea por defecto.
+- **Categorías legibles**: `naturaleza_del_contrato` (valores en snake_case como
+  `compra_licencias_puro`, `licencias_con_mejoras_IA`) se traduce con
+  `NATURALEZA_LABELS`/`etiqueta_naturaleza()` a una frase en español antes de
+  escribirse en la hoja 2; un valor no listado se muestra tal cual, nunca se
+  inventa una categoría.
+
+### 12.8 Resultado
+
+`output/licitaciones_24-11-2026_web_software_IA.xlsx` regenerado (54 KB):
+**12 licitaciones, 0 fronterizos, 13 pliegos analizados**. Los 57 tests siguen en
+verde (`python -m unittest discover -s tests`, 0.014 s). No se ejecutó
+`src/pipeline.py` en ningún momento de esta revisión.
+
+---
+
+## 13. Corrección posterior a §12 (2026-12-01)
+
+§12.4 y §12.8 quedan **superados**: la Carátula de `2026-02` (apartado A.1) sí
+declara los CPV 72413000 y 72421000 además de 79340000, 79416000 y 79822500; no
+se había encontrado porque no venía en el XML ni en la pestaña «Objeto Contrato».
+El expediente se confirma y pasa a `licitaciones.csv`. Resultado vigente:
+**13 licitaciones, 0 fronterizos, 0 pendientes del día exacto** (§12.5 sigue
+válido para Burgos y Menorca). Tests: 57 en verde.

@@ -15,16 +15,16 @@ revisados, Trazabilidad, Cobertura y límites).
 
 | | Cantidad |
 |---|---|
-| Licitaciones confirmadas | **11** |
-| Fronterizas (2 lotes reales, pendiente decisión por lote) | 1 |
-| Pendiente (ámbito dudoso) | 1 |
+| Licitaciones confirmadas | **13** |
+| Fronterizas (2 lotes reales, pendiente decisión por lote) | 0 |
+| Pendiente del día exacto (ámbito dudoso) | 0 |
 | Descartadas del día exacto, con motivo | 553 |
 | Candidatos revisados individualmente (no automáticamente) | 40 |
 | Verificadas contra su ficha oficial | 14 |
-| Documentos (PCAP/PPT/anexos) descargados y comprobados | 36 |
+| Documentos (PCAP/PPT/anexos) descargados y comprobados | 42 (14 expedientes) |
 | Tests automáticos | 57 |
 
-Las 11 licitaciones, con expediente, título, órgano, fecha, importe, fuente,
+Las 13 licitaciones, con expediente, título, órgano, fecha, importe, fuente,
 motivo, enlace y disponibilidad de PCAP/PPT: ver hoja *2. Licitaciones* del
 Excel o `data/processed/licitaciones.csv`.
 

@@ -12,7 +12,7 @@ bloque 4, ampliable a 4 añadiendo el bloque 6.
 
 > "Esto es el resultado del reto de Impulsax: las licitaciones publicadas el
 > 24 de noviembre de 2026 en España sobre desarrollo web, software e
-> inteligencia artificial, por debajo de 70.000 euros. Son 11 confirmadas,
+> inteligencia artificial, por debajo de 70.000 euros. Son 13 confirmadas,
 > con los pliegos ya leídos y los cuatro bloques extraídos. Os explico cómo
 > se llegó a esa cifra y por qué me fío de ella."
 
