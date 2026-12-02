@@ -34,7 +34,7 @@
       {"criterio": "Precio (único criterio)", "puntos": "100", "como_se_calcula": "Oferta con el importe total mínimo: 100 puntos; oferta que coincida con el importe de referencia del expediente: 0 puntos; oferta que exceda el importe de referencia: excluida (proporcionalidad lineal entre ambos extremos)"}
     ],
     "formula_precio": "Criterio de proporcionalidad: Oferta con importe total mínimo = 100 puntos; oferta igual al importe de referencia del expediente = 0 puntos; oferta que exceda el importe de referencia = excluida. El importe total no puede superar el presupuesto base de licitación.",
-    "baja_temeraria": "El pliego incluye un apartado \"OFERTES ANORMALMENT BAIXES\" (p.8) que continúa tras el corte del extracto disponible; no se pudo transcribir el umbral porcentual exacto.",
+    "baja_temeraria": "El pliego no fija un umbral porcentual propio: remite íntegramente a los parámetros del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas (RGLCAP). Confirmado revisando el texto completo de la cláusula: no hay una cifra adicional omitida, es la redacción completa.",
     "citas": [
       {"doc": "PCAP_01_914787-26_plec_administratiu.pdf", "pagina": 7, "cita": "s'opta per un únic criteri basat en el preu... Import total (IVA exclòs) del subministrament de les subscripcions de programari BimCollab... Fins a 100 punts"},
       {"doc": "PCAP_01_914787-26_plec_administratiu.pdf", "pagina": 8, "cita": "Oferta amb l'import total mínim: 100 punts. Oferta amb l'import total coincident amb l'import de referència de l'expedient: 0 punts. Oferta que excedeixi l'import de referència: exclosa"}
@@ -53,7 +53,7 @@
   "discrepancias": [
     {"campo": "importe_con_iva", "valor_pliego": "39679.53", "valor_xml": "no publicado (fuente 1044)", "nota": "Confirma de nuevo la limitación ya documentada de la fuente 1044."}
   ],
-  "campos_no_encontrados": ["umbral porcentual exacto de la baja temeraria"],
+  "campos_no_encontrados": [],
   "notas": [
     "BIMcollab es software de colaboración BIM (detección de colisiones entre modelos de construcción); suministro de licencias sin desarrollo propio."
   ]

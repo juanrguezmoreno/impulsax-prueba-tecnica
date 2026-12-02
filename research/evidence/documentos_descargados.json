@@ -366,7 +366,47 @@
       "titulo": "AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial para la textualización y el dictado Invox en el Instituto de Medicina Legal de Galicia",
       "enlace_oficial": "https://www.contratosdegalicia.gal/licitacion?N=829652",
       "carpeta": "data\\documents\\1044_PcPG_2026_829652",
-      "documentos": []
+      "documentos": [
+        {
+          "tipo": "PCAP",
+          "id_en_xml": null,
+          "uri": null,
+          "document_hash_xml": null,
+          "fichero_local": "data\\documents\\1044_PcPG_2026_829652\\PCAP_01_castellano.pdf",
+          "resultado": "OK (descarga manual via Playwright, ver nota)",
+          "bytes": 525202,
+          "es_pdf": true,
+          "sha256": "3c58dc4f0a5e467f89886304c3059469da3c7d22db2d705d464d4a228c32ec89",
+          "document_hash_coincide": null,
+          "nota": "Documento obtenido manualmente (no referenciado en el XML de origen); ver data/processed/pliegos/ para el analisis completo."
+        },
+        {
+          "tipo": "PPT",
+          "id_en_xml": null,
+          "uri": null,
+          "document_hash_xml": null,
+          "fichero_local": "data\\documents\\1044_PcPG_2026_829652\\PPT_01_castellano.pdf",
+          "resultado": "OK (descarga manual via Playwright, ver nota)",
+          "bytes": 128555,
+          "es_pdf": true,
+          "sha256": "15a86a4b464ed417469a23bfae05d3cdd8fe21b9fb0734749da72c9d6aa45d23",
+          "document_hash_coincide": null,
+          "nota": "Documento obtenido manualmente (no referenciado en el XML de origen); ver data/processed/pliegos/ para el analisis completo."
+        },
+        {
+          "tipo": "ANEXO",
+          "id_en_xml": null,
+          "uri": null,
+          "document_hash_xml": null,
+          "fichero_local": "data\\documents\\1044_PcPG_2026_829652\\ANEXO_01_memoria_justificativa.pdf",
+          "resultado": "OK (descarga manual via Playwright, ver nota)",
+          "bytes": 336331,
+          "es_pdf": true,
+          "sha256": "5e6e44564ccf3ced99d070cc8540bef0e65ab8394d06db7476ddff21da1efe4d",
+          "document_hash_coincide": null,
+          "nota": "Documento obtenido manualmente (no referenciado en el XML de origen); ver data/processed/pliegos/ para el analisis completo."
+        }
+      ]
     },
     {
       "grupo": "licitaciones",
@@ -764,6 +804,56 @@
           "sha256": "bb867f7790efb32bfb330262cc1c61bc29a2fa25ea7ad9846e47de51c869e374",
           "sha1_base64_calculado": "rjH59BFtDCljJwYD42VM0W/SCPM=",
           "document_hash_coincide": true
+        }
+      ]
+    },
+    {
+      "grupo": "licitaciones",
+      "fuente": "1044",
+      "expediente": "2026-02",
+      "organo": "Fundacion Vitoria-Gasteiz Araba Mobility Lab-Director Gerente",
+      "titulo": "Contratacion del servicio integral de comunicacion, difusion y gestion del entorno digital de Mobility Lab Vitoria-Gasteiz",
+      "enlace_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744343/es_doc/index.html",
+      "carpeta": "data/documents/1044_2026-02",
+      "documentos": [
+        {
+          "tipo": "PCAP",
+          "id_en_xml": null,
+          "uri": null,
+          "document_hash_xml": null,
+          "fichero_local": "data\\documents\\1044_2026-02\\PCAP_01_Comunicacion.pdf",
+          "resultado": "OK (descarga manual via Playwright, ver nota)",
+          "bytes": 353481,
+          "es_pdf": true,
+          "sha256": "49a0232982f06df1ae096195918d3c8f3678a869a8b02ab50bac4ca9c1a72fd7",
+          "document_hash_coincide": null,
+          "nota": "Documento obtenido manualmente (no referenciado en el XML de origen); ver data/processed/pliegos/ para el analisis completo."
+        },
+        {
+          "tipo": "PPT",
+          "id_en_xml": null,
+          "uri": null,
+          "document_hash_xml": null,
+          "fichero_local": "data\\documents\\1044_2026-02\\PPT_01_Comunicacion.pdf",
+          "resultado": "OK (descarga manual via Playwright, ver nota)",
+          "bytes": 199290,
+          "es_pdf": true,
+          "sha256": "add14b21a13839ad1f0ca121be95e2620ad3d7ba63d1182828fd974e8792de01",
+          "document_hash_coincide": null,
+          "nota": "Documento obtenido manualmente (no referenciado en el XML de origen); ver data/processed/pliegos/ para el analisis completo."
+        },
+        {
+          "tipo": "ANEXO",
+          "id_en_xml": null,
+          "uri": null,
+          "document_hash_xml": null,
+          "fichero_local": "data\\documents\\1044_2026-02\\Cuadro_Caracteristicas_Comunicacion.pdf",
+          "resultado": "OK (descarga manual via Playwright, ver nota)",
+          "bytes": 346992,
+          "es_pdf": true,
+          "sha256": "a7c0df379de1d284d0282a2a165e4774962b974a824daa48e3fec9b9dd85999a",
+          "document_hash_coincide": null,
+          "nota": "Documento obtenido manualmente (no referenciado en el XML de origen); ver data/processed/pliegos/ para el analisis completo."
         }
       ]
     }

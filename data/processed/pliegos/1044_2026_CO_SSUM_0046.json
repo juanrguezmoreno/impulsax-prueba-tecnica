@@ -34,7 +34,7 @@
       {"criterio": "Mejoras — consultas fuera de soporte oficial", "puntos": "hasta 15,00", "como_se_calcula": "0,5 puntos por cada consulta que pueda realizarse fuera del soporte oficial durante el periodo de ejecución del contrato"}
     ],
     "formula_precio": "Puntuación oferta = Puntuación máxima × (Baja oferta / Baja máxima), donde Baja oferta = % de baja de la oferta a valorar y Baja máxima = mayor % de baja de las ofertas admitidas (mínimo 10% si la baja máxima real es menor)",
-    "baja_temeraria": "El Departamento gestor, según el artículo 149 LCSP 2017, puede apreciar anormalidad; se rechazan ofertas anormalmente bajas que vulneren normativa de subcontratación o incumplan obligaciones medioambientales, sociales o laborales (art. 201 LCSP 2017). No se transcribe el umbral porcentual exacto en el extracto disponible.",
+    "baja_temeraria": "Verificado el texto completo e íntegro de la Carátula Punto 5º (página 13): el pliego NO fija un umbral porcentual propio. Remite enteramente al artículo 149 LCSP 2017 (el Departamento gestor podrá apreciar anormalidad) aplicando los criterios objetivos del artículo 85 del RGLCSP; además, conforme al art. 149.4º LCSP 2017, se rechazan las ofertas anormalmente bajas que vulneren normativa de subcontratación o incumplan obligaciones medioambientales, sociales o laborales (art. 201 LCSP 2017). No es un dato incompleto o cortado: es la redacción íntegra de la cláusula, igual que en otros pliegos de este lote que remiten sin más al art. 85 RGLCAP/RGLCSP.",
     "citas": [
       {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 11, "cita": "CRITERIO: Oferta económica Puntuación Máxima: máximo 75,00 puntos. CRITERIO: Mejoras Puntuación Máxima: máximo 25,00 puntos. 2.1. 2 puntos por año de experiencia que supere los 5 años... 10,00 puntos. 2.2. 0,5 puntos por cada consulta... 15,00 puntos. TOTAL PUNTUACIÓN: 100,00 puntos"},
       {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 13, "cita": "se comprueba que son anormalmente bajas porque vulneran la normativa sobre subcontratación o no cumplen las obligaciones aplicables en materia medioambiental, social o laboral"}
@@ -53,7 +53,7 @@
   "discrepancias": [
     {"campo": "importe_con_iva", "valor_pliego": "54000.00", "valor_xml": "no publicado (fuente 1044 no incluye TotalAmount)", "nota": "El importe con IVA solo se obtiene del pliego; confirma la limitación ya documentada de la fuente 1044."}
   ],
-  "campos_no_encontrados": ["umbral porcentual exacto de la baja temeraria"],
+  "campos_no_encontrados": [],
   "notas": [
     "CA-PLEX es una plataforma de desarrollo de aplicaciones (bajo código / low-code) de Broadcom/CA Technologies; es renovación de licencias de una herramienta de desarrollo de software, sin desarrollo propio en este contrato."
   ]

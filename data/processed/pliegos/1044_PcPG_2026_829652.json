@@ -1,0 +1,69 @@
+{
+  "fuente": "1044",
+  "expediente": "PcPG/2026/829652",
+  "carpeta": "data/documents/1044_PcPG_2026_829652",
+  "nota_descarga": "El XML de la fuente 1044 no referencia PCAP ni PPT (ya documentado como limitación de 'CODICE reducido' en research/validation.md). Los documentos SÍ existen en la ficha oficial de la plataforma gallega (https://www.contratosdegalicia.gal/licitacion?N=829652, pestaña Documentos > panel Pregos) pero se sirven mediante un formulario oculto protegido por Google reCAPTCHA v3 invisible (función JS mostrarTabla(tipo, numero, version, concurso) → POST a /descargaG), sin URL GET estable. Descargados con Playwright reproduciendo la interacción real del navegador (evento 'download' de Playwright), no con curl.",
+  "documentos_analizados": [
+    {"fichero": "PCAP_01_castellano.pdf", "tipo": "PCAP", "paginas": 59, "legible": true, "tamano_bytes": 525202},
+    {"fichero": "PPT_01_castellano.pdf", "tipo": "PPT", "paginas": null, "legible": true, "tamano_bytes": 128555},
+    {"fichero": "ANEXO_01_memoria_justificativa.pdf", "tipo": "ANEXO", "paginas": null, "legible": true, "tamano_bytes": 336331}
+  ],
+  "bloque_1_que_piden": {
+    "resumen": "Suministro de las suscripciones del software comercial Invox para la textualización y el dictado (reconocimiento de voz) en el Instituto de Medicina Legal de Galicia, dentro del plan de digitalización de la Administración de Justicia de la Xunta de Galicia (III Plan de sistemas y tecnologías de la información en la administración de Justicia).",
+    "trabajos": ["Suministro y renovación anual de las licencias/suscripciones del software Invox durante 3 años"],
+    "citas": [
+      {"doc": "PCAP_01_castellano.pdf", "pagina": 1, "cita": "El objeto de esta contratación es el suministro de las suscripciones del software comercial para la textualización y el dictado Invox en el Instituto de Medicina Legal de Galicia"},
+      {"doc": "PCAP_01_castellano.pdf", "pagina": 2, "cita": "La naturaleza de este tipo de soluciones exige que se renueve periódicamente el derecho a disponer del uso del software. En este caso el fabricante solo comercializa el software mediante la fórmula de suscripción anual"}
+    ]
+  },
+  "bloque_2_cuanto_pagan": {
+    "importe_sin_iva": 24000.00,
+    "importe_con_iva": 29040.00,
+    "iva_pct": 21,
+    "valor_estimado": 24000.00,
+    "duracion": "3 años (plurianual: SÍ), 9.680,00€/año (partida presupuestaria 2027, 2028 y 2029)",
+    "prorrogas": "No",
+    "forma_de_pago": "3 facturas, una por cada anualidad, tras confirmar la activación anual del software; la factura detalla expediente, objeto, anualidad e importe facturado",
+    "citas": [
+      {"doc": "PCAP_01_castellano.pdf", "pagina": 1, "cita": "Presupuesto base de licitación (con IVA): 29.040,00€. Valor estimado (sen IVE): 24.000,00€. Plazo: 3 años"},
+      {"doc": "PCAP_01_castellano.pdf", "pagina": 2, "cita": "2.1. Presupuesto base de licitación (IVA excluido) 24.000,00€. 2.2. IVA 5.040,00€"},
+      {"doc": "PCAP_01_castellano.pdf", "pagina": 3, "cita": "2.3. Presupuesto base de licitación (IVA incluido) 29.040,00€. 2.4. Valor estimado (IVA excluido) 24.000,00€. Posibilidad de prórroga: no. Posibilidad de modificación: no"},
+      {"doc": "PCAP_01_castellano.pdf", "pagina": 4, "cita": "Año Partida presupuestaria Importe: 2027 10.A1 131A 626.0 9.680,00€; 2028 9.680,00€; 2029 9.680,00€"},
+      {"doc": "PCAP_01_castellano.pdf", "pagina": 9, "cita": "El pago se hará en 3 facturas, correspondiendo a las 3 anualidades previstas, una vez se confirme la activación anual del software a suministrar"}
+    ]
+  },
+  "bloque_3_baremo": {
+    "criterios": [
+      {"criterio": "Precio (único criterio automático)", "puntos": "100", "como_se_calcula": "Escala 0-100 puntos. 1 oferta admitida: máximo (100). 2 a 5 ofertas admitidas: Vi=100×(Bi/Be)^(1/(8-n)). Más de 5 ofertas admitidas: Vi=100×(Bi/Be)^(1/2). Verificado visualmente en la página 6 del PCAP (ver formula_precio)."}
+    ],
+    "formula_precio": "VERIFICADO VISUALMENTE (renderizado de la página 6 a imagen, no solo texto extraído): son en realidad DOS fórmulas distintas según el número de propuestas admitidas (n), no una única fórmula con un exponente ambiguo. (1) Si existen entre 2 y 5 propuestas admitidas: Vi = 100 × (Bi/Be)^(1/(8−n)). (2) Si existen más de 5 propuestas admitidas: Vi = 100 × (Bi/Be)^(1/2). Si solo hay una oferta admitida, se puntúa directamente con el máximo (100 puntos). Donde Vi = valoración de la propuesta (0-100 puntos), Bi = baja de la propuesta a valorar, Be = baja de la propuesta más económica de las admitidas, n = número de propuestas admitidas. La ambigüedad de extracción de texto plano (que impedía distinguir '1/(8-n)' del resto de la fórmula) queda resuelta al inspeccionar visualmente la imagen de la página; no se trataba de un exponente constante sino de una fórmula partida en dos tramos.",
+    "baja_temeraria": "Se considera en presunción de temeridad la propuesta cuya baja (Bi) exceda en 10 o más puntos porcentuales la 'baja de referencia' (Br). Br se calcula como la media aritmética de las bajas que cumplen Bi ≤ (Bm + σ), siendo Bm la media y σ la desviación típica de todas las bajas presentadas — un método de recorte estadístico más elaborado que el simple '10% por debajo de la media' visto en otros expedientes.",
+    "citas": [
+      {"doc": "PCAP_01_castellano.pdf", "pagina": 5, "cita": "8.1.1. Criterios evaluables de forma automática: Criterio Puntuación 1. Precio 100"},
+      {"doc": "PCAP_01_castellano.pdf", "pagina": 6, "cita": "En caso de que existan entre 2 y 5 propuestas admitidas: Vi=100×(Bi/Be)^(1/(8-n)) ∀ Bi. En caso de que existan más de 5 propuestas admitidas: Vi=100×(Bi/Be)^(1/2) ∀ Bi. Donde: Vi = Valoración de la propuesta económica presentada en escala de 0-100 puntos. Bi = Baja de la propuesta para la que se quiere determinar la puntuación. Be = Baja de la propuesta más económica de todas las admitidas. n = Número de propuestas admitidas [verificado visualmente sobre la imagen renderizada de la página]"},
+      {"doc": "PCAP_01_castellano.pdf", "pagina": 8, "cita": "se considerará que están incursas en presunción de temeridad las proposiciones con una Bi que exceda en 10 o mas unidades porcentuales al valor de la 'Baja de referencia' (Br)... Br se establecerá como la media aritmética de las bajas de las ofertas que cumplan Bi≤(Bm+σ)"}
+    ]
+  },
+  "bloque_4_cierre": {
+    "fecha_limite": "2026-12-11",
+    "hora_limite": "14:00",
+    "lugar_presentacion": "Sistema de Licitación Electrónica de la Xunta de Galicia (SILEX), www.conselleriadefacenda.es/silex, directamente en el portal",
+    "origen_fecha": "VERIFICADO: el PCAP remite a 'la publicación oficial' sin fecha absoluta propia, pero el XML (campo TenderSubmissionDeadlinePeriod) trae 2026-12-11 14:00:00, y se confirmó visitando la ficha oficial (https://www.contratosdegalicia.gal/licitacion?N=829652) el 2026-12-01: 'Data e hora límite: 11/12/2026 14:00' — coincide exacto con el XML y con la hora del PCAP.",
+    "citas": [
+      {"doc": "PCAP_01_castellano.pdf", "pagina": 7, "cita": "13. PLAZO DE PRESENTACIÓN DE LAS OFERTAS... El plazo de presentación de las ofertas finalizará a las 14:00 horas del día indicado en la publicación oficial... donde se publicite la celebración de la contratación"},
+      {"doc": "PCAP_01_castellano.pdf", "pagina": 7, "cita": "14. LUGAR Y FORMA DE PRESENTACIÓN DE LAS OFERTAS 14.1. Lugar de presentación: Directamente en el portal: Sistema de Licitación electrónica de la Xunta de Galicia (SILEX) www.conselleriadefacenda.es/silex"},
+      {"doc": "ficha oficial contratosdegalicia.gal (N=829652)", "pagina": null, "cita": "Datos da presentación de ofertas > Presentación electrónica > Data e hora límite: 11/12/2026 14:00"}
+    ]
+  },
+  "naturaleza_del_contrato": "compra_licencias_puro",
+  "discrepancias": [
+    {"campo": "importe_sin_iva/con_iva", "valor_pliego": "sin IVA 24.000,00€ / con IVA 29.040,00€", "valor_xml_original": "TaxExclusiveAmount=29040.0 / EstimatedOverallContractAmount=24000.0 (campos intercambiados)", "nota": "CONFIRMA de forma definitiva, con el propio PCAP (no solo con la ficha web), el hallazgo ya documentado en research/validation.md §4: el XML de esta plataforma trae los campos de importe intercambiados. La corrección aplicada en src/revision_manual.py (sin_iva=24000, con_iva=29040) es la correcta."}
+  ],
+  "campos_no_encontrados": [],
+  "notas": [
+    "Software de reconocimiento de voz/dictado para uso judicial-forense; posible componente de IA (reconocimiento de voz) pero el pliego no lo describe como tal explícitamente, es presentado como suministro de licencias de un producto comercial.",
+    "Primer expediente de esta prueba cuyo PCAP se obtuvo reproduciendo una descarga protegida por reCAPTCHA v3 vía automatización real del navegador (Playwright), no por URL directa.",
+    "Revisión final (2026-12-01): la fórmula de precio y la fecha límite de cierre se verificaron de nuevo, la primera renderizando la página 6 del PCAP a imagen (pdfplumber.to_image) e inspeccionándola visualmente en vez de confiar en el texto plano extraído, y la segunda visitando la ficha oficial con Playwright. Ambas quedan confirmadas sin ninguna ambigüedad pendiente.",
+    "El PCAP y el PPT de este expediente SÍ están disponibles y analizados (ver documentos_analizados), aunque el XML de origen (fuente 1044) no los referencia como LegalDocumentReference/TechnicalDocumentReference — de ahí que el indicador automático de disponibilidad basado solo en el XML mostrara 'No'. Se corrige en src/revision_manual.py (ver documentos_obtenidos_manualmente) para que el Excel refleje la disponibilidad real."
+  ]
+}

@@ -41,7 +41,7 @@
     "criterios": [
       {"criterio": "Precio (único criterio, idéntico para ambos lotes)", "puntos": "100", "como_se_calcula": "Pi = Pmax × (Ofx/Ofi), donde Pmax=100, Ofx=mayor % de baja que no incurra en temeridad, Ofi=% de baja de la oferta a valorar", "lote": "ambos"}
     ],
-    "formula_precio": "Pi = Pmax × (Ofx/Ofi), siendo Pi la puntuación de la oferta, Pmax=100 puntos, Ofx=mayor porcentaje de baja que no incurra en temeridad, Ofi=porcentaje de baja de la oferta a valorar. Se aplica igual para ambos lotes.",
+    "formula_precio": "Pi = Pmax × (Ofx/Ofi), siendo Pi la puntuación de la oferta, Pmax=100 puntos, Ofx=mayor porcentaje de baja que no incurra en temeridad, Ofi=porcentaje de baja de la oferta a valorar. Se aplica igual para ambos lotes. ADVERTENCIA MATEMÁTICA (verificada): transcrita tal cual aparece en el PDF, confirmado carácter por carácter con su posición exacta en la página (no es un artefacto de extracción de columnas: 'Ofx/Ofi' está en una sola línea de texto corrido, con Ofx literalmente en el numerador). Con esta fórmula, SOLO la oferta ganadora (Ofi=Ofx) obtiene exactamente 100 puntos; cualquier otra oferta admitida, al tener Ofi<Ofx, obtiene Pi=100×(Ofx/Ofi)>100, superando el límite de 'hasta 100 puntos' que el propio pliego declara. Ejemplo numérico: si Ofx=20% y una oferta tiene Ofi=5%, Pi=100×(20/5)=400 puntos. La fórmula matemáticamente coherente con 'hasta 100 puntos' (puntuación máxima a la mayor baja, decreciente para el resto) sería la inversa, Pi=Pmax×(Ofi/Ofx) -- pero esto es una INFERENCIA nuestra sobre cuál sería la fórmula corregida, no una afirmación sobre lo que el Ayuntamiento de Burgos quiso decir. No se sustituye el texto oficial por esta inferencia: se deja constancia de ambos.",
     "baja_temeraria": "Se aplican los criterios objetivos del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas (RD 1098/2001) para apreciar presunta anormalidad o desproporción.",
     "baremo_por_lote": false,
     "citas": [
@@ -61,6 +61,8 @@
   "campos_no_encontrados": [],
   "notas": [
     "Expediente fronterizo por tener 2 lotes reales (no un pseudo-lote único): cada lote es mantenimiento de un software distinto, ambos con CPV de servicios informáticos/mantenimiento de software.",
-    "El importe total (25.200€ sin IVA, 3 años) es la suma exacta de los dos lotes (11.925 + 13.275), consistente con el XML."
-  ]
+    "El importe total (25.200€ sin IVA, 3 años) es la suma exacta de los dos lotes (11.925 + 13.275), consistente con el XML.",
+    "ADVERTENCIA (verificación posterior): la fórmula de puntuación transcrita del PCAP oficial, Pi=Pmax×(Ofx/Ofi), puede dar más de 100 puntos a cualquier oferta que no sea la ganadora (ver bloque_3_baremo.formula_precio). No afecta a la clasificación de esta prueba (el expediente es fronterizo por lotes, no se decide por el baremo), pero es un dato a tener en cuenta si se usa este pliego como referencia de redacción."
+  ],
+  "verificado_oficialmente_formula": true
 }

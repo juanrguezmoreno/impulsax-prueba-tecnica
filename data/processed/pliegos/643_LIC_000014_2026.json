@@ -40,9 +40,9 @@
   },
   "bloque_3_baremo": {
     "criterios": [
-      {"criterio": "Precio (único criterio automático, por lote)", "puntos": "no se especifica un total numérico distinto de 'criterio precio' en el extracto revisado", "como_se_calcula": "Criterios de adjudicación evaluables de forma automática: PREU (único criterio por lote, sin más detalle de fórmula transcrito en el extracto disponible)", "lote": "cada lote se adjudica de forma independiente"}
+      {"criterio": "Precio (único criterio automático, por lote)", "puntos": "100", "como_se_calcula": "Puntuació = 100 × (preu de licitació − oferta del licitador) / (preu de licitació − oferta més baixa), aplicada de forma independiente para cada uno de los 7 lotes", "lote": "cada lote se adjudica de forma independiente"}
     ],
-    "formula_precio": "No se localizó la fórmula matemática exacta en el extracto revisado (el pliego remite a 'Criteris d'adjudicació avaluables de forma automàtica: PREU' sin desarrollar la fórmula en las páginas consultadas)",
+    "formula_precio": "Puntuació = 100 × (preu de licitació − oferta del licitador) / (preu de licitació − oferta més baixa). Fórmula completa y acotada: toma 100 cuando la oferta coincide con la más baja, 0 si coincide con el precio de licitación (sin baja), negativa en teoría si se superase el precio de licitación (caso excluido por el propio sistema de adjudicación por precios unitarios, que impide exceder el precio unitario máximo).",
     "baja_temeraria": "Se aplican los criterios del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas (RD 1098/2001) en función del número de ofertas presentadas; procedimiento del artículo 149 LCSP si se detecta anormalidad.",
     "baremo_por_lote": true,
     "citas": [
@@ -70,7 +70,7 @@
   ],
   "naturaleza_del_contrato": "mixto_hardware_software",
   "discrepancias": [],
-  "campos_no_encontrados": ["fórmula matemática exacta del criterio precio", "régimen de pagos específico más allá del desglose por lote"],
+  "campos_no_encontrados": ["régimen de pagos específico más allá del desglose por lote"],
   "notas": [
     "CONFIRMACIÓN CUANTITATIVA de la naturaleza mixta: de los 15.185,56€ totales sin IVA, solo 1.500,00€ (9,9%) corresponden al lote 4 de software (AutoCAD LT); el 90,1% restante son 6 lotes de hardware y accesorios (portátiles, sobremesa, monitor, apuntador, mochilas, punto de acceso Wi-Fi).",
     "Suma de los 7 lotes = 15.185,56€ exacto, coincide con el total del XML y con el presupuesto base de licitación."

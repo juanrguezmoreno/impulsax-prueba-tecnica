@@ -39,10 +39,11 @@
       {"criterio": "Precio: soporte, mantenimiento y servicio en la nube (máx. 5.623,56€ sin IVA)", "puntos": "hasta 20", "como_se_calcula": "Misma fórmula de proporcionalidad aplicada a este componente del precio"}
     ],
     "formula_precio": "Pi = Pmax × (IMax − Ov) / (IMax − Om), donde Pmax=puntuación máxima del criterio, Pi=puntuación obtenida por el licitador, Om=importe total más bajo ofertado (sin IVA), Ov=importe ofertado por el licitador a valorar, IMax=precio máximo de licitación del componente. (100 puntos en total, 100% criterios automáticos de precio, sin criterios de juicio de valor)",
-    "baja_temeraria": "Los parámetros objetivos exactos (umbral porcentual) están en el Apartat I del quadre de característiques, no localizado en el extracto revisado. El procedimiento general: se requiere a la empresa licitadora justificar el bajo nivel de precios en un plazo máximo de 5 días hábiles; se rechaza si vulnera normativa de subcontratación o incumple obligaciones medioambientales/sociales/laborales.",
+    "baja_temeraria": "Parámetros graduados por número de licitadores (Apartat I del quadre de característiques, p.15): 1 licitador → anormal si es inferior al presupuesto base en más de 25 puntos porcentuales; 2 licitadores → la menor de las dos, si es inferior a la otra en más de 20 puntos; 3 licitadores → las inferiores en más de 10 puntos a la media aritmética (excluyendo del cálculo de la media la oferta de mayor cuantía si supera la media en más de 10 puntos); 4 o más licitadores → igual criterio del 10%, recalculando la media iterativamente excluyendo las ofertas superiores a la media en más de 10 puntos (si quedan menos de 3 ofertas tras excluir, la media se calcula sobre las 3 de menor cuantía). Se requiere justificación en un plazo máximo de 5 días hábiles; se rechaza si vulnera normativa de subcontratación o incumple obligaciones medioambientales/sociales/laborales.",
     "citas": [
       {"doc": "PCAP_01_PCAP_dilignciat.pdf", "pagina": 13, "cita": "CRITERIS AUTOMÀTICS (FINS A 100 PUNTS) 1. Preu subministrament i instal·lació sistema de digitalització... fins a 67 punts 2. Preu subministrament i instal·lació sistema Assistent Virtual... fins a 13 punts 3. Preu de suport i manteniment... fins a 20 punts"},
-      {"doc": "PCAP_01_PCAP_dilignciat.pdf", "pagina": 31, "cita": "L'empresa licitadora disposarà d'un termini de màxim de 5 dies hàbils per presentar la informació i els documents que siguin pertinents"}
+      {"doc": "PCAP_01_PCAP_dilignciat.pdf", "pagina": 31, "cita": "L'empresa licitadora disposarà d'un termini de màxim de 5 dies hàbils per presentar la informació i els documents que siguin pertinents"},
+      {"doc": "PCAP_01_PCAP_dilignciat.pdf", "pagina": 15, "cita": "Quan concorrent un sol licitador, sigui inferior al pressupost base de licitació en més de 25 unitats percentuals. Quan concorrin dos licitadors, la que sigui inferior en més de 20 unitats percentuals a l'altra oferta"}
     ]
   },
   "bloque_4_cierre": {
@@ -58,7 +59,7 @@
   "discrepancias": [
     {"campo": "importe_con_iva", "valor_pliego": "34099.93", "valor_xml": "no publicado (fuente 1044)", "nota": "Confirma de nuevo la limitación de la fuente 1044; además se verificó la aritmética: 28.181,76 × 1,21 = 34.099,93 exacto."}
   ],
-  "campos_no_encontrados": ["umbral porcentual exacto de la baja temeraria (Apartat I del quadre de característiques, no localizado en el extracto)"],
+  "campos_no_encontrados": [],
   "notas": [
     "Es el expediente con el componente de IA y web más explícito y fuerte de todo el lote: menciona IA, IA Generativa, digitalización automática por IA y un chatbot/asistente virtual web.",
     "CPV declarados: 48983000 (software de desarrollo), 72420000 (desarrollo de Internet), 72200000 (programación y consultoría), 72212220 (desarrollo de software de Internet/intranet) — consistentes con un proyecto de implantación de software con componente de desarrollo/integración, no solo licencias."

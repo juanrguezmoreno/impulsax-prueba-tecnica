@@ -23,7 +23,7 @@
   "bloque_2_cuanto_pagan": {
     "importe_sin_iva": 21098.0,
     "importe_con_iva": 25528.58,
-    "iva_pct": null,
+    "iva_pct": 21,
     "valor_estimado": 21098.0,
     "duracion": "Entrega/puesta a disposición el 11/11/2026; vigencia hasta el 10/11/2027 (1 año)",
     "prorrogas": "No procede",
@@ -37,10 +37,10 @@
     "criterios": [
       {"criterio": "Precio (único criterio)", "puntos": "100", "como_se_calcula": "Valoración económica del precio: máximo 100 puntos. No proceden criterios valorados mediante juicio de valor."}
     ],
-    "formula_precio": "No se transcribe la fórmula matemática exacta en el extracto disponible; el anexo indica solo \"Valoración económica del precio: máximo 100 puntos\" bajo el epígrafe de criterios valorados mediante fórmulas.",
-    "baja_temeraria": "Criterios de apreciación de ofertas desproporcionadas o temerarias conforme al artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas (RD 1098/2001).",
+    "formula_precio": "Puntos = Puntuación máxima × (Oferta más baja / Oferta licitador). Fórmula completa, acotada: toma el valor máximo (100) cuando el licitador es la oferta más baja, y disminuye proporcionalmente para ofertas más caras.",
+    "baja_temeraria": "Criterios de apreciación de ofertas desproporcionadas o temerarias conforme al artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas (RD 1098/2001). El PCAP remite al reglamento general sin fijar un porcentaje propio adicional.",
     "citas": [
-      {"doc": "ANEXO_03_04_ANEXOS_PCAP.pdf", "pagina": 5, "cita": "ANEXO III CRITERIOS DE ADJUDICACIÓN A. NO PROCEDEN CRITERIOS VALORADOS MEDIANTE UN JUICIO DE VALOR B. CRITERIOS VALORADOS MEDIANTE LA APLICACIÓN DE FÓRMULAS (Total 100 puntos) Valoración económica del precio: máximo 100 puntos"},
+      {"doc": "ANEXO_03_04_ANEXOS_PCAP.pdf", "pagina": 5, "cita": "ANEXO III CRITERIOS DE ADJUDICACIÓN A. NO PROCEDEN CRITERIOS VALORADOS MEDIANTE UN JUICIO DE VALOR B. CRITERIOS VALORADOS MEDIANTE LA APLICACIÓN DE FÓRMULAS (Total 100 puntos) Valoración económica del precio: máximo 100 puntos. Fórmula de la valoración económica: Puntos = Puntuación máxima x Oferta más baja / Oferta licitador"},
       {"doc": "ANEXO_03_04_ANEXOS_PCAP.pdf", "pagina": 5, "cita": "Se considerarán, en principio, desproporcionadas o anormales las ofertas que se encuentren en los supuestos establecidos en el artículo 85 del Real Decreto 1098/2001"}
     ]
   },
@@ -53,9 +53,10 @@
   },
   "naturaleza_del_contrato": "compra_licencias_puro",
   "discrepancias": [],
-  "campos_no_encontrados": ["fórmula matemática exacta del criterio precio (solo se indica el máximo de puntos)", "porcentaje de IVA explícito (se infiere ~21% de los importes, pero no se vio el tipo citado literalmente)"],
+  "campos_no_encontrados": [],
   "notas": [
     "Procedimiento abierto simplificado con valor estimado inferior a 60.000€, participación abierta a empresas no inscritas en ROLECE.",
-    "Software científico especializado (edición de estructuras químicas) para docencia universitaria; es suministro de licencia, sin desarrollo."
+    "Software científico especializado (edición de estructuras químicas) para docencia universitaria; es suministro de licencia, sin desarrollo.",
+    "iva_pct=21 se fija por aritmética exacta (21.098,00 × 1,21 = 25.528,58, coincide al céntimo con el importe con IVA citado en el pliego), no por una frase que cite literalmente '21%'; es el tipo general vigente y no hay ninguna indicación en contra en el documento."
   ]
 }

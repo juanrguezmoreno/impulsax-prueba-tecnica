@@ -21,10 +21,11 @@
     "valor_estimado": 22000.00,
     "duracion": "1 año",
     "prorrogas": "No",
-    "forma_de_pago": "No se transcribe un apartado específico de régimen de pagos distinto al presupuesto desglosado (despeses directes 17.600€, indirectes 3.080€, benefici industrial 1.320€ al 6%)",
+    "forma_de_pago": "Pago por transferencia bancaria el día 30 del mes siguiente al de la fecha de la factura; la factura debe llevar como máximo la fecha del día 30 del mes en que se ejecutaron las prestaciones y debe ser recibida antes del día 5 del mes siguiente a su fecha. Factura electrónica obligatoria (plataforma e.FACT), firmada con certificado cualificado. Presupuesto desglosado: despeses directes 17.600€, indirectes 3.080€, benefici industrial 1.320€ al 6%.",
     "citas": [
       {"doc": "PCAP_01_PCA_QC_2611MS04.pdf", "pagina": 18, "cita": "B1. Valor estimat del contracte: 22.000,00€, IVA no inclòs. B2. Pressupost base de licitació: 22.000,00€ + 21% IVA = 26.620,00€"},
-      {"doc": "PCAP_01_PCA_QC_2611MS04.pdf", "pagina": 19, "cita": "C. DURADA DEL CONTRACTE Durada inicial: 1 any. Pròrrogues: NO"}
+      {"doc": "PCAP_01_PCA_QC_2611MS04.pdf", "pagina": 19, "cita": "C. DURADA DEL CONTRACTE Durada inicial: 1 any. Pròrrogues: NO"},
+      {"doc": "PCAP_01_PCA_QC_2611MS04.pdf", "pagina": 8, "cita": "SETZENA.- PAGAMENT DEL PREU 16.1. La CCMA, SA efectuarà els pagaments per transferència bancària al compte indicat per l'adjudicatari, el dia 30 del mes següent al de la data de la factura"}
     ]
   },
   "bloque_3_baremo": {
@@ -47,7 +48,7 @@
   },
   "naturaleza_del_contrato": "compra_licencias_puro",
   "discrepancias": [],
-  "campos_no_encontrados": ["régimen de pagos/facturación específico (periodicidad)"],
+  "campos_no_encontrados": [],
   "notas": [
     "Red Hat Enterprise Linux + JBoss son infraestructura/middleware de servidores; suministro de licencias sin desarrollo propio.",
     "CPV 48700000 (utilidades de paquetes de software)."

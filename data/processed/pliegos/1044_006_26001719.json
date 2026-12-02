@@ -25,11 +25,12 @@
     "valor_estimado": 278178.24,
     "duracion": "1 año desde el 1 de enero de 2027 (o fecha de acta de inicio si es posterior)",
     "prorrogas": "Hasta 3 años adicionales (obligatoria para la empresa si se avisa con al menos 2 meses de antelación); puede prorrogarse hasta 9 meses más en determinados supuestos",
-    "forma_de_pago": "Por precios unitarios (hora de ingeniero); no se transcribe un apartado específico adicional de periodicidad de facturación",
+    "forma_de_pago": "Por precios unitarios (hora de ingeniero). Facturación electrónica mensual: la contratista presenta la factura correspondiente a las prestaciones ejecutadas en el período de un mes; cada factura se revisa y conforma en un plazo máximo de 10 días naturales (si hay disconformidad, se devuelve con 10 días naturales adicionales para rectificar).",
     "citas": [
       {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 4, "cita": "el PBL... és de 70.124,10 euros (IVA inclòs)... 57.953,80 euros, pressupost net. 12.170,30 euros en concepte d'IVA al tipus del 21%"},
       {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 6, "cita": "El VEC és de 278.178,24 euros (IVA exclòs). Aquesta xifra inclou l'import total que pot ser retribuït a la contractista, incloent-hi possibles pròrrogues"},
-      {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 7, "cita": "La durada del contracte serà d'1 any... Es preveu la possibilitat de prorrogar el contracte fins a 3 anys addicionals"}
+      {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 7, "cita": "La durada del contracte serà d'1 any... Es preveu la possibilitat de prorrogar el contracte fins a 3 anys addicionals"},
+      {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 28, "cita": "17.4. La contractista ha de presentar la factura electrònica corresponent a les prestacions executades en el període d'un mes. Cada factura serà revisada i conformada en el termini màxim de 10 dies naturals"}
     ]
   },
   "bloque_3_baremo": {
@@ -39,15 +40,16 @@
       {"criterio": "B3. Propuesta técnica en definición de soluciones digitales (juicio de valor)", "puntos": "hasta 15", "como_se_calcula": "Misma escala de valoración cualitativa"},
       {"criterio": "C1. Oferta económica (precio unitario, automático)", "puntos": "hasta 25", "como_se_calcula": "Máxima puntuación al precio unitario más bajo admisible (no anormalmente bajo, no superior al máximo); resto proporcional según fórmula de la Instrucción municipal. Reparto: hora ingeniero sénior/coordinador 15 pts (máx. 66,44€/h), hora ingeniero junior 10 pts (máx. 27,18€/h)"},
       {"criterio": "C2. Mejora en los mecanismos de seguimiento de proyectos (automático)", "puntos": "hasta 10", "como_se_calcula": "5 pts por implantar sistema de indicadores avanzado (KPIs/cuadros de mando); 5 pts por mecanismos automatizados de monitorización (dashboards/integración)"},
-      {"criterio": "C3. Mejora en periodicidad y detalle del reporting (automático)", "puntos": "hasta 10", "como_se_calcula": "No se transcribió el detalle íntegro en el extracto revisado"},
-      {"criterio": "C4. Mejora en la gestión [texto cortado en el extracto]", "puntos": "parte de los 55 automáticos restantes", "como_se_calcula": "No se transcribió el detalle íntegro"}
+      {"criterio": "C3. Mejora en periodicidad y detalle del reporting (automático)", "puntos": "hasta 10", "como_se_calcula": "Compromiso de incremento de frecuencia de informes de seguimiento (hasta 5 pts: informe quincenal adicional 3 pts, informe semanal adicional 5 pts) + compromiso de informes ejecutivos estructurados para dirección con análisis de riesgos, desviaciones y medidas correctoras (5 pts). Mejoras exigibles durante toda la ejecución del contrato."},
+      {"criterio": "C4. Mejora en la gestión de riesgos e incidencias (automático)", "puntos": "hasta 10", "como_se_calcula": "Sistema estructurado de clasificación y priorización de incidencias (3 pts) + procedimientos documentados de respuesta y escalado de incidencias (3 pts) + sistema de registro y trazabilidad de incidencias integrado en herramientas corporativas de gestión (4 pts). Mejoras exigibles durante toda la ejecución del contrato."}
     ],
     "formula_precio": "Fórmula de reparto proporcional establecida por Instrucción de la Gerencia Municipal (Decreto de Alcaldía de 22/06/2017, modificado 22/02/2018): máxima puntuación al precio unitario más bajo admisible; el resto de licitadores se puntúa proporcionalmente. El precio nunca supera el 35% de la puntuación total (límite del Decret de contractació pública sostenible de 2017).",
     "baja_temeraria": "Diferencial del 10% por debajo de la media aritmética de las ofertas presentadas (varios licitadores) o bajada superior al 20% respecto al presupuesto neto de licitación (único licitador). Se rechaza si no cumple obligaciones de subcontratación/ambientales/sociales/laborales, o si los salarios unitarios considerados son inferiores al precio de mercado.",
     "citas": [
       {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 17, "cita": "B) Criteris d'adjudicació avaluables en base a judicis de valor. 45 punts... C) Criteris d'adjudicació avaluables automàticament. 55 punts"},
       {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 21, "cita": "La puntuació que s'atorga pel preu no supera el 35% de la puntuació total... Preu/hora enginyer sènior/coordinador 15 punts 66,44€/h. Preu/hora enginyer junior 10 punts 27,18€/h"},
-      {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 23, "cita": "un diferencial de 10% per sota de la mitjana aritmètica de les ofertes presentades i, en cas de tractar-se d'un únic licitador, aquelles que representin una baixada de preu superior al 20% respecte del pressupost net"}
+      {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 23, "cita": "un diferencial de 10% per sota de la mitjana aritmètica de les ofertes presentades i, en cas de tractar-se d'un únic licitador, aquelles que representin una baixada de preu superior al 20% respecte del pressupost net"},
+      {"doc": "PCAP_01_006_26001719_PCAP.pdf", "pagina": 22, "cita": "10.4.3. CRITERI C3. Millora en la periodicitat i detall del reporting... Compromís de realitzar un informe setmanal addicional: 5 punts... Compromís de realitzar informes amb anàlisi de riscos, desviacions i mesures correctores: 5 punts. 10.4.4. CRITERI C4. Millora en la gestió de riscos i incidències... Compromís de disposar d'un sistema de registre i traçabilitat d'incidències integrat en eines corporatives de gestió durant tota l'execució del contracte: 4 punts"}
     ]
   },
   "bloque_4_cierre": {
@@ -59,7 +61,7 @@
   },
   "naturaleza_del_contrato": "web_explicita",
   "discrepancias": [],
-  "campos_no_encontrados": ["detalle completo de los criterios C3 y C4 (periodicidad de reporting y mejora en gestión)", "periodicidad exacta de facturación"],
+  "campos_no_encontrados": [],
   "notas": [
     "Es un contrato de servicio profesional de coordinación de proyectos web/digitales (oficina técnica), con precios unitarios por hora; no es desarrollo de software directo, pero sí gestión y definición de soluciones web/digitales explícitamente.",
     "El valor estimado (278.178,24€) es mucho mayor que el presupuesto base porque incluye hasta 3 años de posibles prórrogas; el presupuesto base sin IVA del periodo inicial (57.953,80€) es el que determina la inclusión en el resultado."

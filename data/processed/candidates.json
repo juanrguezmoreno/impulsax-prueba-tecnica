@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generado_utc": "2026-12-01T12:23:08Z",
+    "generado_utc": "2026-12-01T20:10:25Z",
     "num_candidatos_totales": 1559,
     "recuentos": {
-      "licitaciones": 11,
-      "frontera": 1,
+      "licitaciones": 13,
+      "frontera": 0,
       "excluidos": 1443,
-      "pendientes": 104
+      "pendientes": 103
     }
   },
   "candidatos": [
@@ -44246,10 +44246,10 @@
       "tiene_lotes": true,
       "num_lotes": 7,
       "revisado_individualmente": true,
-      "ambito_confirmado": null,
-      "motivo_revision_manual": "Contrato mixto de 7 lotes: la mayoría son equipamiento informático (portátiles, sobremesa, monitores, red) y un lote incluye licencia de software Autocad LT. El objeto está dominado por hardware; el componente de software es incidental. No se fuerza una decisión: pendiente de criterio sobre si el componente de software basta para incluir el conjunto. Verificado en ficha oficial: Anuncio de Licitación 24/11/2026 15:13:09, sin IVA 15.185,56 € (coincide exacto). Tiene 7 lotes.",
+      "ambito_confirmado": false,
+      "motivo_revision_manual": "Contrato mixto de 7 lotes: la mayoría son equipamiento informático (portátiles, sobremesa, monitores, red) y un lote incluye licencia de software Autocad LT. El objeto está dominado por hardware; el componente de software es incidental. RESOLUCIÓN FINAL (revisión post-entrega, ya no se deja como pendiente indefinido): se excluye del resultado. Motivo cuantitativo verificado en el pliego (643_LIC_000014_2026.json): el lote de software (AutoCAD LT) es 1.500,00 € de 15.185,56 € totales (9,9%); el 90,1% restante son 6 lotes de hardware/accesorios sin relación con desarrollo web, software a medida o IA. Un único lote de licencia de software de dibujo, residual frente al objeto mayoritariamente de hardware, no basta para considerar el conjunto del contrato dentro del ámbito pedido. Verificado en ficha oficial: Anuncio de Licitación 24/11/2026 15:13:09, sin IVA 15.185,56 € (coincide exacto). Tiene 7 lotes.",
       "verificado_oficialmente": true,
-      "motivo_final": "ámbito dudoso: Contrato mixto de 7 lotes: la mayoría son equipamiento informático (portátiles, sobremesa, monitores, red) y un lote incluye licencia de software Autocad LT. El objeto está dominado por hardware; el componente de software es incidental. No se fuerza una decisión: pendiente de criterio sobre si el componente de software basta para incluir el conjunto. Verificado en ficha oficial: Anuncio de Licitación 24/11/2026 15:13:09, sin IVA 15.185,56 € (coincide exacto). Tiene 7 lotes."
+      "motivo_final": "resolución final de caso por lotes: Contrato mixto de 7 lotes: la mayoría son equipamiento informático (portátiles, sobremesa, monitores, red) y un lote incluye licencia de software Autocad LT. El objeto está dominado por hardware; el componente de software es incidental. RESOLUCIÓN FINAL (revisión post-entrega, ya no se deja como pendiente indefinido): se excluye del resultado. Motivo cuantitativo verificado en el pliego (643_LIC_000014_2026.json): el lote de software (AutoCAD LT) es 1.500,00 € de 15.185,56 € totales (9,9%); el 90,1% restante son 6 lotes de hardware/accesorios sin relación con desarrollo web, software a medida o IA. Un único lote de licencia de software de dibujo, residual frente al objeto mayoritariamente de hardware, no basta para considerar el conjunto del contrato dentro del ámbito pedido. Verificado en ficha oficial: Anuncio de Licitación 24/11/2026 15:13:09, sin IVA 15.185,56 € (coincide exacto). Tiene 7 lotes."
     },
     {
       "expediente": "2026/67528S",
@@ -111689,9 +111689,9 @@
       "num_lotes": 2,
       "revisado_individualmente": true,
       "ambito_confirmado": true,
-      "motivo_revision_manual": "Mantenimiento de software explícito por nombre de producto: VIDsigner (firma electrónica biométrica) y Evalos 8 (control de presencia). Verificado en ficha oficial: Anuncio de Licitación 24/11/2026 11:33:23, sin IVA 25.200,00 € (coincide exacto). Tiene 2 lotes (uno por cada aplicación) -> se separa a frontera.csv por instrucción explícita sobre lotes, aunque ambos lotes son claramente software.",
+      "motivo_revision_manual": "Mantenimiento de software explícito por nombre de producto: VIDsigner (firma electrónica biométrica) y Evalos 8 (control de presencia). Verificado en ficha oficial: Anuncio de Licitación 24/11/2026 11:33:23, sin IVA 25.200,00 € (coincide exacto). Tiene 2 lotes (uno por cada aplicación). RESOLUCIÓN FINAL (revisión post-entrega): se traslada de frontera.csv a licitaciones.csv porque, a diferencia de otros casos fronterizos por lotes, AMBOS lotes son mantenimiento de software (CPV 72500000 el lote 1, CPV 72200000/72267000 el lote 2; ver pliego 643_2026000129_SERV_HAC.json) — no hay ningún lote de hardware u otro ámbito no tecnológico que justifique mantenerlo separado para revisión. El importe total (25.200 €, suma exacta de los dos lotes) sigue siendo < 70.000 €.",
       "verificado_oficialmente": true,
-      "motivo_final": "ámbito confirmado; importe < 70.000 € (presupuesto base sin IVA 25200.00 < 70000), pero tiene 2 lotes: se separa para revisión por lote (instrucción explícita de no aplicar el agregado sin más)"
+      "motivo_final": "resolución final de caso por lotes: Mantenimiento de software explícito por nombre de producto: VIDsigner (firma electrónica biométrica) y Evalos 8 (control de presencia). Verificado en ficha oficial: Anuncio de Licitación 24/11/2026 11:33:23, sin IVA 25.200,00 € (coincide exacto). Tiene 2 lotes (uno por cada aplicación). RESOLUCIÓN FINAL (revisión post-entrega): se traslada de frontera.csv a licitaciones.csv porque, a diferencia de otros casos fronterizos por lotes, AMBOS lotes son mantenimiento de software (CPV 72500000 el lote 1, CPV 72200000/72267000 el lote 2; ver pliego 643_2026000129_SERV_HAC.json) — no hay ningún lote de hardware u otro ámbito no tecnológico que justifique mantenerlo separado para revisión. El importe total (25.200 €, suma exacta de los dos lotes) sigue siendo < 70.000 €."
     },
     {
       "expediente": "SDA321/2026/IVCRI/0007/CES",
@@ -160000,8 +160000,12 @@
           "importe_con_iva": null
         }
       ],
-      "pcap": [],
-      "ppt": [],
+      "pcap": [
+        "(obtenido manualmente, ver nota del pliego)"
+      ],
+      "ppt": [
+        "(obtenido manualmente, ver nota del pliego)"
+      ],
       "anexos": [],
       "fichero_zip": "PlataformasAgregadasSinMenores_20261126_030048_2.atom",
       "fuente": "1044",
@@ -160034,7 +160038,8 @@
       "importe_sin_iva_original_xml": 24000.0,
       "importe_con_iva_original_xml": 29040.0,
       "correccion_importe_motivo": "HALLAZGO: en el XML de esta fuente (1044, plataforma de Galicia) el campo TaxExclusiveAmount contiene en realidad el importe CON IVA (29.040,00 €) y EstimatedOverallContractAmount contiene el importe SIN IVA (24.000,00 €) -- justo al reves de lo habitual. Confirmado en la ficha oficial en gallego Y en castellano: 'Orzamento base de licitacion: 29.040,00 con IVA' / 'Valor estimado: 24.000,00 sin IVA'; 24.000 x 1.21 = 29.040,00 exacto. Se corrige aqui con los valores reales; no cambia el resultado final (ambos estan muy por debajo de 70.000 EUR) pero es una limitacion real de la fuente 1044 que queda documentada.",
-      "motivo_final": "ámbito confirmado (Suscripciones de software comercial de dictado/transcripción Invox (reconocimiento de voz) — software, posiblemente con componente de IA (reconocimiento de voz). Verificado en ficha oficial (contratosdegalicia.gal): fecha de difusión 24-11-2026 13:25.); importe: presupuesto base sin IVA 24000.00 < 70000"
+      "motivo_final": "ámbito confirmado (Suscripciones de software comercial de dictado/transcripción Invox (reconocimiento de voz) — software, posiblemente con componente de IA (reconocimiento de voz). Verificado en ficha oficial (contratosdegalicia.gal): fecha de difusión 24-11-2026 13:25.); importe: presupuesto base sin IVA 24000.00 < 70000",
+      "documentos_obtenidos_manualmente_motivo": "El XML de la fuente 1044 no trae LegalDocumentReference ni TechnicalDocumentReference para este expediente (limitación de 'CODICE reducido' ya documentada), por lo que el indicador automático de disponibilidad marcaría 'No' pese a que el PCAP y el PPT SÍ existen y SÍ se analizaron (descargados con Playwright desde la plataforma de Galicia, protegida con reCAPTCHA v3; ver data/processed/pliegos/1044_PcPG_2026_829652.json)."
     },
     {
       "expediente": "PcPG/2026/829650",
@@ -162872,17 +162877,21 @@
       "cpv_todos_incl_lotes": [
         "79340000"
       ],
-      "ambito_motivos_automaticos": [],
-      "tiene_senal_ambito": false,
+      "ambito_motivos_automaticos": [
+        "forzado tras revisión manual del PCAP/PPT (sin señal CPV/keyword en el XML)",
+        "forzado tras revisión manual del PCAP/PPT (sin señal CPV/keyword en el XML)",
+        "forzado tras revisión manual del PCAP/PPT (sin señal CPV/keyword en el XML)"
+      ],
+      "tiene_senal_ambito": true,
       "importe_clase": "incluido",
       "importe_motivo": "presupuesto base sin IVA 42000.00 < 70000",
       "tiene_lotes": false,
       "num_lotes": 0,
-      "revisado_individualmente": false,
-      "ambito_confirmado": null,
-      "motivo_revision_manual": null,
-      "verificado_oficialmente": false,
-      "motivo_final": "sin señal automática de ámbito (ni CPV de la lista blanca ni keyword en título/objeto/lotes)"
+      "revisado_individualmente": true,
+      "ambito_confirmado": true,
+      "motivo_revision_manual": "RESOLUCIÓN FINAL (segunda revisión independiente, 2026-12-01): ámbito CONFIRMADO como contrato mixto de comunicación + desarrollo web. El XML solo trae el CPV 79340000 (publicidad), sin palabra 'web' en título/objeto, por lo que el cribado automático no generó ninguna señal. Pero el PCAP remite sistemáticamente a una Carátula/'Cuadro de Características' que NO estaba referenciada en el XML ('anexos': []) ni visible en la pestaña 'Objeto Contrato' de la ficha oficial; se localizó en la pestaña 'Ficheros' de www.contratacion.euskadi.eus y se descargó con Playwright. Esa Carátula (apartado A.1) declara EXPLÍCITAMENTE 5 códigos CPV, confirmando tal cual la afirmación original del usuario: 79340000 (publicidad, el único que trae el XML), 79416000 (relaciones públicas), 79822500 (diseño gráfico), 72413000 (diseño de sitios web) y 72421000 (desarrollo de aplicaciones de Internet o intranet). Además, el baremo oficial (apartado M) puntúa explícitamente 6 de 100 puntos para 'Gestión del entorno web, digital y ecosistema CRM', y el PPT (apartado 3.7) describe tareas reales de desarrollo (nuevas páginas, nuevas funcionalidades, UX, SEO). Se traslada de pendientes.csv a licitaciones.csv. Análisis completo de los 4 bloques en data/processed/pliegos/1044_2026-02.json. Fecha de publicación (24/11/2026 12:28) e importe (42.000 € sin IVA) verificados en la ficha oficial de Euskadi, coinciden con el XML.",
+      "verificado_oficialmente": true,
+      "motivo_final": "resolución final de caso por lotes: RESOLUCIÓN FINAL (segunda revisión independiente, 2026-12-01): ámbito CONFIRMADO como contrato mixto de comunicación + desarrollo web. El XML solo trae el CPV 79340000 (publicidad), sin palabra 'web' en título/objeto, por lo que el cribado automático no generó ninguna señal. Pero el PCAP remite sistemáticamente a una Carátula/'Cuadro de Características' que NO estaba referenciada en el XML ('anexos': []) ni visible en la pestaña 'Objeto Contrato' de la ficha oficial; se localizó en la pestaña 'Ficheros' de www.contratacion.euskadi.eus y se descargó con Playwright. Esa Carátula (apartado A.1) declara EXPLÍCITAMENTE 5 códigos CPV, confirmando tal cual la afirmación original del usuario: 79340000 (publicidad, el único que trae el XML), 79416000 (relaciones públicas), 79822500 (diseño gráfico), 72413000 (diseño de sitios web) y 72421000 (desarrollo de aplicaciones de Internet o intranet). Además, el baremo oficial (apartado M) puntúa explícitamente 6 de 100 puntos para 'Gestión del entorno web, digital y ecosistema CRM', y el PPT (apartado 3.7) describe tareas reales de desarrollo (nuevas páginas, nuevas funcionalidades, UX, SEO). Se traslada de pendientes.csv a licitaciones.csv. Análisis completo de los 4 bloques en data/processed/pliegos/1044_2026-02.json. Fecha de publicación (24/11/2026 12:28) e importe (42.000 € sin IVA) verificados en la ficha oficial de Euskadi, coinciden con el XML."
     },
     {
       "expediente": "2026/125",
