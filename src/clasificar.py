@@ -86,9 +86,13 @@ def aplicar_revision(dossier: dict) -> dict:
         # contenido relevante solo aparece en el PPT, no en el XML): se
         # fuerza a que decidir_bucket() lo evalúe igual que si tuviera señal.
         dossier["tiene_senal_ambito"] = True
-        dossier["ambito_motivos_automaticos"] = (
-            dossier.get("ambito_motivos_automaticos") or []
-        ) + ["forzado tras revisión manual del PCAP/PPT (sin señal CPV/keyword en el XML)"]
+        motivo_forzado = "forzado tras revisión manual del PCAP/PPT (sin señal CPV/keyword en el XML)"
+        motivos = list(dict.fromkeys(dossier.get("ambito_motivos_automaticos") or []))
+        # Idempotente: candidates.json se reescribe en cada ejecución y
+        # re-leerlo no debe acumular el mismo motivo una y otra vez.
+        if motivo_forzado not in motivos:
+            motivos.append(motivo_forzado)
+        dossier["ambito_motivos_automaticos"] = motivos
         dossier["revisado_individualmente"] = True
 
     if rev and rev.get("correccion_importe"):
@@ -124,7 +128,7 @@ def decidir_bucket(d: dict) -> tuple[str, str]:
     k = revision_manual.clave(d)
     rev = revision_manual.REVISION.get(k)
     if rev and rev.get("bucket_forzado"):
-        return rev["bucket_forzado"], f"resolución final de caso por lotes: {d.get('motivo_revision_manual')}"
+        return rev["bucket_forzado"], f"resolución manual final: {d.get('motivo_revision_manual')}"
 
     if not tiene_senal:
         return "excluidos", (

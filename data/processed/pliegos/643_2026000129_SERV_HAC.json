@@ -3,11 +3,44 @@
   "expediente": "2026000129/SERV/HAC",
   "carpeta": "data/documents/643_2026000129_SERV_HAC",
   "documentos_analizados": [
-    {"fichero": "PCAP_01_PCAP.pdf", "tipo": "PCAP", "paginas": 33, "legible": true},
-    {"fichero": "PPT_01_PPT.pdf", "tipo": "PPT", "paginas": null, "legible": true},
-    {"fichero": "ANEXO_01_Dec_Responsable.doc.pdf", "tipo": "ANEXO", "paginas": null, "legible": false, "nota": "no es un PDF real, es un .doc renombrado"},
-    {"fichero": "ANEXO_02_Anexo_II.doc.pdf", "tipo": "ANEXO", "paginas": null, "legible": false, "nota": "no es un PDF real, es un .doc renombrado"},
-    {"fichero": "ANEXO_03_Mod_Proposicion.doc.pdf", "tipo": "ANEXO", "paginas": null, "legible": false, "nota": "no es un PDF real, es un .doc renombrado"}
+    {
+      "fichero": "PCAP_01_PCAP.pdf",
+      "tipo": "PCAP",
+      "paginas": 33,
+      "legible": true,
+      "tamano_bytes": 317886
+    },
+    {
+      "fichero": "PPT_01_PPT.pdf",
+      "tipo": "PPT",
+      "paginas": 44,
+      "legible": true,
+      "tamano_bytes": 352742
+    },
+    {
+      "fichero": "ANEXO_01_Dec_Responsable.doc.pdf",
+      "tipo": "ANEXO",
+      "paginas": null,
+      "legible": false,
+      "nota": "no es un PDF real, es un .doc renombrado",
+      "tamano_bytes": 36864
+    },
+    {
+      "fichero": "ANEXO_02_Anexo_II.doc.pdf",
+      "tipo": "ANEXO",
+      "paginas": null,
+      "legible": false,
+      "nota": "no es un PDF real, es un .doc renombrado",
+      "tamano_bytes": 54784
+    },
+    {
+      "fichero": "ANEXO_03_Mod_Proposicion.doc.pdf",
+      "tipo": "ANEXO",
+      "paginas": null,
+      "legible": false,
+      "nota": "no es un PDF real, es un .doc renombrado",
+      "tamano_bytes": 35840
+    }
   ],
   "bloque_1_que_piden": {
     "resumen": "Servicio de mantenimiento, dividido en 2 lotes: (1) mantenimiento del sistema de firma electrónica biométrica VIDsigner (Validated ID), y (2) mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek), para el Ayuntamiento de Burgos.",
@@ -16,37 +49,78 @@
       "Lote 2: mantenimiento del software/aplicación de control de presencia Evalos 8"
     ],
     "citas": [
-      {"doc": "PCAP_01_PCAP.pdf", "pagina": 3, "cita": "El contrato se estructura en dos lotes: Lote 1 Mantenimiento del sistema de firma electrónica biométrica VIDsigner (Validated ID). Lote 2 Mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek)"}
+      {
+        "doc": "PCAP_01_PCAP.pdf",
+        "pagina": 3,
+        "cita": "El contrato se estructura en dos lotes: Lote 1 Mantenimiento del sistema de firma electrónica biométrica VIDsigner (Validated ID). Lote 2 Mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek)"
+      }
     ]
   },
   "bloque_2_cuanto_pagan": {
-    "importe_sin_iva": 25200.00,
-    "importe_con_iva": 30492.00,
+    "importe_sin_iva": 25200.0,
+    "importe_con_iva": 30492.0,
     "iva_pct": 21,
-    "valor_estimado": 42000.00,
+    "valor_estimado": 42000.0,
     "duracion": "3 años",
     "prorrogas": "Posibilidad de prórroga anual hasta un máximo de 2 años adicionales (art. 29.2 LCSP), en ambos lotes",
     "forma_de_pago": "Abonos mensuales según las prestaciones realizadas, previa presentación de factura debidamente conformada",
     "citas": [
-      {"doc": "PCAP_01_PCAP.pdf", "pagina": 4, "cita": "Importe IVA excluido 25.200,00€ 21% IVA 5.292,00€ Importe IVA incluido 30.492,00€"},
-      {"doc": "PCAP_01_PCAP.pdf", "pagina": 5, "cita": "El contrato tendrá una duración de tres (3) años... posibilidad de prórroga anual hasta un máximo dos (2) años"},
-      {"doc": "PCAP_01_PCAP.pdf", "pagina": 15, "cita": "El pago del servicio se efectuará mediante abonos mensuales según las prestaciones realizadas, previa presentación de factura debidamente conformada"}
+      {
+        "doc": "PCAP_01_PCAP.pdf",
+        "pagina": 4,
+        "cita": "Importe IVA excluido 25.200,00€ 21% IVA 5.292,00€ Importe IVA incluido 30.492,00€"
+      },
+      {
+        "doc": "PCAP_01_PCAP.pdf",
+        "pagina": 5,
+        "cita": "El contrato tendrá una duración de tres (3) años... posibilidad de prórroga anual hasta un máximo dos (2) años"
+      },
+      {
+        "doc": "PCAP_01_PCAP.pdf",
+        "pagina": 15,
+        "cita": "El pago del servicio se efectuará mediante abonos mensuales según las prestaciones realizadas, previa presentación de factura debidamente conformada"
+      }
     ]
   },
   "lotes": [
-    {"id": "1", "nombre": "Mantenimiento del sistema de firma electrónica biométrica VIDsigner", "importe_sin_iva": 11925.00, "es_software": true, "nota": "3.975,00€/año × 3 años = 11.925,00€; con IVA 14.429,25€; CPV 72500000 (Servicios informáticos)"},
-    {"id": "2", "nombre": "Mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek)", "importe_sin_iva": 13275.00, "es_software": true, "nota": "4.425,00€/año × 3 años = 13.275,00€; con IVA 16.062,75€; CPV 72200000 y 72267000 (programación/consultoría y mantenimiento de software)"}
+    {
+      "id": "1",
+      "nombre": "Mantenimiento del sistema de firma electrónica biométrica VIDsigner",
+      "importe_sin_iva": 11925.0,
+      "es_software": true,
+      "nota": "3.975,00€/año × 3 años = 11.925,00€; con IVA 14.429,25€; CPV 72500000 (Servicios informáticos)"
+    },
+    {
+      "id": "2",
+      "nombre": "Mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek)",
+      "importe_sin_iva": 13275.0,
+      "es_software": true,
+      "nota": "4.425,00€/año × 3 años = 13.275,00€; con IVA 16.062,75€; CPV 72200000 y 72267000 (programación/consultoría y mantenimiento de software)"
+    }
   ],
   "bloque_3_baremo": {
     "criterios": [
-      {"criterio": "Precio (único criterio, idéntico para ambos lotes)", "puntos": "100", "como_se_calcula": "Pi = Pmax × (Ofx/Ofi), donde Pmax=100, Ofx=mayor % de baja que no incurra en temeridad, Ofi=% de baja de la oferta a valorar", "lote": "ambos"}
+      {
+        "criterio": "Precio (único criterio, idéntico para ambos lotes)",
+        "puntos": "100",
+        "como_se_calcula": "Pi = Pmax × (Ofx/Ofi), donde Pmax=100, Ofx=mayor % de baja que no incurra en temeridad, Ofi=% de baja de la oferta a valorar",
+        "lote": "ambos"
+      }
     ],
     "formula_precio": "Pi = Pmax × (Ofx/Ofi), siendo Pi la puntuación de la oferta, Pmax=100 puntos, Ofx=mayor porcentaje de baja que no incurra en temeridad, Ofi=porcentaje de baja de la oferta a valorar. Se aplica igual para ambos lotes. ADVERTENCIA MATEMÁTICA (verificada): transcrita tal cual aparece en el PDF, confirmado carácter por carácter con su posición exacta en la página (no es un artefacto de extracción de columnas: 'Ofx/Ofi' está en una sola línea de texto corrido, con Ofx literalmente en el numerador). Con esta fórmula, SOLO la oferta ganadora (Ofi=Ofx) obtiene exactamente 100 puntos; cualquier otra oferta admitida, al tener Ofi<Ofx, obtiene Pi=100×(Ofx/Ofi)>100, superando el límite de 'hasta 100 puntos' que el propio pliego declara. Ejemplo numérico: si Ofx=20% y una oferta tiene Ofi=5%, Pi=100×(20/5)=400 puntos. La fórmula matemáticamente coherente con 'hasta 100 puntos' (puntuación máxima a la mayor baja, decreciente para el resto) sería la inversa, Pi=Pmax×(Ofi/Ofx) -- pero esto es una INFERENCIA nuestra sobre cuál sería la fórmula corregida, no una afirmación sobre lo que el Ayuntamiento de Burgos quiso decir. No se sustituye el texto oficial por esta inferencia: se deja constancia de ambos.",
     "baja_temeraria": "Se aplican los criterios objetivos del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas (RD 1098/2001) para apreciar presunta anormalidad o desproporción.",
     "baremo_por_lote": false,
     "citas": [
-      {"doc": "PCAP_01_PCAP.pdf", "pagina": 8, "cita": "el precio el único factor determinante en la adjudicación... Pi = Pmax (Ofx/Ofi)"},
-      {"doc": "PCAP_01_PCAP.pdf", "pagina": 9, "cita": "Para la consideración de que una oferta incurre en presunta anormalidad o desproporción se aplicarán los criterios objetivos del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas"}
+      {
+        "doc": "PCAP_01_PCAP.pdf",
+        "pagina": 8,
+        "cita": "el precio el único factor determinante en la adjudicación... Pi = Pmax (Ofx/Ofi)"
+      },
+      {
+        "doc": "PCAP_01_PCAP.pdf",
+        "pagina": 9,
+        "cita": "Para la consideración de que una oferta incurre en presunta anormalidad o desproporción se aplicarán los criterios objetivos del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas"
+      }
     ]
   },
   "bloque_4_cierre": {

@@ -471,7 +471,7 @@ Distinción explícita, ya reflejada en la hoja 7 del Excel y en
   contra la ficha oficial.
 - **Bloqueadas**: las 10 búsquedas complementarias por CPV de la Fase 3
   (`research/evidence/cobertura_ampliada_fase3.json`) — el WAF del buscador oficial
-  devolvió "Request Rejected" en las 15+ reintentos registrados, con los support ID
+  devolvió "Request Rejected" en todos los accesos al formulario (solo 3 intentos quedaron registrados individualmente, 2 con support ID; la cifra «15+ reintentos» que figuraba antes NO tiene respaldo en la evidencia y se retira), con los support ID
   conservados como evidencia. **0 de 10 se completaron.** Esto NO se cuenta como
   cobertura comprobada: la hoja 7 del Excel y este fichero las marcan como
   intentadas y bloqueadas, no como validadas.
@@ -498,7 +498,7 @@ En `src/exportar_excel.py`:
 
 `output/licitaciones_24-11-2026_web_software_IA.xlsx` regenerado (54 KB):
 **12 licitaciones, 0 fronterizos, 13 pliegos analizados**. Los 57 tests siguen en
-verde (`python -m unittest discover -s tests`, 0.014 s). No se ejecutó
+verde (`python -m unittest discover -s tests`, <0,1 s). No se ejecutó
 `src/pipeline.py` en ningún momento de esta revisión.
 
 ---
@@ -511,3 +511,52 @@ se había encontrado porque no venía en el XML ni en la pestaña «Objeto Contr
 El expediente se confirma y pasa a `licitaciones.csv`. Resultado vigente:
 **13 licitaciones, 0 fronterizos, 0 pendientes del día exacto** (§12.5 sigue
 válido para Burgos y Menorca). Tests: 57 en verde.
+
+### 13.1 Revisión final (2026-12-02)
+
+Última revisión antes de la entrega; no se ejecutó `src/pipeline.py` ni se amplió
+la arquitectura. Cambios y comprobaciones:
+
+- **Invox (`PcPG/2026/829652`)**: indicadores PCAP/PPT = Sí en el Excel (el XML no
+  los referencia; se descargaron con Playwright). Fórmula de precio re-verificada
+  visualmente sobre la imagen de la pág. 6 del PCAP: exponente `1/(8−n)` para 2–5
+  ofertas admitidas y `1/2` para más de 5. Cierre 11/12/2026 14:00, contrastado con
+  la ficha oficial. El PCAP en castellano lleva marca de agua «TRADUCIDO» (copia del
+  original gallego; el original no se ha contrastado).
+- **DocuWare (`310/26`)**: desglose de los 25 puntos de experiencia = 10 (años como
+  partner) + 10 (entornos on-premise) + 5 (técnicos certificados). El PCAP no
+  puntúa exactamente 5 entornos (tramos 1-2, 3-4, 6-7, 8 o más): es un hueco del
+  pliego, reproducido y declarado, no corregido.
+- **CA-PLEX (`2026/CO_SSUM/0046`)**: Carátula 5º releída (pág. 13): no fija
+  parámetros numéricos de baja temeraria; remite al art. 149 LCSP y al art. 85
+  RGLCSP, con la regla de grupos empresariales. Fórmula de precio (mínimo 10 % de
+  baja máxima) releída en la pág. 11.
+- **GLPI (`8004330008-2026-0011604`)**: faltaba la hora de cierre. El XML (snapshot
+  `..._20261126_030048_2.atom`) trae `EndDate 2026-12-02`, `EndTime 14:00:00`; el
+  PCAP no da fecha absoluta. No contrastado con la ficha catalana. Vence el
+  02/12/2026 a las 14:00 y su plazo (8 días naturales) es más corto que el de los
+  demás sin que el PCAP lo explique.
+- **Mobility Lab (`2026-02`)**: incluido como contrato mixto de comunicación +
+  desarrollo web; justificación principal en el apartado 3.7 del PPT, con apoyo del
+  baremo (6/100 puntos) y de los CPV 72413000 y 72421000 del Cuadro de
+  Características. Límite declarado: el desarrollo web no tiene desglose económico
+  propio.
+- **Cobertura**: 2 búsquedas completadas (Fase 2) frente a 10 intentadas y no
+  ejecutadas por el WAF (Fase 3). Se corrige la cifra «15+ reintentos» (solo 3
+  intentos documentados). No se afirma exhaustividad.
+- **Verificación automática de citas**: 137 citas de los 14 JSON comprobadas contra
+  los PDF (documento existe, página existe, cada cifra citada aparece en la página
+  o en las contiguas). 0 errores de contenido; 5 avisos eran formato del PDF
+  (`29,040.00`, `5 .600,00`) y 1 es la ficha web de Galicia (no es PDF).
+- **Importes**: en los 13 expedientes, con IVA = sin IVA × 1,21 exacto en todos
+  los que traen ambos importes; ningún importe sin IVA ≥ 70.000 €.
+- **Bug corregido en `clasificar.py`**: el motivo «forzado tras revisión manual»
+  se acumulaba en `candidates.json` en cada ejecución (aparecía 3 veces); ahora es
+  idempotente. El motivo de 2026-02 ya no lleva el prefijo «caso por lotes».
+- **Recuento vigente**: 13 licitaciones + 0 fronterizos + 103 pendientes (todos de
+  contexto 23/25-11) + 1.443 excluidos (553 del día exacto + 890 de contexto) =
+  1.559 candidatos en la ventana. La tabla de §«resultado» anterior (11+1+1.443+104)
+  y §12.5/§12.8 (12 licitaciones, 104 pendientes) son históricas.
+- **Tiempos**: pipeline completo ~66 s (valor de §«tiempo real»; no se volvió a
+  medir en esta revisión); descargas 27 min 15 s + 1 min 49 s; inspección 46,2 s +
+  8,4 s; tests <0,1 s.

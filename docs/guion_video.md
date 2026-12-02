@@ -1,8 +1,9 @@
 # Guion del vídeo explicativo (2-4 minutos)
 
 Para grabar con captura de pantalla sobre el repositorio y el Excel final.
-Tiempos orientativos para quedar en 3 minutos; recortable a 2 quitando el
-bloque 4, ampliable a 4 añadiendo el bloque 6.
+Tiempos orientativos: la suma de los bloques 0-6 es 3 min 30 s; sin el
+bloque 4 (recortable) quedan 2 min 55 s. Para llegar a 2 min, además,
+fusionar los bloques 1 y 2.
 
 ---
 
@@ -72,7 +73,7 @@ bloque 4, ampliable a 4 añadiendo el bloque 6.
 
 *(Pantalla: Excel, hoja 2 "Licitaciones", columnas de los 4 bloques)*
 
-> "Para cada una de las once licitaciones descargué el PCAP y el PPT,
+> "Para cada una de las trece licitaciones descargué el PCAP y el PPT,
 > verificando el hash cuando la fuente lo publicaba, y extraje los cuatro
 > bloques que pedía el reto: qué piden, cuánto pagan, el baremo completo con
 > la fórmula del precio y el criterio de baja temeraria, y el cierre. Cada
@@ -99,7 +100,7 @@ bloque 4, ampliable a 4 añadiendo el bloque 6.
 - No hace falta grabar la cara; con voz en off sobre las capturas basta.
 - Si se recorta a 2 minutos: fusionar bloques 1+2 en uno solo (fuentes +
   trampa de la fecha) y quitar el bloque 4.
-- Si se amplía a 4 minutos: añadir una captura rápida de
+- Para acercarse a 4 minutos (ya se está en 3:30): añadir una captura rápida de
   `tests/test_pipeline.py` corriendo en verde, para mostrar que la regla de
   la fecha y la deduplicación están cubiertas por tests, no solo por
   explicación.

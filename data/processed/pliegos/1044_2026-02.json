@@ -3,9 +3,27 @@
   "expediente": "2026-02",
   "carpeta": "data/documents/1044_2026-02",
   "documentos_analizados": [
-    {"fichero": "PCAP_01_Comunicacion.pdf", "tipo": "PCAP", "paginas": 22, "legible": true},
-    {"fichero": "PPT_01_Comunicacion.pdf", "tipo": "PPT", "paginas": null, "legible": true},
-    {"fichero": "Cuadro_Caracteristicas_Comunicacion.pdf", "tipo": "ANEXO", "paginas": 12, "legible": true}
+    {
+      "fichero": "PCAP_01_Comunicacion.pdf",
+      "tipo": "PCAP",
+      "paginas": 22,
+      "legible": true,
+      "tamano_bytes": 353481
+    },
+    {
+      "fichero": "PPT_01_Comunicacion.pdf",
+      "tipo": "PPT",
+      "paginas": 11,
+      "legible": true,
+      "tamano_bytes": 199290
+    },
+    {
+      "fichero": "Cuadro_Caracteristicas_Comunicacion.pdf",
+      "tipo": "ANEXO",
+      "paginas": 12,
+      "legible": true,
+      "tamano_bytes": 346992
+    }
   ],
   "nota_documentos": "El PCAP descargado desde el XML es un pliego tipo que remite sistemáticamente a los 'apartados A) a AD) del Cuadro de Características' (la Carátula) para todos los valores concretos (presupuesto, criterios de adjudicación, baja temeraria, plazos). Esa Carátula NO viene referenciada en el XML (fuente 1044, 'anexos': []) ni aparecía en una primera revisión de la ficha oficial. En la revisión final se localizó en la pestaña 'Ficheros' de la ficha de www.contratacion.euskadi.eus (fichero 'Cuadro_Características_Comunicación.pdf', tipo 'Carátula') y se descargó con Playwright disparando su función de descarga interna (descargarFichero('6562009')), igual que el PCAP/PPT de PcPG/2026/829652. Con ella se completan los cuatro bloques exigidos.",
   "bloque_1_que_piden": {
@@ -17,39 +35,91 @@
       "Seguimiento, control del servicio y memorias (PPT 3.8)"
     ],
     "citas": [
-      {"doc": "Cuadro_Caracteristicas_Comunicacion.pdf", "pagina": 1, "cita": "Código nomenclatura CPV: 79340000-9 Servicios de publicidad y marketing. 79416000-3 Servicios de relaciones públicas. 79822500-7 Servicios de diseño gráfico. 72413000-8 Servicios de diseño de sitios web. 72421000-7 Servicios de desarrollo de aplicaciones de Internet o intranet de clientes."},
-      {"doc": "PPT_01_Comunicacion.pdf", "pagina": 7, "cita": "3.7. Desarrollo, gestión y evolución del entorno web y digital. La adjudicataria será responsable de la gestión integral de la web corporativa y de los activos digitales asociados... Diseño e implementación de nuevas páginas y secciones. Desarrollo de nuevas funcionalidades. Mejora de la arquitectura de información. Optimización de la experiencia de usuario."},
-      {"doc": "Cuadro_Caracteristicas_Comunicacion.pdf", "pagina": 7, "cita": "Gestión del entorno web, digital y ecosistema CRM (máximo 6 puntos): se valorará la propuesta para la gestión, mantenimiento y evolución de la web, SEO, analítica, accesibilidad, rendimiento, seguridad y contenidos multilingües."}
+      {
+        "doc": "Cuadro_Caracteristicas_Comunicacion.pdf",
+        "pagina": 1,
+        "cita": "Código nomenclatura CPV: 79340000-9 Servicios de publicidad y marketing. 79416000-3 Servicios de relaciones públicas. 79822500-7 Servicios de diseño gráfico. 72413000-8 Servicios de diseño de sitios web. 72421000-7 Servicios de desarrollo de aplicaciones de Internet o intranet de clientes."
+      },
+      {
+        "doc": "PPT_01_Comunicacion.pdf",
+        "pagina": 7,
+        "cita": "3.7. Desarrollo, gestión y evolución del entorno web y digital. La adjudicataria será responsable de la gestión integral de la web corporativa y de los activos digitales asociados... Diseño e implementación de nuevas páginas y secciones. Desarrollo de nuevas funcionalidades. Mejora de la arquitectura de información. Optimización de la experiencia de usuario."
+      },
+      {
+        "doc": "Cuadro_Caracteristicas_Comunicacion.pdf",
+        "pagina": 7,
+        "cita": "Gestión del entorno web, digital y ecosistema CRM (máximo 6 puntos): se valorará la propuesta para la gestión, mantenimiento y evolución de la web, SEO, analítica, accesibilidad, rendimiento, seguridad y contenidos multilingües."
+      }
     ]
   },
   "bloque_2_cuanto_pagan": {
-    "importe_sin_iva": 42000.00,
-    "importe_con_iva": 50820.00,
+    "importe_sin_iva": 42000.0,
+    "importe_con_iva": 50820.0,
     "iva_pct": 21,
-    "valor_estimado": 84000.00,
+    "valor_estimado": 84000.0,
     "duracion": "12 meses desde el día siguiente a la formalización del contrato",
     "prorrogas": "Posibilidad de 1 prórroga de 1 año (duplica el valor estimado: 42.000 € iniciales + 42.000 € de prórroga = 84.000 € de valor estimado total, IVA excluido)",
     "forma_de_pago": "Facturación mensual a mes vencido; el abono se realiza el día 25 de cada mes o el siguiente día hábil, previo visto bueno de la factura por la Fundación. Sin abonos a cuenta.",
     "citas": [
-      {"doc": "Cuadro_Caracteristicas_Comunicacion.pdf", "pagina": 1, "cita": "Presupuesto de licitación (IVA excluido) 42.000,00 euros... Importe prórroga (IVA excluido) 42.000,00 euros... VALOR ESTIMADO TOTAL (IVA excluido) 84.000,00 euros"},
-      {"doc": "Cuadro_Caracteristicas_Comunicacion.pdf", "pagina": 2, "cita": "PRESUPUESTO BASE DE LICITACIÓN: 50.820 euros (IVA incluido)"},
-      {"doc": "Cuadro_Caracteristicas_Comunicacion.pdf", "pagina": 9, "cita": "R) PLAZO DE EJECUCIÓN Y/O ENTREGA... El contrato tendrá una duración de 12 meses y se iniciará desde el día siguiente a la fecha de formalización del contrato... Prórrogas: Posibilidad de 1 año"},
-      {"doc": "Cuadro_Caracteristicas_Comunicacion.pdf", "pagina": 10, "cita": "U) FORMA DE PAGO... Los abonos de las facturas se llevarán a cabo a mes vencido, el día 25 o el siguiente día hábil de cada mes previo visto bueno dado a la factura por la Fundación. V) ABONOS A CUENTA. NO"}
+      {
+        "doc": "Cuadro_Caracteristicas_Comunicacion.pdf",
+        "pagina": 1,
+        "cita": "Presupuesto de licitación (IVA excluido) 42.000,00 euros... Importe prórroga (IVA excluido) 42.000,00 euros... VALOR ESTIMADO TOTAL (IVA excluido) 84.000,00 euros"
+      },
+      {
+        "doc": "Cuadro_Caracteristicas_Comunicacion.pdf",
+        "pagina": 2,
+        "cita": "PRESUPUESTO BASE DE LICITACIÓN: 50.820 euros (IVA incluido)"
+      },
+      {
+        "doc": "Cuadro_Caracteristicas_Comunicacion.pdf",
+        "pagina": 9,
+        "cita": "R) PLAZO DE EJECUCIÓN Y/O ENTREGA... El contrato tendrá una duración de 12 meses y se iniciará desde el día siguiente a la fecha de formalización del contrato... Prórrogas: Posibilidad de 1 año"
+      },
+      {
+        "doc": "Cuadro_Caracteristicas_Comunicacion.pdf",
+        "pagina": 10,
+        "cita": "U) FORMA DE PAGO... Los abonos de las facturas se llevarán a cabo a mes vencido, el día 25 o el siguiente día hábil de cada mes previo visto bueno dado a la factura por la Fundación. V) ABONOS A CUENTA. NO"
+      }
     ]
   },
   "bloque_3_baremo": {
     "criterios": [
-      {"criterio": "1. Oferta económica (fórmula)", "puntos": "50", "como_se_calcula": "P = 50 × (B0/BMáx), donde B0 = baja de la oferta de la empresa candidata (%), BMáx = mayor baja de todas las ofertas admitidas no excluidas por anormalidad (%)"},
-      {"criterio": "2. Experiencia acreditada del licitador (fórmula)", "puntos": "15", "como_se_calcula": "3 subcriterios de 5 puntos cada uno: certificado de buena ejecución en proyectos de espacios de experimentación (5 pts); en Espacios de Datos (5 pts); en movilidad y logística (5 pts)"},
-      {"criterio": "3. Metodología y planes para la organización del servicio (juicio de valor)", "puntos": "30", "como_se_calcula": "Enfoque metodológico, organización y planificación (7 pts) + estrategia de comunicación y posicionamiento institucional (8 pts) + capacidad operativa de comunicación y generación de contenidos (6 pts) + gestión del entorno web, digital y ecosistema CRM (6 pts) + sistema de seguimiento, indicadores y reporting (3 pts)"},
-      {"criterio": "4. Propuesta de mejoras sin coste (juicio de valor)", "puntos": "5", "como_se_calcula": "Planes de captación y dinamización de agentes (hasta 1,5 pts) + identificación de oportunidades en eventos/proyectos europeos (hasta 2,5 pts) + formación/mentoring al equipo de Mobility Lab (hasta 1 pt)"}
+      {
+        "criterio": "1. Oferta económica (fórmula)",
+        "puntos": "50",
+        "como_se_calcula": "P = 50 × (B0/BMáx), donde B0 = baja de la oferta de la empresa candidata (%), BMáx = mayor baja de todas las ofertas admitidas no excluidas por anormalidad (%)"
+      },
+      {
+        "criterio": "2. Experiencia acreditada del licitador (fórmula)",
+        "puntos": "15",
+        "como_se_calcula": "3 subcriterios de 5 puntos cada uno: certificado de buena ejecución en proyectos de espacios de experimentación (5 pts); en Espacios de Datos (5 pts); en movilidad y logística (5 pts)"
+      },
+      {
+        "criterio": "3. Metodología y planes para la organización del servicio (juicio de valor)",
+        "puntos": "30",
+        "como_se_calcula": "Enfoque metodológico, organización y planificación (7 pts) + estrategia de comunicación y posicionamiento institucional (8 pts) + capacidad operativa de comunicación y generación de contenidos (6 pts) + gestión del entorno web, digital y ecosistema CRM (6 pts) + sistema de seguimiento, indicadores y reporting (3 pts)"
+      },
+      {
+        "criterio": "4. Propuesta de mejoras sin coste (juicio de valor)",
+        "puntos": "5",
+        "como_se_calcula": "Planes de captación y dinamización de agentes (hasta 1,5 pts) + identificación de oportunidades en eventos/proyectos europeos (hasta 2,5 pts) + formación/mentoring al equipo de Mobility Lab (hasta 1 pt)"
+      }
     ],
     "formula_precio": "P = 50 × (B0/BMáx), donde P = puntuación de la empresa candidata, B0 = baja de la oferta de la empresa candidata (%), BMáx = mayor baja de entre las ofertas admitidas que no haya sido excluida por anormalidad (%). Máximo 50 de los 100 puntos totales (50 económicos + 15 experiencia + 30 metodología + 5 mejoras = 100 exactos).",
     "baja_temeraria": "Graduada por número de licitadores (apartado N): 1 licitador → anormal si la oferta es inferior al presupuesto base de licitación (sin IVA) en más de 25 puntos porcentuales. 2 licitadores → la que sea inferior en más de 20 puntos porcentuales a la otra oferta. 3 licitadores → las inferiores en más de 10 puntos porcentuales a la media aritmética (se excluye del cómputo de la media la oferta de cuantía más elevada si supera la media en más de 10 puntos; se considera anormal la baja superior a 25 puntos). 4 o más licitadores → inferiores en más de 10 puntos porcentuales a la media aritmética, recalculando la media sin las ofertas que la superen en más de 10 puntos (si quedan menos de 3 ofertas, la media se calcula sobre las 3 de menor cuantía). Plazo de justificación: 5 días hábiles.",
     "baremo_por_lote": false,
     "citas": [
-      {"doc": "Cuadro_Caracteristicas_Comunicacion.pdf", "pagina": 6, "cita": "M) CRITERIOS DE ADJUDICACIÓN... Criterio 1. Oferta económica. Máximo 50 puntos. Criterio 2. Experiencia acreditada del licitador Máximo 15 puntos... Criterio 3. Metodología y planes para la organización del servicio Máximo 30 puntos. Criterio 4. Propuesta de mejoras. Máximo 5 puntos... P=50·(B0/BMáx)"},
-      {"doc": "Cuadro_Caracteristicas_Comunicacion.pdf", "pagina": 8, "cita": "N) OFERTAS ANORMALMENTE BAJAS. Cuando, concurriendo un solo licitador, la oferta sea inferior al presupuesto base de licitación del contrato (IVA no incluido) en más de 25 unidades porcentuales. Cuando concurran dos licitadores, la que sea inferior en más de 20 unidades porcentuales a la otra oferta..."}
+      {
+        "doc": "Cuadro_Caracteristicas_Comunicacion.pdf",
+        "pagina": 6,
+        "cita": "M) CRITERIOS DE ADJUDICACIÓN... Criterio 1. Oferta económica. Máximo 50 puntos. Criterio 2. Experiencia acreditada del licitador Máximo 15 puntos... Criterio 3. Metodología y planes para la organización del servicio Máximo 30 puntos. Criterio 4. Propuesta de mejoras. Máximo 5 puntos... P=50·(B0/BMáx)"
+      },
+      {
+        "doc": "Cuadro_Caracteristicas_Comunicacion.pdf",
+        "pagina": 8,
+        "cita": "N) OFERTAS ANORMALMENTE BAJAS. Cuando, concurriendo un solo licitador, la oferta sea inferior al presupuesto base de licitación del contrato (IVA no incluido) en más de 25 unidades porcentuales. Cuando concurran dos licitadores, la que sea inferior en más de 20 unidades porcentuales a la otra oferta..."
+      }
     ]
   },
   "bloque_4_cierre": {
@@ -58,16 +128,25 @@
     "lugar_presentacion": "Plataforma de Contratación de Euskadi, www.contratacion.euskadi.eus, exclusivamente electrónica (no se admiten ofertas en papel)",
     "origen_fecha": "XML (TenderSubmissionDeadlinePeriod) y Cuadro de Características (apartado I: 'Plazo límite: 15 días naturales desde el día siguiente a la publicación del anuncio') — coinciden: publicación 24/11/2026, +1+15 días naturales = 9/12/2026",
     "citas": [
-      {"doc": "Cuadro_Caracteristicas_Comunicacion.pdf", "pagina": 4, "cita": "I) PLAZO DE ENTREGA DE LAS SOLICITUDES Y PROPOSICIONES. Plazo límite: 15 días naturales desde el día siguiente a la publicación del anuncio. No se admitirán ofertas en papel."},
-      {"doc": "Cuadro_Caracteristicas_Comunicacion.pdf", "pagina": 2, "cita": "Sistema de licitación y contratación electrónica: www.contratacion.euskadi.eus"}
+      {
+        "doc": "Cuadro_Caracteristicas_Comunicacion.pdf",
+        "pagina": 4,
+        "cita": "I) PLAZO DE ENTREGA DE LAS SOLICITUDES Y PROPOSICIONES. Plazo límite: 15 días naturales desde el día siguiente a la publicación del anuncio. No se admitirán ofertas en papel."
+      },
+      {
+        "doc": "Cuadro_Caracteristicas_Comunicacion.pdf",
+        "pagina": 2,
+        "cita": "Sistema de licitación y contratación electrónica: www.contratacion.euskadi.eus"
+      }
     ]
   },
   "naturaleza_del_contrato": "mixto_comunicacion_desarrollo_web",
   "discrepancias": [],
   "campos_no_encontrados": [],
   "notas": [
-    "Verificación final (revisión del 2026-12-01): localizado y descargado el Cuadro de Características / Carátula (ausente del XML y no visible en la pestaña 'Objeto Contrato' de la ficha oficial, solo en la pestaña 'Ficheros'), que confirma íntegra y literalmente la afirmación original del usuario: el expediente SÍ tiene CPV secundarios de 'diseño de sitios web' (72413000) y 'desarrollo de aplicaciones de Internet o intranet' (72421000), además de publicidad/marketing (79340000, el CPV principal que sí trae el XML), relaciones públicas (79416000) y diseño gráfico (79822500).",
-    "Clasificado como 'mixto_comunicacion_desarrollo_web': el objeto principal declarado es un servicio de comunicación institucional, pero el desarrollo/mantenimiento web es un componente real y explícitamente puntuado (6 de 100 puntos del baremo, apartado M), no incidental — a diferencia de, por ejemplo, LIC_000014/2026 (Menorca), donde el componente de software es solo el 9,9% de un contrato de hardware sin ningún subcriterio de baremo propio.",
-    "Incluido en el resultado final (licitaciones.csv) por instrucción expresa del cliente tras esta revisión, reclasificando el ámbito de 'dudoso' (revisión anterior) a 'confirmado' en src/revision_manual.py, sin volver a ejecutar el pipeline completo."
+    "Ámbito: contrato MIXTO de comunicación institucional + desarrollo web, incluido en el resultado. Justificación principal: apartado 3.7 del PPT (pág. 7 del PDF), con tareas de desarrollo real (nuevas páginas y secciones, nuevas funcionalidades, arquitectura de información, UX, SEO, accesibilidad, seguridad, multilingüe). Es un componente explícitamente puntuado en el baremo (máx. 6 de 100 puntos, apartado M del Cuadro de Características), no incidental.",
+    "Apoyo adicional: el Cuadro de Características (apartado A.1) declara 5 CPV: 79340000 (publicidad y marketing, el único que trae el XML), 79416000, 79822500, 72413000 (diseño de sitios web) y 72421000 (desarrollo de aplicaciones de Internet o intranet). Este documento no figuraba en el XML ni en la pestaña 'Objeto Contrato' de la ficha; se localizó en la pestaña 'Ficheros' de contratacion.euskadi.eus.",
+    "Límite declarado: el objeto principal es comunicación; el desarrollo web no tiene desglose económico propio y no se ha podido cuantificar su peso en euros (a diferencia de Menorca, LIC_000014/2026, excluido porque su componente de software es el 9,9 % del importe y sin criterio de baremo propio). La inclusión es una decisión de ámbito razonada, no un hecho objetivo.",
+    "Verificación (2026-12-01): fecha de publicación 24/11/2026 12:28 e importe 42.000 € sin IVA contrastados en la ficha oficial. Valor estimado 84.000 € = 42.000 € + 1 prórroga de 12 meses de 42.000 €. Fecha de cierre (09/12/2026 23:59) procedente del XML y coherente con '15 días naturales desde el día siguiente a la publicación'."
   ]
 }

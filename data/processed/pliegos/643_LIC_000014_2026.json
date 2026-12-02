@@ -3,10 +3,36 @@
   "expediente": "LIC_000014/2026",
   "carpeta": "data/documents/643_LIC_000014_2026",
   "documentos_analizados": [
-    {"fichero": "PCAP_01_PCAP.pdf", "tipo": "PCAP", "paginas": 35, "legible": true},
-    {"fichero": "PPT_01_PPT.pdf", "tipo": "PPT", "paginas": null, "legible": true},
-    {"fichero": "ANEXO_01_LIC_000014_2026.xml.pdf", "tipo": "ANEXO", "paginas": null, "legible": false, "nota": "no es un PDF real, es un .xml renombrado"},
-    {"fichero": "ANEXO_02_ANNEXOS_EDITABLES.docx.pdf", "tipo": "ANEXO", "paginas": null, "legible": false, "nota": "no es un PDF real, es un .docx renombrado"}
+    {
+      "fichero": "PCAP_01_PCAP.pdf",
+      "tipo": "PCAP",
+      "paginas": 35,
+      "legible": true,
+      "tamano_bytes": 908677
+    },
+    {
+      "fichero": "PPT_01_PPT.pdf",
+      "tipo": "PPT",
+      "paginas": 20,
+      "legible": true,
+      "tamano_bytes": 490304
+    },
+    {
+      "fichero": "ANEXO_01_LIC_000014_2026.xml.pdf",
+      "tipo": "ANEXO",
+      "paginas": null,
+      "legible": false,
+      "nota": "no es un PDF real, es un .xml renombrado",
+      "tamano_bytes": 133511
+    },
+    {
+      "fichero": "ANEXO_02_ANNEXOS_EDITABLES.docx.pdf",
+      "tipo": "ANEXO",
+      "paginas": null,
+      "legible": false,
+      "nota": "no es un PDF real, es un .docx renombrado",
+      "tamano_bytes": 6046754
+    }
   ],
   "bloque_1_que_piden": {
     "resumen": "Suministro de equipamiento informático (ordenadores portátiles y de sobremesa, monitores, accesorios, red) y de una licencia de software AutoCAD LT, dividido en 7 lotes independientes, para el Servei d'Informàtica Local de Menorca (SILME, S.A.).",
@@ -20,8 +46,16 @@
       "Lote 7: 1 punto de acceso inalámbrico corporativo"
     ],
     "citas": [
-      {"doc": "PCAP_01_PCAP.pdf", "pagina": 2, "cita": "1.1 Objecte del contracte Subministrament d'equipament informàtic i llicència d'Autocad LT"},
-      {"doc": "PCAP_01_PCAP.pdf", "pagina": 2, "cita": "LOT 1 Ordinador portàtil gamma alta / LOT 2 Ordinador gamma mitjana / LOT 3 Monitor / LOT 4 Llicència de programari AutoCAD LT / LOT 5 Dispositiu apuntador sense fil / LOT 6 Motxilles de transport / LOT 7 Punt d'accés sense fils corporatiu"}
+      {
+        "doc": "PCAP_01_PCAP.pdf",
+        "pagina": 2,
+        "cita": "1.1 Objecte del contracte Subministrament d'equipament informàtic i llicència d'Autocad LT"
+      },
+      {
+        "doc": "PCAP_01_PCAP.pdf",
+        "pagina": 2,
+        "cita": "LOT 1 Ordinador portàtil gamma alta / LOT 2 Ordinador gamma mitjana / LOT 3 Monitor / LOT 4 Llicència de programari AutoCAD LT / LOT 5 Dispositiu apuntador sense fil / LOT 6 Motxilles de transport / LOT 7 Punt d'accés sense fils corporatiu"
+      }
     ]
   },
   "bloque_2_cuanto_pagan": {
@@ -33,21 +67,46 @@
     "prorrogas": "No",
     "forma_de_pago": "No se transcribe un apartado específico adicional de régimen de pagos distinto al desglose por lote",
     "citas": [
-      {"doc": "PCAP_01_PCAP.pdf", "pagina": 3, "cita": "3.1 Pressupost base de licitació SENSE IVA: 15.185,56€. AMB IVA: 18.374,53€. LOT 1 11.570,24€ / LOT 2 1.630,00€ / LOT 3 124,00€ / LOT 4 1.500,00€ / LOT 5 41,32€ / LOT 6 100,00€ / LOT 7 220,00€"},
-      {"doc": "PCAP_01_PCAP.pdf", "pagina": 5, "cita": "4.2 Pròrrogues Es preveu la possibilitat de pròrroga: NO"},
-      {"doc": "PCAP_01_PCAP.pdf", "pagina": 5, "cita": "del contracte es realitzaran a les oficines de SILME, S.A... en el termini màxim de CATORZE (14) dies naturals des de la data de la formalització/acceptació del contracte"}
+      {
+        "doc": "PCAP_01_PCAP.pdf",
+        "pagina": 3,
+        "cita": "3.1 Pressupost base de licitació SENSE IVA: 15.185,56€. AMB IVA: 18.374,53€. LOT 1 11.570,24€ / LOT 2 1.630,00€ / LOT 3 124,00€ / LOT 4 1.500,00€ / LOT 5 41,32€ / LOT 6 100,00€ / LOT 7 220,00€"
+      },
+      {
+        "doc": "PCAP_01_PCAP.pdf",
+        "pagina": 5,
+        "cita": "4.2 Pròrrogues Es preveu la possibilitat de pròrroga: NO"
+      },
+      {
+        "doc": "PCAP_01_PCAP.pdf",
+        "pagina": 5,
+        "cita": "del contracte es realitzaran a les oficines de SILME, S.A... en el termini màxim de CATORZE (14) dies naturals des de la data de la formalització/acceptació del contracte"
+      }
     ]
   },
   "bloque_3_baremo": {
     "criterios": [
-      {"criterio": "Precio (único criterio automático, por lote)", "puntos": "100", "como_se_calcula": "Puntuació = 100 × (preu de licitació − oferta del licitador) / (preu de licitació − oferta més baixa), aplicada de forma independiente para cada uno de los 7 lotes", "lote": "cada lote se adjudica de forma independiente"}
+      {
+        "criterio": "Precio (único criterio automático, por lote)",
+        "puntos": "100",
+        "como_se_calcula": "Puntuació = 100 × (preu de licitació − oferta del licitador) / (preu de licitació − oferta més baixa), aplicada de forma independiente para cada uno de los 7 lotes",
+        "lote": "cada lote se adjudica de forma independiente"
+      }
     ],
     "formula_precio": "Puntuació = 100 × (preu de licitació − oferta del licitador) / (preu de licitació − oferta més baixa). Fórmula completa y acotada: toma 100 cuando la oferta coincide con la más baja, 0 si coincide con el precio de licitación (sin baja), negativa en teoría si se superase el precio de licitación (caso excluido por el propio sistema de adjudicación por precios unitarios, que impide exceder el precio unitario máximo).",
     "baja_temeraria": "Se aplican los criterios del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas (RD 1098/2001) en función del número de ofertas presentadas; procedimiento del artículo 149 LCSP si se detecta anormalidad.",
     "baremo_por_lote": true,
     "citas": [
-      {"doc": "PCAP_01_PCAP.pdf", "pagina": 5, "cita": "9. CRITERIS D'ADJUDICACIÓ DEL CONTRACTE X Criteris d'adjudicació avaluables de forma automàtica: PREU"},
-      {"doc": "PCAP_01_PCAP.pdf", "pagina": 7, "cita": "12. OFERTES ANORMALMENT BAIXES... s'estarà expressament, en funció del nombre d'ofertes presentades, als criteris establerts a l'article 85 del Reial Decret 1098/2001"}
+      {
+        "doc": "PCAP_01_PCAP.pdf",
+        "pagina": 5,
+        "cita": "9. CRITERIS D'ADJUDICACIÓ DEL CONTRACTE X Criteris d'adjudicació avaluables de forma automàtica: PREU"
+      },
+      {
+        "doc": "PCAP_01_PCAP.pdf",
+        "pagina": 7,
+        "cita": "12. OFERTES ANORMALMENT BAIXES... s'estarà expressament, en funció del nombre d'ofertes presentades, als criteris establerts a l'article 85 del Reial Decret 1098/2001"
+      }
     ]
   },
   "bloque_4_cierre": {
@@ -56,21 +115,69 @@
     "lugar_presentacion": "Plataforma de Contratación del Sector Público, electrónica (sobre único)",
     "origen_fecha": "pliego (remite al Anuncio de licitación) y XML (fecha exacta)",
     "citas": [
-      {"doc": "PCAP_01_PCAP.pdf", "pagina": 6, "cita": "El termini de presentació de proposicions serà fins al dia i hora que s'indiquen a l'Anunci de licitació"}
+      {
+        "doc": "PCAP_01_PCAP.pdf",
+        "pagina": 6,
+        "cita": "El termini de presentació de proposicions serà fins al dia i hora que s'indiquen a l'Anunci de licitació"
+      }
     ]
   },
   "lotes": [
-    {"id": "1", "nombre": "Ordenador portátil gama alta (8 ud.)", "importe_sin_iva": 11570.24, "es_software": false, "nota": "Precio unitario máximo 1.446,28€/ud × 8 unidades"},
-    {"id": "2", "nombre": "Ordenador gama media (2 ud.)", "importe_sin_iva": 1630.00, "es_software": false, "nota": "Precio unitario máximo 815,00€/ud × 2 unidades"},
-    {"id": "3", "nombre": "Monitor (1 ud.)", "importe_sin_iva": 124.00, "es_software": false, "nota": ""},
-    {"id": "4", "nombre": "Licencia de software AutoCAD LT (1 ud.)", "importe_sin_iva": 1500.00, "es_software": true, "nota": "ÚNICO lote de software del contrato (9,9% del presupuesto total); requiere certificación oficial como distribuidor Autodesk (especialización Government Expertise)"},
-    {"id": "5", "nombre": "Dispositivo apuntador inalámbrico (1 ud.)", "importe_sin_iva": 41.32, "es_software": false, "nota": ""},
-    {"id": "6", "nombre": "Mochilas de transporte (5 ud.)", "importe_sin_iva": 100.00, "es_software": false, "nota": "Precio unitario 20,00€/ud × 5 unidades"},
-    {"id": "7", "nombre": "Punto de acceso inalámbrico corporativo (1 ud.)", "importe_sin_iva": 220.00, "es_software": false, "nota": ""}
+    {
+      "id": "1",
+      "nombre": "Ordenador portátil gama alta (8 ud.)",
+      "importe_sin_iva": 11570.24,
+      "es_software": false,
+      "nota": "Precio unitario máximo 1.446,28€/ud × 8 unidades"
+    },
+    {
+      "id": "2",
+      "nombre": "Ordenador gama media (2 ud.)",
+      "importe_sin_iva": 1630.0,
+      "es_software": false,
+      "nota": "Precio unitario máximo 815,00€/ud × 2 unidades"
+    },
+    {
+      "id": "3",
+      "nombre": "Monitor (1 ud.)",
+      "importe_sin_iva": 124.0,
+      "es_software": false,
+      "nota": ""
+    },
+    {
+      "id": "4",
+      "nombre": "Licencia de software AutoCAD LT (1 ud.)",
+      "importe_sin_iva": 1500.0,
+      "es_software": true,
+      "nota": "ÚNICO lote de software del contrato (9,9% del presupuesto total); requiere certificación oficial como distribuidor Autodesk (especialización Government Expertise)"
+    },
+    {
+      "id": "5",
+      "nombre": "Dispositivo apuntador inalámbrico (1 ud.)",
+      "importe_sin_iva": 41.32,
+      "es_software": false,
+      "nota": ""
+    },
+    {
+      "id": "6",
+      "nombre": "Mochilas de transporte (5 ud.)",
+      "importe_sin_iva": 100.0,
+      "es_software": false,
+      "nota": "Precio unitario 20,00€/ud × 5 unidades"
+    },
+    {
+      "id": "7",
+      "nombre": "Punto de acceso inalámbrico corporativo (1 ud.)",
+      "importe_sin_iva": 220.0,
+      "es_software": false,
+      "nota": ""
+    }
   ],
   "naturaleza_del_contrato": "mixto_hardware_software",
   "discrepancias": [],
-  "campos_no_encontrados": ["régimen de pagos específico más allá del desglose por lote"],
+  "campos_no_encontrados": [
+    "régimen de pagos específico más allá del desglose por lote"
+  ],
   "notas": [
     "CONFIRMACIÓN CUANTITATIVA de la naturaleza mixta: de los 15.185,56€ totales sin IVA, solo 1.500,00€ (9,9%) corresponden al lote 4 de software (AutoCAD LT); el 90,1% restante son 6 lotes de hardware y accesorios (portátiles, sobremesa, monitor, apuntador, mochilas, punto de acceso Wi-Fi).",
     "Suma de los 7 lotes = 15.185,56€ exacto, coincide con el total del XML y con el presupuesto base de licitación."

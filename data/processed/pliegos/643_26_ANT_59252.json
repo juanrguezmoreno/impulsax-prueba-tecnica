@@ -3,11 +3,42 @@
   "expediente": "26/ANT/59252",
   "carpeta": "data/documents/643_26_ANT_59252",
   "documentos_analizados": [
-    {"fichero": "PCAP_01_03_PCAP.pdf", "tipo": "PCAP", "paginas": 21, "legible": true},
-    {"fichero": "PPT_01_06_PPT.pdf", "tipo": "PPT", "paginas": null, "legible": true},
-    {"fichero": "ANEXO_02_0_Autorizacion_Admon_Reajuste_Anualidades.pdf", "tipo": "ANEXO", "paginas": 1, "legible": true},
-    {"fichero": "ANEXO_03_04_ANEXOS_PCAP.pdf", "tipo": "ANEXO", "paginas": 7, "legible": true},
-    {"fichero": "ANEXO_01_05_Modelos_PCAP.docx.pdf", "tipo": "ANEXO", "paginas": null, "legible": false, "nota": "no es un PDF real, es un .docx renombrado (ya detectado en Fase 3, hash no coincide)"}
+    {
+      "fichero": "PCAP_01_03_PCAP.pdf",
+      "tipo": "PCAP",
+      "paginas": 21,
+      "legible": true,
+      "tamano_bytes": 257357
+    },
+    {
+      "fichero": "PPT_01_06_PPT.pdf",
+      "tipo": "PPT",
+      "paginas": 1,
+      "legible": true,
+      "tamano_bytes": 202307
+    },
+    {
+      "fichero": "ANEXO_02_0_Autorizacion_Admon_Reajuste_Anualidades.pdf",
+      "tipo": "ANEXO",
+      "paginas": 1,
+      "legible": true,
+      "tamano_bytes": 233920
+    },
+    {
+      "fichero": "ANEXO_03_04_ANEXOS_PCAP.pdf",
+      "tipo": "ANEXO",
+      "paginas": 7,
+      "legible": true,
+      "tamano_bytes": 274551
+    },
+    {
+      "fichero": "ANEXO_01_05_Modelos_PCAP.docx.pdf",
+      "tipo": "ANEXO",
+      "paginas": null,
+      "legible": false,
+      "nota": "no es un PDF real, es un .docx renombrado (ya detectado en Fase 3, hash no coincide)",
+      "tamano_bytes": 39336
+    }
   ],
   "bloque_1_que_piden": {
     "resumen": "Suministro final de la licencia Signals ChemDraw University Edition Medium (151 a 300 usuarios), software científico de edición de estructuras químicas, con cobertura de servicios de mantenimiento y soporte, necesaria para la docencia en la Universidad de Sevilla.",
@@ -17,7 +48,11 @@
       "Cobertura de mantenimiento y soporte hasta el 10/11/2027"
     ],
     "citas": [
-      {"doc": "ANEXO_03_04_ANEXOS_PCAP.pdf", "pagina": 1, "cita": "Objeto: Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a 300 usuarios con cobertura de servicios de mantenimiento y soporte, siendo necesaria para la docencia en la Universidad de Sevilla"}
+      {
+        "doc": "ANEXO_03_04_ANEXOS_PCAP.pdf",
+        "pagina": 1,
+        "cita": "Objeto: Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a 300 usuarios con cobertura de servicios de mantenimiento y soporte, siendo necesaria para la docencia en la Universidad de Sevilla"
+      }
     ]
   },
   "bloque_2_cuanto_pagan": {
@@ -29,19 +64,39 @@
     "prorrogas": "No procede",
     "forma_de_pago": "Facturación anual anticipada a partir del 1 de enero de 2027; destinatario administracion-sic@us.es, factura vía FACE",
     "citas": [
-      {"doc": "ANEXO_03_04_ANEXOS_PCAP.pdf", "pagina": 1, "cita": "05.- VALOR ESTIMADO DEL CONTRATO (sin incluir IVA) - 21.098,00 € 06.- PRESUPUESTO DE LICITACIÓN a) Importe neto: 21.098,00 € b) Importe IVA: 4.430,58 € c) Importe total: 25.528,58 €"},
-      {"doc": "ANEXO_03_04_ANEXOS_PCAP.pdf", "pagina": 1, "cita": "13.- POSIBILIDAD DE PRÓRROGA - No procede. 16.- PAGO DEL PRECIO - Facturación anual anticipada a partir del 1 de enero de 2027"}
+      {
+        "doc": "ANEXO_03_04_ANEXOS_PCAP.pdf",
+        "pagina": 1,
+        "cita": "05.- VALOR ESTIMADO DEL CONTRATO (sin incluir IVA) - 21.098,00 € 06.- PRESUPUESTO DE LICITACIÓN a) Importe neto: 21.098,00 € b) Importe IVA: 4.430,58 € c) Importe total: 25.528,58 €"
+      },
+      {
+        "doc": "ANEXO_03_04_ANEXOS_PCAP.pdf",
+        "pagina": 1,
+        "cita": "13.- POSIBILIDAD DE PRÓRROGA - No procede. 16.- PAGO DEL PRECIO - Facturación anual anticipada a partir del 1 de enero de 2027"
+      }
     ]
   },
   "bloque_3_baremo": {
     "criterios": [
-      {"criterio": "Precio (único criterio)", "puntos": "100", "como_se_calcula": "Valoración económica del precio: máximo 100 puntos. No proceden criterios valorados mediante juicio de valor."}
+      {
+        "criterio": "Precio (único criterio)",
+        "puntos": "100",
+        "como_se_calcula": "Valoración económica del precio: máximo 100 puntos. No proceden criterios valorados mediante juicio de valor."
+      }
     ],
     "formula_precio": "Puntos = Puntuación máxima × (Oferta más baja / Oferta licitador). Fórmula completa, acotada: toma el valor máximo (100) cuando el licitador es la oferta más baja, y disminuye proporcionalmente para ofertas más caras.",
     "baja_temeraria": "Criterios de apreciación de ofertas desproporcionadas o temerarias conforme al artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas (RD 1098/2001). El PCAP remite al reglamento general sin fijar un porcentaje propio adicional.",
     "citas": [
-      {"doc": "ANEXO_03_04_ANEXOS_PCAP.pdf", "pagina": 5, "cita": "ANEXO III CRITERIOS DE ADJUDICACIÓN A. NO PROCEDEN CRITERIOS VALORADOS MEDIANTE UN JUICIO DE VALOR B. CRITERIOS VALORADOS MEDIANTE LA APLICACIÓN DE FÓRMULAS (Total 100 puntos) Valoración económica del precio: máximo 100 puntos. Fórmula de la valoración económica: Puntos = Puntuación máxima x Oferta más baja / Oferta licitador"},
-      {"doc": "ANEXO_03_04_ANEXOS_PCAP.pdf", "pagina": 5, "cita": "Se considerarán, en principio, desproporcionadas o anormales las ofertas que se encuentren en los supuestos establecidos en el artículo 85 del Real Decreto 1098/2001"}
+      {
+        "doc": "ANEXO_03_04_ANEXOS_PCAP.pdf",
+        "pagina": 5,
+        "cita": "ANEXO III CRITERIOS DE ADJUDICACIÓN A. NO PROCEDEN CRITERIOS VALORADOS MEDIANTE UN JUICIO DE VALOR B. CRITERIOS VALORADOS MEDIANTE LA APLICACIÓN DE FÓRMULAS (Total 100 puntos) Valoración económica del precio: máximo 100 puntos. Fórmula de la valoración económica: Puntos = Puntuación máxima x Oferta más baja / Oferta licitador"
+      },
+      {
+        "doc": "ANEXO_03_04_ANEXOS_PCAP.pdf",
+        "pagina": 5,
+        "cita": "Se considerarán, en principio, desproporcionadas o anormales las ofertas que se encuentren en los supuestos establecidos en el artículo 85 del Real Decreto 1098/2001"
+      }
     ]
   },
   "bloque_4_cierre": {

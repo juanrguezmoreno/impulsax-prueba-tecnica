@@ -3,58 +3,123 @@
   "expediente": "2026/CO_SSUM/0046",
   "carpeta": "data/documents/1044_2026_CO_SSUM_0046",
   "documentos_analizados": [
-    {"fichero": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "tipo": "PCAP", "paginas": 65, "legible": true},
-    {"fichero": "PPT_01_5994839_CO_Pliego_Prescripciones_Tecnicas_Particulares.pdf", "tipo": "PPT", "paginas": null, "legible": true}
+    {
+      "fichero": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf",
+      "tipo": "PCAP",
+      "paginas": 65,
+      "legible": true,
+      "tamano_bytes": 527462
+    },
+    {
+      "fichero": "PPT_01_5994839_CO_Pliego_Prescripciones_Tecnicas_Particulares.pdf",
+      "tipo": "PPT",
+      "paginas": 2,
+      "legible": true,
+      "tamano_bytes": 104448
+    }
   ],
   "bloque_1_que_piden": {
     "resumen": "Renovación del soporte y mantenimiento de 10 licencias perpetuas del software CA-PLEX (herramienta de desarrollo de aplicaciones) para el Departamento de Modernización de la Administración (TI) del Ayuntamiento de Vitoria-Gasteiz.",
-    "trabajos": ["Renovación anual de soporte y mantenimiento de 10 licencias perpetuas CA-PLEX durante 2027-2029"],
+    "trabajos": [
+      "Renovación anual de soporte y mantenimiento de 10 licencias perpetuas CA-PLEX durante 2027-2029"
+    ],
     "citas": [
-      {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 5, "cita": "Objeto del contrato: RENOVACIÓN SOPORTE Y MANTENIMIENTO DE 10 LICENCIAS PERPETUAS CA-PLEX. Código CPV: 48218000"}
+      {
+        "doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf",
+        "pagina": 5,
+        "cita": "Objeto del contrato: RENOVACIÓN SOPORTE Y MANTENIMIENTO DE 10 LICENCIAS PERPETUAS CA-PLEX. Código CPV: 48218000"
+      }
     ]
   },
   "bloque_2_cuanto_pagan": {
     "importe_sin_iva": 44628.09,
-    "importe_con_iva": 54000.00,
+    "importe_con_iva": 54000.0,
     "iva_pct": 21,
     "valor_estimado": 44628.09,
     "duracion": "36 meses, del 1 de enero de 2027 al 31 de diciembre de 2029",
     "prorrogas": "No",
     "forma_de_pago": "Pago anual, sin abonos a cuenta",
     "citas": [
-      {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 6, "cita": "Presupuesto base de licitación (IVA incluido) Tipo de licitación: 44.628,09€ IVA: 9.371,91€ TOTAL: 54.000,00€. Valor estimado del contrato (IVA excluido) Tipo de licitación: 44.628,09€. Importe de eventuales prórrogas: 0,00€"},
-      {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 6, "cita": "Plazos de ejecución y plazos parciales: 36 meses desde el 1 de enero de 2027 al 31 de diciembre de 2029. Prórrogas: No"},
-      {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 8, "cita": "Régimen de abono del precio: Abonos a cuenta: NO. Periodicidad del pago: Pago anual"}
+      {
+        "doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf",
+        "pagina": 6,
+        "cita": "Presupuesto base de licitación (IVA incluido) Tipo de licitación: 44.628,09€ IVA: 9.371,91€ TOTAL: 54.000,00€. Valor estimado del contrato (IVA excluido) Tipo de licitación: 44.628,09€. Importe de eventuales prórrogas: 0,00€"
+      },
+      {
+        "doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf",
+        "pagina": 6,
+        "cita": "Plazos de ejecución y plazos parciales: 36 meses desde el 1 de enero de 2027 al 31 de diciembre de 2029. Prórrogas: No"
+      },
+      {
+        "doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf",
+        "pagina": 8,
+        "cita": "Régimen de abono del precio: Abonos a cuenta: NO. Periodicidad del pago: Pago anual"
+      }
     ]
   },
   "bloque_3_baremo": {
     "criterios": [
-      {"criterio": "Oferta económica", "puntos": "máximo 75,00", "como_se_calcula": "Puntuación oferta = puntuación máxima × (Baja oferta / Baja máxima). Si la baja máxima ofertada es inferior al 10%, se fija ese parámetro en 10%."},
-      {"criterio": "Mejoras — años de experiencia", "puntos": "hasta 10,00", "como_se_calcula": "2 puntos por año de experiencia que supere los 5 años (no se admiten fracciones de año)"},
-      {"criterio": "Mejoras — consultas fuera de soporte oficial", "puntos": "hasta 15,00", "como_se_calcula": "0,5 puntos por cada consulta que pueda realizarse fuera del soporte oficial durante el periodo de ejecución del contrato"}
+      {
+        "criterio": "Oferta económica",
+        "puntos": "máximo 75,00",
+        "como_se_calcula": "Puntuación oferta = puntuación máxima × (Baja oferta / Baja máxima). Baja oferta = % de baja de la oferta a valorar; Baja máxima = mayor % de baja ofertado. Si el mayor % de baja de las ofertas admitidas es inferior al 10 %, el parámetro Baja máxima vale 10 %. (Nota: el PCAP dice «ofertas presentadas» en la definición y «ofertas admitidas» en la regla del 10 %; se reproduce tal cual.)"
+      },
+      {
+        "criterio": "Mejoras — años de experiencia",
+        "puntos": "hasta 10,00",
+        "como_se_calcula": "2 puntos por año de experiencia que supere los 5 años (no se admiten fracciones de año)"
+      },
+      {
+        "criterio": "Mejoras — consultas fuera de soporte oficial",
+        "puntos": "hasta 15,00",
+        "como_se_calcula": "0,5 puntos por cada consulta que pueda realizarse fuera del soporte oficial durante el periodo de ejecución del contrato"
+      }
     ],
-    "formula_precio": "Puntuación oferta = Puntuación máxima × (Baja oferta / Baja máxima), donde Baja oferta = % de baja de la oferta a valorar y Baja máxima = mayor % de baja de las ofertas admitidas (mínimo 10% si la baja máxima real es menor)",
-    "baja_temeraria": "Verificado el texto completo e íntegro de la Carátula Punto 5º (página 13): el pliego NO fija un umbral porcentual propio. Remite enteramente al artículo 149 LCSP 2017 (el Departamento gestor podrá apreciar anormalidad) aplicando los criterios objetivos del artículo 85 del RGLCSP; además, conforme al art. 149.4º LCSP 2017, se rechazan las ofertas anormalmente bajas que vulneren normativa de subcontratación o incumplan obligaciones medioambientales, sociales o laborales (art. 201 LCSP 2017). No es un dato incompleto o cortado: es la redacción íntegra de la cláusula, igual que en otros pliegos de este lote que remiten sin más al art. 85 RGLCAP/RGLCSP.",
+    "formula_precio": "Puntuación oferta = Puntuación máxima × (Baja oferta / Baja máxima); mínimo de Baja máxima = 10 % (PCAP pág. 11, Carátula Punto 3º)",
+    "baja_temeraria": "VERIFICADO literalmente en la Carátula Punto 5º (PCAP pág. 13): el pliego NO fija ningún parámetro numérico propio (ni porcentaje ni media). (1) Remite al art. 149 LCSP 2017: el Departamento gestor «podrá apreciar» que la oferta no puede cumplirse cuando sea anormal o desproporcionada, «en aplicación de los criterios objetivos establecidos en el artículo 85 del RGLCSP» (sin reproducirlos). (2) Si concurren ofertas de empresas del mismo grupo (art. 42.1 Código de Comercio), solo se toma la más baja para identificar ofertas en presunción de anormalidad. (3) Conforme al art. 149.4 LCSP se rechazan las ofertas anormalmente bajas por vulnerar la normativa de subcontratación o incumplir obligaciones medioambientales, sociales o laborales (art. 201 LCSP). Los umbrales numéricos concretos solo se obtendrían del art. 85 del reglamento, no del pliego; no se han inventado aquí.",
     "citas": [
-      {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 11, "cita": "CRITERIO: Oferta económica Puntuación Máxima: máximo 75,00 puntos. CRITERIO: Mejoras Puntuación Máxima: máximo 25,00 puntos. 2.1. 2 puntos por año de experiencia que supere los 5 años... 10,00 puntos. 2.2. 0,5 puntos por cada consulta... 15,00 puntos. TOTAL PUNTUACIÓN: 100,00 puntos"},
-      {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 13, "cita": "se comprueba que son anormalmente bajas porque vulneran la normativa sobre subcontratación o no cumplen las obligaciones aplicables en materia medioambiental, social o laboral"}
+      {
+        "doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf",
+        "pagina": 11,
+        "cita": "CRITERIO: Oferta económica Puntuación Máxima: máximo 75,00 puntos. CRITERIO: Mejoras Puntuación Máxima: máximo 25,00 puntos. 2.1. 2 puntos por año de experiencia que supere los 5 años... 10,00 puntos. 2.2. 0,5 puntos por cada consulta... 15,00 puntos. TOTAL PUNTUACIÓN: 100,00 puntos"
+      },
+      {
+        "doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf",
+        "pagina": 13,
+        "cita": "se comprueba que son anormalmente bajas porque vulneran la normativa sobre subcontratación o no cumplen las obligaciones aplicables en materia medioambiental, social o laboral"
+      },
+      {
+        "doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf",
+        "pagina": 13,
+        "cita": "El Departamento gestor, de acuerdo con lo dispuesto con el artículo 149 de la LCSP 2017, podrá apreciar que la proposición de una empresa no podrá ser cumplida, cuando su oferta económica sea considerada anormal o desproporcionada, en aplicación de los criterios objetivos establecidos en el artículo 85 del RGLCSP"
+      }
     ]
   },
   "bloque_4_cierre": {
     "fecha_limite": "2026-12-16",
     "hora_limite": "14:00",
     "lugar_presentacion": "Plataforma de Contratación de Euskadi, https://www.contratacion.euskadi.eus, exclusivamente electrónica",
-    "origen_fecha": "XML",
+    "origen_fecha": "XML de la fuente 1044 (fecha 2026-12-16, hora 14:00). El PCAP solo indica la plataforma de presentación, no una fecha absoluta. Contrastado con la ficha oficial de contratacion.euskadi.eus únicamente en fecha de publicación e importe (verificación Fase 2), no en el plazo de presentación.",
     "citas": [
-      {"doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf", "pagina": 19, "cita": "La dirección de la Plataforma de contratación de Euskadi para la presentación de ofertas electrónicas es la siguiente: https://www.contratacion.euskadi.eus"}
+      {
+        "doc": "PCAP_01_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf",
+        "pagina": 19,
+        "cita": "La dirección de la Plataforma de contratación de Euskadi para la presentación de ofertas electrónicas es la siguiente: https://www.contratacion.euskadi.eus"
+      }
     ]
   },
   "naturaleza_del_contrato": "compra_licencias_puro",
   "discrepancias": [
-    {"campo": "importe_con_iva", "valor_pliego": "54000.00", "valor_xml": "no publicado (fuente 1044 no incluye TotalAmount)", "nota": "El importe con IVA solo se obtiene del pliego; confirma la limitación ya documentada de la fuente 1044."}
+    {
+      "campo": "importe_con_iva",
+      "valor_pliego": "54000.00",
+      "valor_xml": "no publicado (fuente 1044 no incluye TotalAmount)",
+      "nota": "El importe con IVA solo se obtiene del pliego; confirma la limitación ya documentada de la fuente 1044."
+    }
   ],
   "campos_no_encontrados": [],
   "notas": [
-    "CA-PLEX es una plataforma de desarrollo de aplicaciones (bajo código / low-code) de Broadcom/CA Technologies; es renovación de licencias de una herramienta de desarrollo de software, sin desarrollo propio en este contrato."
+    "CA-PLEX es una plataforma de desarrollo de aplicaciones (bajo código / low-code) de Broadcom/CA Technologies; es renovación de licencias de una herramienta de desarrollo de software, sin desarrollo propio en este contrato.",
+    "Revisión final (2026-12-02): parámetros de baja temeraria y fórmula de precio releídos en las págs. 11 y 13 del PCAP; coinciden con lo transcrito. La fecha/hora de cierre procede solo del XML."
   ]
 }

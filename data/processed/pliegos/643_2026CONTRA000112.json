@@ -3,8 +3,20 @@
   "expediente": "2026CONTRA000112",
   "carpeta": "data/documents/643_2026CONTRA000112",
   "documentos_analizados": [
-    {"fichero": "PCAP_01_PCAP_2026-112.pdf", "tipo": "PCAP", "paginas": 36, "legible": true},
-    {"fichero": "PPT_01_PPT_2026-112.pdf", "tipo": "PPT", "paginas": null, "legible": true}
+    {
+      "fichero": "PCAP_01_PCAP_2026-112.pdf",
+      "tipo": "PCAP",
+      "paginas": 36,
+      "legible": true,
+      "tamano_bytes": 859635
+    },
+    {
+      "fichero": "PPT_01_PPT_2026-112.pdf",
+      "tipo": "PPT",
+      "paginas": 4,
+      "legible": true,
+      "tamano_bytes": 421947
+    }
   ],
   "bloque_1_que_piden": {
     "resumen": "Adquisición de tres licencias de Autodesk Architecture, Engineering and Construction Collection para el departamento de Urbanismo del Ayuntamiento de Antequera, con vigencia de tres años, más el servicio de soporte técnico necesario para su instalación y mantenimiento durante ese periodo (resolución de problemas y dudas, actualizaciones).",
@@ -14,7 +26,11 @@
       "Soporte técnico y mantenimiento durante los 3 años de vigencia"
     ],
     "citas": [
-      {"doc": "PCAP_01_PCAP_2026-112.pdf", "pagina": 1, "cita": "adquisición de tres licencias de Autodesk Architecture, Engineering and Construcction Collection, para el departamento de Urbanismo del Ayuntamiento de Antequera, con una vigencia de tres años, así como el servicio de soporte técnico"}
+      {
+        "doc": "PCAP_01_PCAP_2026-112.pdf",
+        "pagina": 1,
+        "cita": "adquisición de tres licencias de Autodesk Architecture, Engineering and Construcction Collection, para el departamento de Urbanismo del Ayuntamiento de Antequera, con una vigencia de tres años, así como el servicio de soporte técnico"
+      }
     ]
   },
   "bloque_2_cuanto_pagan": {
@@ -26,20 +42,44 @@
     "prorrogas": "Sin posibilidad de prórroga",
     "forma_de_pago": "Pago por suministros entregados contra factura conformada y acta de recepción; el soporte y mantenimiento anual se abona al término de cada periodo (anualidades 2027: licencias+soporte 31.200€; 2028 y 2029: 1.200€/año de soporte)",
     "citas": [
-      {"doc": "PCAP_01_PCAP_2026-112.pdf", "pagina": 5, "cita": "TOTAL SIN IVA 33.600 € IVA 7.056 € TOTAL IVA INCLUIDO 40.656 €"},
-      {"doc": "PCAP_01_PCAP_2026-112.pdf", "pagina": 5, "cita": "La duración será de 36 meses a contar desde la formalización del contrato, sin posibilidad de prórroga"},
-      {"doc": "PCAP_01_PCAP_2026-112.pdf", "pagina": 20, "cita": "El pago del precio correspondiente al servicio de soporte y mantenimiento anual se abonará al término de cada período"}
+      {
+        "doc": "PCAP_01_PCAP_2026-112.pdf",
+        "pagina": 5,
+        "cita": "TOTAL SIN IVA 33.600 € IVA 7.056 € TOTAL IVA INCLUIDO 40.656 €"
+      },
+      {
+        "doc": "PCAP_01_PCAP_2026-112.pdf",
+        "pagina": 5,
+        "cita": "La duración será de 36 meses a contar desde la formalización del contrato, sin posibilidad de prórroga"
+      },
+      {
+        "doc": "PCAP_01_PCAP_2026-112.pdf",
+        "pagina": 20,
+        "cita": "El pago del precio correspondiente al servicio de soporte y mantenimiento anual se abonará al término de cada período"
+      }
     ]
   },
   "bloque_3_baremo": {
     "criterios": [
-      {"criterio": "Precio (único criterio)", "puntos": "100", "como_se_calcula": "100 puntos a la oferta más baja de las admitidas; el resto se puntúa de forma proporcional entre los valores"}
+      {
+        "criterio": "Precio (único criterio)",
+        "puntos": "100",
+        "como_se_calcula": "100 puntos a la oferta más baja de las admitidas; el resto se puntúa de forma proporcional entre los valores"
+      }
     ],
     "formula_precio": "100 puntos a la oferta más baja admitida; resto de ofertas puntuadas proporcionalmente entre la más baja y el presupuesto de licitación.",
     "baja_temeraria": "Ofertas anormalmente bajas apreciadas únicamente respecto al criterio precio, según los parámetros del art. 85 del RGLCAP; se concede un plazo de 5 días hábiles para justificar la oferta antes de excluirla.",
     "citas": [
-      {"doc": "PCAP_01_PCAP_2026-112.pdf", "pagina": 11, "cita": "Ponderación: 100 puntos. Fórmula para el cálculo: 100 Puntos a la oferta más baja de las admitidas. El resto, se puntuará de manera proporcional"},
-      {"doc": "PCAP_01_PCAP_2026-112.pdf", "pagina": 12, "cita": "El carácter anormal de las ofertas se apreciará en función de los siguientes parámetros únicamente respecto al criterio precio"}
+      {
+        "doc": "PCAP_01_PCAP_2026-112.pdf",
+        "pagina": 11,
+        "cita": "Ponderación: 100 puntos. Fórmula para el cálculo: 100 Puntos a la oferta más baja de las admitidas. El resto, se puntuará de manera proporcional"
+      },
+      {
+        "doc": "PCAP_01_PCAP_2026-112.pdf",
+        "pagina": 12,
+        "cita": "El carácter anormal de las ofertas se apreciará en función de los siguientes parámetros únicamente respecto al criterio precio"
+      }
     ]
   },
   "bloque_4_cierre": {
@@ -48,7 +88,11 @@
     "lugar_presentacion": "Plataforma de Contratación del Sector Público (https://contrataciondelestado.es), de forma electrónica exclusivamente",
     "origen_fecha": "pliego (15 días naturales desde publicación) y XML (fecha exacta 2026-12-09 23:59:00, coincidente)",
     "citas": [
-      {"doc": "PCAP_01_PCAP_2026-112.pdf", "pagina": 8, "cita": "dentro del plazo de quince días naturales contados a partir del día siguiente al de publicación del anuncio de licitación... exclusivamente de forma electrónica a través de la Herramienta de Preparación y Presentación de ofertas"}
+      {
+        "doc": "PCAP_01_PCAP_2026-112.pdf",
+        "pagina": 8,
+        "cita": "dentro del plazo de quince días naturales contados a partir del día siguiente al de publicación del anuncio de licitación... exclusivamente de forma electrónica a través de la Herramienta de Preparación y Presentación de ofertas"
+      }
     ]
   },
   "naturaleza_del_contrato": "compra_licencias_puro",

@@ -247,3 +247,28 @@ el pipeline completo (`src/pipeline.py`) ni inventar datos no verificables.
 - README y `docs/guion_video.md` actualizados de 11 a 13 (estaban desfasados).
   Siguen pendientes del usuario: grabar el vídeo y exportar la conversación.
 - Sin commitear (el repositorio exige permiso explícito).
+
+## 2026-12-02 — Revisión definitiva del Excel y entrega
+
+Petición: última revisión del Excel (Invox, DocuWare, CA-PLEX, Mobility Lab,
+cobertura y revisión global de todos los expedientes), sin repetir el pipeline,
+sin ampliar la arquitectura y sin push. Resultado: **13 licitaciones**.
+
+- Invox: indicadores PCAP/PPT = Sí; exponente de la fórmula (1/(8−n) y 1/2)
+  re-verificado visualmente sobre la imagen de la pág. 6; cierre 11/12/2026
+  14:00 contrastado con la ficha. El PCAP es copia «TRADUCIDA» del gallego.
+- DocuWare: 25 puntos = 10 + 10 + 5; hueco del pliego (no puntúa 5 entornos),
+  declarado y no corregido.
+- CA-PLEX: baja temeraria releída (Carátula 5º): sin parámetros propios.
+- GLPI: faltaba la hora de cierre; el XML trae 14:00 (cierra el 02/12/2026).
+- Mobility Lab: incluido como contrato mixto, justificado con el apartado 3.7
+  del PPT; sus notas ya no mencionan «instrucción del cliente/usuario».
+- Cobertura: se retira la cifra «15+ reintentos» (solo 3 intentos documentados,
+  2 con support ID). 2 búsquedas completadas, 10 intentadas y no ejecutadas.
+- Verificadas 137 citas de los 14 JSON contra los PDF: 0 errores de contenido.
+- Corregido en `clasificar.py` el motivo «forzado» acumulado en cada ejecución.
+- Documentación cuadrada: README, guion (once → trece; suma de tiempos 3:30),
+  validation.md §13 y hoja 7 del Excel. Recuento: 13 + 0 + 103 + 1.443 = 1.559.
+- Tiempos: pipeline ~66 s (README decía ~65 s; unificado, no se re-midió).
+- No se ejecutó `src/pipeline.py`. Pendientes del usuario: grabar el vídeo y
+  exportar la conversación. Fecha de cierre de 12/13 solo desde el XML.

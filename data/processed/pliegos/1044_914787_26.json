@@ -3,41 +3,91 @@
   "expediente": "914787/26",
   "carpeta": "data/documents/1044_914787_26",
   "documentos_analizados": [
-    {"fichero": "PCAP_01_914787-26_plec_administratiu.pdf", "tipo": "PCAP", "paginas": 27, "legible": true},
-    {"fichero": "PPT_01_914787-26_plec_t_cnic.pdf", "tipo": "PPT", "paginas": 2, "legible": true}
+    {
+      "fichero": "PCAP_01_914787-26_plec_administratiu.pdf",
+      "tipo": "PCAP",
+      "paginas": 27,
+      "legible": true,
+      "tamano_bytes": 1117139
+    },
+    {
+      "fichero": "PPT_01_914787-26_plec_t_cnic.pdf",
+      "tipo": "PPT",
+      "paginas": 2,
+      "legible": true,
+      "tamano_bytes": 428577
+    }
   ],
   "bloque_1_que_piden": {
     "resumen": "Suministro consistente en la suscripción de licencias del software BIMcollab Zoom Pro (herramienta de coordinación y detección de colisiones en modelos BIM) para los técnicos BIM del Àrea Metropolitana de Barcelona.",
-    "trabajos": ["Suscripción de licencias BIMcollab Zoom Pro durante 3 años"],
+    "trabajos": [
+      "Suscripción de licencias BIMcollab Zoom Pro durante 3 años"
+    ],
     "citas": [
-      {"doc": "PCAP_01_914787-26_plec_administratiu.pdf", "pagina": 1, "cita": "contracte administratiu de subministrament consistent en la subscripció de llicencies del programari BIMcollab"},
-      {"doc": "PPT_01_914787-26_plec_t_cnic.pdf", "pagina": 1, "cita": "BIMcollab Zoom Pro, que és la que empren els tècnics BIM de l'AMB... Detecció de col·lisions ràpida i precisa"}
+      {
+        "doc": "PCAP_01_914787-26_plec_administratiu.pdf",
+        "pagina": 1,
+        "cita": "contracte administratiu de subministrament consistent en la subscripció de llicencies del programari BIMcollab"
+      },
+      {
+        "doc": "PPT_01_914787-26_plec_t_cnic.pdf",
+        "pagina": 1,
+        "cita": "BIMcollab Zoom Pro, que és la que empren els tècnics BIM de l'AMB... Detecció de col·lisions ràpida i precisa"
+      }
     ]
   },
   "bloque_2_cuanto_pagan": {
-    "importe_sin_iva": 32793.00,
+    "importe_sin_iva": 32793.0,
     "importe_con_iva": 39679.53,
     "iva_pct": 21,
-    "valor_estimado": 32793.00,
+    "valor_estimado": 32793.0,
     "duracion": "3 años",
     "prorrogas": "No procede",
     "forma_de_pago": "Una factura por cada una de las 3 anualidades contratadas, presentada en el registro de la AMB en el plazo de 2 días naturales desde la entrega del suministro, previa conformidad del responsable del contrato",
     "citas": [
-      {"doc": "PCAP_01_914787-26_plec_administratiu.pdf", "pagina": 5, "cita": "El pressupost màxim de licitació és de 32.793,00 euros, sense incloure-hi l'impost sobre el valor afegit"},
-      {"doc": "PCAP_01_914787-26_plec_administratiu.pdf", "pagina": 6, "cita": "El pressupost base de licitació... és de 32.793,00 euros + 6.886,53 euros (21% de l'IVA) = 39.679,53 euros"},
-      {"doc": "PCAP_01_914787-26_plec_administratiu.pdf", "pagina": 7, "cita": "La durada del contracte serà de tres anys... El contracte no preveu cap pròrroga"},
-      {"doc": "PCAP_01_914787-26_plec_administratiu.pdf", "pagina": 17, "cita": "El pagament es realitzarà mitjançant la presentació d'una factura per a cadascuna de les tres anualitats contractades"}
+      {
+        "doc": "PCAP_01_914787-26_plec_administratiu.pdf",
+        "pagina": 5,
+        "cita": "El pressupost màxim de licitació és de 32.793,00 euros, sense incloure-hi l'impost sobre el valor afegit"
+      },
+      {
+        "doc": "PCAP_01_914787-26_plec_administratiu.pdf",
+        "pagina": 6,
+        "cita": "El pressupost base de licitació... és de 32.793,00 euros + 6.886,53 euros (21% de l'IVA) = 39.679,53 euros"
+      },
+      {
+        "doc": "PCAP_01_914787-26_plec_administratiu.pdf",
+        "pagina": 7,
+        "cita": "La durada del contracte serà de tres anys... El contracte no preveu cap pròrroga"
+      },
+      {
+        "doc": "PCAP_01_914787-26_plec_administratiu.pdf",
+        "pagina": 17,
+        "cita": "El pagament es realitzarà mitjançant la presentació d'una factura per a cadascuna de les tres anualitats contractades"
+      }
     ]
   },
   "bloque_3_baremo": {
     "criterios": [
-      {"criterio": "Precio (único criterio)", "puntos": "100", "como_se_calcula": "Oferta con el importe total mínimo: 100 puntos; oferta que coincida con el importe de referencia del expediente: 0 puntos; oferta que exceda el importe de referencia: excluida (proporcionalidad lineal entre ambos extremos)"}
+      {
+        "criterio": "Precio (único criterio)",
+        "puntos": "100",
+        "como_se_calcula": "Oferta con el importe total mínimo: 100 puntos; oferta que coincida con el importe de referencia del expediente: 0 puntos; oferta que exceda el importe de referencia: excluida (proporcionalidad lineal entre ambos extremos)"
+      }
     ],
     "formula_precio": "Criterio de proporcionalidad: Oferta con importe total mínimo = 100 puntos; oferta igual al importe de referencia del expediente = 0 puntos; oferta que exceda el importe de referencia = excluida. El importe total no puede superar el presupuesto base de licitación.",
     "baja_temeraria": "El pliego no fija un umbral porcentual propio: remite íntegramente a los parámetros del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas (RGLCAP). Confirmado revisando el texto completo de la cláusula: no hay una cifra adicional omitida, es la redacción completa.",
     "citas": [
-      {"doc": "PCAP_01_914787-26_plec_administratiu.pdf", "pagina": 7, "cita": "s'opta per un únic criteri basat en el preu... Import total (IVA exclòs) del subministrament de les subscripcions de programari BimCollab... Fins a 100 punts"},
-      {"doc": "PCAP_01_914787-26_plec_administratiu.pdf", "pagina": 8, "cita": "Oferta amb l'import total mínim: 100 punts. Oferta amb l'import total coincident amb l'import de referència de l'expedient: 0 punts. Oferta que excedeixi l'import de referència: exclosa"}
+      {
+        "doc": "PCAP_01_914787-26_plec_administratiu.pdf",
+        "pagina": 7,
+        "cita": "s'opta per un únic criteri basat en el preu... Import total (IVA exclòs) del subministrament de les subscripcions de programari BimCollab... Fins a 100 punts"
+      },
+      {
+        "doc": "PCAP_01_914787-26_plec_administratiu.pdf",
+        "pagina": 8,
+        "cita": "Oferta amb l'import total mínim: 100 punts. Oferta amb l'import total coincident amb l'import de referència de l'expedient: 0 punts. Oferta que excedeixi l'import de referència: exclosa"
+      }
     ]
   },
   "bloque_4_cierre": {
@@ -46,12 +96,21 @@
     "lugar_presentacion": "Perfil de contractant / Plataforma de Serveis de Contractació Pública de Catalunya (https://contractaciopublica.cat/perfil/AMB), electrónica",
     "origen_fecha": "XML",
     "citas": [
-      {"doc": "PCAP_01_914787-26_plec_administratiu.pdf", "pagina": 8, "cita": "L'anunci d'aquesta licitació es publica al Perfil de contractant. La documentació està disponible a: https://contractaciopublica.cat/perfil/AMB"}
+      {
+        "doc": "PCAP_01_914787-26_plec_administratiu.pdf",
+        "pagina": 8,
+        "cita": "L'anunci d'aquesta licitació es publica al Perfil de contractant. La documentació està disponible a: https://contractaciopublica.cat/perfil/AMB"
+      }
     ]
   },
   "naturaleza_del_contrato": "compra_licencias_puro",
   "discrepancias": [
-    {"campo": "importe_con_iva", "valor_pliego": "39679.53", "valor_xml": "no publicado (fuente 1044)", "nota": "Confirma de nuevo la limitación ya documentada de la fuente 1044."}
+    {
+      "campo": "importe_con_iva",
+      "valor_pliego": "39679.53",
+      "valor_xml": "no publicado (fuente 1044)",
+      "nota": "Confirma de nuevo la limitación ya documentada de la fuente 1044."
+    }
   ],
   "campos_no_encontrados": [],
   "notas": [

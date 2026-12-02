@@ -53,7 +53,11 @@ Excel o `data/processed/licitaciones.csv`.
    automática de ámbito se revisaron uno a uno, leyendo título/objeto/pliego
    — un CPV tecnológico no incluye automáticamente, ni uno inapropiado
    excluye (`src/revision_manual.py`). 13 descartados como falsos positivos
-   documentados (p. ej. "inteligencia comercial" ≠ inteligencia artificial).
+   documentados (p. ej. "inteligencia comercial" ≠ inteligencia artificial)
+   y 1 excluido por lotes (Menorca: el software es el 9,9 % del importe).
+   Mobility Lab (`2026-02`) no tenía señal automática y se incluyó tras la
+   revisión forzada como contrato mixto comunicación + desarrollo web
+   (PPT apartado 3.7).
 7. **Verificación oficial**: 14 expedientes contrastados uno a uno contra su
    ficha oficial (PLACSP o la plataforma autonómica) vía navegador.
 8. **Búsqueda complementaria**: además de verificar lo ya conocido, se buscó
@@ -71,7 +75,7 @@ Excel o `data/processed/licitaciones.csv`.
 
 ```powershell
 .venv\Scripts\python.exe src\fetch_sources.py          # descarga los 2 ZIP oficiales (~29 min)
-.venv\Scripts\python.exe src\pipeline.py                # agrega el historial, ~65 s
+.venv\Scripts\python.exe src\pipeline.py                # agrega el historial, ~66 s
 .venv\Scripts\python.exe src\clasificar.py              # clasifica en los 4 CSV
 .venv\Scripts\python.exe src\fetch_documents.py         # descarga PCAP/PPT de los candidatos
 .venv\Scripts\python.exe src\exportar_excel.py          # genera el Excel final
@@ -116,12 +120,22 @@ docs/
 
 ## Limitaciones declaradas (no se afirma cobertura completa sin evidencia)
 
-- La búsqueda complementaria en el buscador oficial quedó bloqueada por su
-  WAF en los intentos de ampliarla más allá de los 2 CPV ya probados.
+- Búsqueda complementaria: 2 búsquedas por CPV completadas; 10 más
+  intentadas y no ejecutadas (el WAF del buscador oficial bloqueó todos los
+  accesos al formulario; solo 3 intentos quedaron registrados). Se cuentan
+  como intentadas, no como cobertura.
 - Las keywords de ámbito no son exhaustivas en ningún idioma.
 - La fuente 1044 no publica importe con IVA, criterios de adjudicación,
   prórrogas ni lugar de presentación en el XML — se completan con el pliego
   cuando existe.
+- La fecha y hora de cierre de 12 de las 13 licitaciones proceden del XML
+  (4 coherentes con el plazo del pliego); solo Invox se contrastó con la
+  ficha oficial. GLPI (`8004330008-2026-0011604`) cierra el 02/12/2026 a las
+  14:00.
+- Defectos de los propios pliegos, reproducidos sin corregir: DocuWare no
+  puntúa exactamente 5 entornos on-premise; la fórmula de precio de Burgos
+  da más de 100 puntos a las ofertas no ganadoras; el PCAP de Invox es una
+  copia «traducida» del original gallego.
 - No se puede garantizar que no exista alguna otra colisión de número de
   expediente no descubierta por la búsqueda complementaria, aunque el fix
   aplicado es estructural.

@@ -9,7 +9,8 @@ revisión, expediente por expediente, leyendo título/objeto/lotes.
 Alcance de la revisión: TODOS los expedientes cuya primera publicación es
 exactamente el 24/11/2026 (`en_dia_objetivo`) y que tienen alguna señal
 automática de ámbito (40 candidatos: 25 confirmados, 13 descartados como
-falsos positivos, 2 dudosos). Para los de la ventana de contexto
+falsos positivos, 1 descartado por lotes —Menorca— y 1 dudoso sin decidir;
+una entrada más, 2026-02, se añadió por revisión forzada sin señal automática). Para los de la ventana de contexto
 (23/25-11, sin ser el día exacto) no se hizo revisión individual uno a uno:
 quedan en `pendientes.csv` con la señal automática tal cual, sin
 `ambito_confirmado` — es una decisión de alcance explícita (ver
@@ -488,30 +489,30 @@ REVISION: dict[tuple[str, str], dict[str, object]] = {
         "forzar_revision": True,
         "bucket_forzado": "licitaciones",
         "motivo": (
-            "RESOLUCIÓN FINAL (segunda revisión independiente, 2026-12-01): "
-            "ámbito CONFIRMADO como contrato mixto de comunicación + "
-            "desarrollo web. El XML solo trae el CPV 79340000 (publicidad), "
-            "sin palabra 'web' en título/objeto, por lo que el cribado "
-            "automático no generó ninguna señal. Pero el PCAP remite "
-            "sistemáticamente a una Carátula/'Cuadro de Características' que "
-            "NO estaba referenciada en el XML ('anexos': []) ni visible en "
-            "la pestaña 'Objeto Contrato' de la ficha oficial; se localizó en "
-            "la pestaña 'Ficheros' de www.contratacion.euskadi.eus y se "
-            "descargó con Playwright. Esa Carátula (apartado A.1) declara "
-            "EXPLÍCITAMENTE 5 códigos CPV, confirmando tal cual la "
-            "afirmación original del usuario: 79340000 (publicidad, el único "
-            "que trae el XML), 79416000 (relaciones públicas), 79822500 "
-            "(diseño gráfico), 72413000 (diseño de sitios web) y 72421000 "
-            "(desarrollo de aplicaciones de Internet o intranet). Además, el "
-            "baremo oficial (apartado M) puntúa explícitamente 6 de 100 "
-            "puntos para 'Gestión del entorno web, digital y ecosistema "
-            "CRM', y el PPT (apartado 3.7) describe tareas reales de "
-            "desarrollo (nuevas páginas, nuevas funcionalidades, UX, SEO). "
-            "Se traslada de pendientes.csv a licitaciones.csv. Análisis "
-            "completo de los 4 bloques en "
-            "data/processed/pliegos/1044_2026-02.json. Fecha de publicación "
-            "(24/11/2026 12:28) e importe (42.000 € sin IVA) verificados en "
-            "la ficha oficial de Euskadi, coinciden con el XML."
+            "Contrato MIXTO de comunicación + desarrollo web, incluido. "
+            "Justificación principal: el apartado 3.7 del PPT ('Desarrollo, "
+            "gestión y evolución del entorno web y digital', pág. 7 del PDF) "
+            "obliga a la adjudicataria a diseñar e implementar nuevas páginas "
+            "y secciones, desarrollar nuevas funcionalidades, mejorar la "
+            "arquitectura de información y la experiencia de usuario, SEO, "
+            "accesibilidad, seguridad y contenidos multilingües. Es un "
+            "componente real del objeto, no incidental: el baremo (apartado "
+            "M del Cuadro de Características) puntúa 'Gestión del entorno "
+            "web, digital y ecosistema CRM' con un máximo de 6 puntos. "
+            "Apoyo adicional: el Cuadro de Características (apartado A.1) "
+            "declara 5 CPV, entre ellos 72413000 (diseño de sitios web) y "
+            "72421000 (desarrollo de aplicaciones de Internet o intranet); "
+            "el XML solo trae el CPV 79340000 (publicidad), por lo que el "
+            "cribado automático no generó señal y el expediente se revisó "
+            "por la vía forzada. Ese Cuadro no estaba referenciado en el XML "
+            "ni en la pestaña 'Objeto Contrato' de la ficha; se localizó en "
+            "su pestaña 'Ficheros' (contratacion.euskadi.eus). Límite "
+            "declarado: el objeto principal es comunicación institucional y "
+            "el desarrollo web no tiene desglose económico propio; es una "
+            "decisión de ámbito razonada, no un hecho objetivo. Fecha de "
+            "publicación (24/11/2026 12:28) e importe (42.000 € sin IVA) "
+            "verificados en la ficha oficial. Detalle en "
+            "data/processed/pliegos/1044_2026-02.json."
         ),
         "verificado_oficialmente": True,
     },

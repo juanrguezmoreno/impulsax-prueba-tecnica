@@ -7,25 +7,29 @@
       "fichero": "PCAP_01_2026-065-PCAP.pdf",
       "tipo": "PCAP",
       "paginas": 20,
-      "legible": true
+      "legible": true,
+      "tamano_bytes": 575326
     },
     {
       "fichero": "PPT_01_2026-065---PPT.pdf",
       "tipo": "PPT",
       "paginas": 7,
-      "legible": true
+      "legible": true,
+      "tamano_bytes": 182059
     },
     {
       "fichero": "ANEXO_01_20260331_DECLARACION_RESPONSABLE.pdf",
       "tipo": "ANEXO",
       "paginas": 3,
-      "legible": true
+      "legible": true,
+      "tamano_bytes": 148463
     },
     {
       "fichero": "ANEXO_02_MODELO_OFERTA.xlsx.pdf",
       "tipo": "ANEXO",
       "paginas": null,
-      "legible": false
+      "legible": false,
+      "tamano_bytes": 43885
     }
   ],
   "bloque_1_que_piden": {

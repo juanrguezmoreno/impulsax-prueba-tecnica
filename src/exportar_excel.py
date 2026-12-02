@@ -310,21 +310,24 @@ def hoja_resumen(wb, datos: dict) -> None:
         ("Definitivo", "presupuesto base sin IVA estrictamente < 70.000 €"),
         ("Cribado previo (más amplio)", "cualquiera de los tres importes < 70.000 € o importe ausente"),
         ("Importe ausente", "se trata como «no consta», nunca como 0"),
-        ("Lotes", "con 2 o más lotes reales se separa a frontera para revisión por lote"),
+        ("Lotes", "con 2 o más lotes reales se separa a frontera para revisión por lote (resueltos: Burgos → incluida, ambos lotes son software; Menorca → excluida, 90,1 % hardware)"),
         ("", ""),
         ("ÁMBITO TECNOLÓGICO", ""),
         ("Cribado automático", "CPV divisiones 48/72/73 ∪ keywords (castellano, catalán, gallego, euskera)"),
         (
             "Revisión individual",
             "los 40 candidatos del día objetivo con señal automática se revisaron uno a uno "
-            "leyendo título, objeto y pliego: 25 confirmados, 13 falsos positivos, 2 dudosos. "
+            "leyendo título, objeto y pliego: 25 de ámbito confirmado, 13 falsos positivos, 1 excluido "
+            "por lotes (Menorca: software = 9,9 % del importe) y 1 sin decidir (Serv.-2026/006, "
+            "fuera de todos modos por importe). Además se revisó por vía forzada 2026-02 "
+            "(Mobility Lab), sin señal automática, y se incluyó como contrato mixto. "
             "Un CPV tecnológico no incluye automáticamente, ni uno inapropiado excluye.",
         ),
         ("", ""),
         ("VERIFICACIÓN", ""),
         ("Expedientes contrastados con su ficha oficial", len(datos.get("verificaciones") or [])),
         ("Documentos (PCAP/PPT/anexos) descargados y verificados", datos.get("num_documentos", NO_CONSTA)),
-        ("Pliegos analizados a fondo", len(datos["pliegos"])),
+        ("Pliegos analizados a fondo", f"{len(datos['pliegos'])} (13 licitaciones del resultado + Menorca, analizada y excluida por lotes)"),
         ("Tests automáticos", "57 (todos en verde)"),
         ("", ""),
         ("COBERTURA", ""),
@@ -343,7 +346,7 @@ def hoja_resumen(wb, datos: dict) -> None:
         ),
         (
             "Huecos de cobertura detectados",
-            f"{len(huecos)} — ver hoja 7" if cob else "ver hoja 7",
+            f"{len(huecos)} en lo comprobado (no equivale a ausencia de huecos) — ver hoja 7" if cob else "ver hoja 7",
         ),
         (
             "Limitación principal",
@@ -571,6 +574,16 @@ def hoja_frontera_pendientes(wb, datos: dict) -> None:
                 r.get("motivo_final"), accion, r.get("enlace"),
             ])
 
+    n_tabla = len(datos["frontera"]) + len(pend_dia)
+    if n_tabla == 0:
+        ws.append([
+            "SIN CASOS ABIERTOS", "—",
+            "Los casos fronterizos/pendientes de revisiones anteriores se resolvieron: "
+            "2026000129/SERV/HAC (Burgos, 2 lotes, ambos software) pasó a la hoja 2; "
+            "LIC_000014/2026 (Menorca, 7 lotes, software = 9,9 % del importe) se excluyó.",
+            "—", "—", "—", "—", "—",
+            "Ningún expediente del 24/11 queda pendiente de decisión.", "—", "—",
+        ])
     nota = ws.max_row + 2
     ws.cell(row=nota, column=1, value="Nota sobre el contexto 23 y 25/11:").font = Font(bold=True)
     ws.cell(
@@ -585,7 +598,7 @@ def hoja_frontera_pendientes(wb, datos: dict) -> None:
     ws.merge_cells(start_row=nota + 1, start_column=1, end_row=nota + 1, end_column=11)
 
     ajustar_anchos(ws, {1: 14, 2: 24, 3: 52, 4: 36, 5: 8, 6: 14, 7: 16, 8: 7, 9: 62, 10: 62, 11: 34})
-    ultima_fila_tabla = len(datos["frontera"]) + len(pend_dia) + 1
+    ultima_fila_tabla = max(n_tabla, 1) + 1
     pintar_filas(ws, 2, ultima_fila_tabla, len(cab))
     ws.auto_filter.ref = f"A1:{get_column_letter(len(cab))}{ultima_fila_tabla}"
 
@@ -705,20 +718,21 @@ def hoja_cobertura(wb, datos: dict) -> None:
         ("Búsqueda complementaria — completadas",
          f"{NUM_BUSQUEDAS_FASE2_COMPLETADAS} búsquedas por CPV completadas en la Fase 2 (1 CPV "
          "destacado + 1 división genérica) y cruzadas contra el resultado — encontraron el bug "
-         f"real de colisión de ContractFolderID (expediente 2026-065). {len(no_rec)} expedientes "
-         "no reconocidos investigados uno a uno en el ZIP crudo."
+         "real de colisión de ContractFolderID (expediente 2026-065)."
          if busquedas else "Ver research/validation.md §8."),
         ("Búsqueda complementaria — intentadas y bloqueadas",
          (
              lambda comp, bloq: (
                  f"{bloq} búsquedas adicionales por CPV (Fase 3) intentadas contra el buscador "
-                 f"oficial; las {bloq} devolvieron 'Request Rejected' del WAF en 15+ reintentos "
-                 "(support ID conservados en research/evidence/cobertura_ampliada_fase3.json). "
-                 "NO se cuentan como cobertura comprobada: están intentadas, no completadas."
+                 f"oficial; 0 de {bloq} se pudieron ejecutar: el WAF devolvió 'Request Rejected' en todos "
+                 "los accesos al formulario. Solo 3 intentos quedaron registrados individualmente "
+                 "(2 con support ID) en research/evidence/cobertura_ampliada_fase3.json; no se "
+                 "documentan más reintentos. NO se cuentan como cobertura comprobada: están "
+                 "intentadas, no completadas."
              )
          )(*contar_busquedas_completadas_bloqueadas(busquedas))
          if busquedas else "Ver research/validation.md §8."),
-        ("Auditoría interna",
+        ("Auditoría interna (Fase 3, anterior a la revisión final)",
          f"{(aud.get('resumen') or {}).get('criticos', '—')} hallazgos críticos, "
          f"{(aud.get('resumen') or {}).get('importantes', '—')} importantes "
          "(informe en research/evidence/auditoria_fase3.json)."
@@ -765,6 +779,22 @@ def hoja_cobertura(wb, datos: dict) -> None:
          "de Algeciras. Agregarlos por expediente sin el órgano fusionaba sus historiales y "
          "hacía desaparecer una licitación válida. Corregido; el fix es estructural, pero no "
          "se puede garantizar que todas las colisiones existentes se hayan usado como prueba."),
+        ("Procedencia de la fecha y hora de cierre",
+         "Solo del XML (el pliego no da fecha absoluta o no se cotejó con la ficha): 2026-065, "
+         "26/ANT/59252, 2026000129/SERV/HAC, 2026/CO_SSUM/0046, 8004330008-2026-0011604, "
+         "914787/26, 2611MS04 y 006_26001719. XML coherente con el plazo del pliego: "
+         "2026CONTRA000112, 310/26, CONMIX-0310/2026 y 2026-02. Contrastada además con la "
+         "ficha oficial: PcPG/2026/829652. Ningún cierre se contrastó con la ficha salvo ese. "
+         "OJO: 8004330008-2026-0011604 (GLPI) cierra el 02/12/2026 a las 14:00, con un plazo "
+         "(8 días naturales) más corto que el resto y que el PCAP no explica."),
+        ("Defectos o huecos de los propios pliegos (reproducidos, no corregidos)",
+         "310/26 (DocuWare): el subcriterio de entornos on-premise no puntúa exactamente 5 "
+         "entornos (tramos 1-2, 3-4, 6-7, 8 o más). 2026000129/SERV/HAC (Burgos): la fórmula "
+         "Pi=Pmax×(Ofx/Ofi) da más de 100 puntos a cualquier oferta que no sea la ganadora. "
+         "2026/CO_SSUM/0046 (CA-PLEX) y otros: la baja temeraria remite al art. 85 RGLCAP sin "
+         "parámetros propios. 2026-065: faltan los tramos de valoración de 2.2 y 2.4 y el "
+         "anexo de precios no es legible (no es un PDF). PcPG/2026/829652 (Invox): el PCAP en "
+         "castellano es una copia «TRADUCIDA» del original gallego, no contrastado."),
         ("Lo que esta entrega NO incluye",
          "No se han descargado los pliegos de los expedientes descartados (no hace falta: el "
          "motivo de descarte es independiente del pliego), ni se han revisado uno a uno los "
