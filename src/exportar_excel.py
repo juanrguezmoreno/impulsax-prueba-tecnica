@@ -48,6 +48,12 @@ OUTPUT = ROOT / "output"
 
 NO_CONSTA = "no consta"
 
+# Fase 2 (research/validation.md §8): 2 búsquedas por CPV en el buscador
+# oficial, completadas y cruzadas contra el resultado (no vuelven a
+# recalcularse aquí porque no están en research/evidence/cobertura_ampliada_fase3.json,
+# que solo recoge las 10 búsquedas adicionales de la Fase 3, todas bloqueadas).
+NUM_BUSQUEDAS_FASE2_COMPLETADAS = 2
+
 AZUL = "1F3864"
 GRIS = "F2F2F2"
 VERDE = "E2EFDA"
@@ -57,6 +63,34 @@ ROJO = "FCE4E4"
 FUENTE_CABECERA = Font(bold=True, color="FFFFFF", size=10)
 RELLENO_CABECERA = PatternFill("solid", fgColor=AZUL)
 BORDE = Border(*[Side(style="thin", color="BFBFBF")] * 4)
+
+# Etiquetas legibles para los valores en snake_case/enum que se guardan en los
+# JSON de pliegos (naturaleza_del_contrato). Un valor no listado aquí se
+# muestra tal cual (nunca se inventa una categoría nueva).
+NATURALEZA_LABELS = {
+    "compra_licencias_puro": "Compra de licencias (sin desarrollo)",
+    "licencias_con_mejoras_IA": "Licencias con funcionalidades de IA incluidas",
+    "ia_explicita": "Proyecto de Inteligencia Artificial explícito",
+    "mixto_hardware_software": "Mixto: hardware + software (predominio hardware)",
+    "servicio_mantenimiento_software": "Servicio de mantenimiento de software",
+    "licencias_con_servicios": "Licencias de software con servicios asociados",
+    "web_explicita": "Desarrollo/gestión web explícito",
+    "mixto_comunicacion_desarrollo_web": "Mixto: comunicación institucional + desarrollo web",
+}
+
+
+def etiqueta_naturaleza(valor) -> str:
+    if not valor:
+        return NO_CONSTA
+    return NATURALEZA_LABELS.get(valor, valor)
+
+
+def contar_busquedas_completadas_bloqueadas(busquedas: list) -> tuple[int, int]:
+    """Una búsqueda solo cuenta como completada si tiene resultados reales
+    registrados (total_resultados no es None); el resto se asume bloqueada/no
+    ejecutada — nunca se afirma cobertura sin evidencia de que se completó."""
+    completadas = sum(1 for b in busquedas if b.get("total_resultados") is not None)
+    return completadas, len(busquedas) - completadas
 
 
 # ---------------------------------------------------------------------------
@@ -131,6 +165,33 @@ def ajustar_anchos(ws, anchos: dict[int, int]) -> None:
         ws.column_dimensions[get_column_letter(col)].width = ancho
 
 
+def _ancho_columna(ws, col: int, defecto: float = 10.0) -> float:
+    letra = get_column_letter(col)
+    dim = ws.column_dimensions.get(letra)
+    return dim.width if dim and dim.width else defecto
+
+
+def ajustar_altura_fila(ws, fila: int, columnas: int, alto_linea: float = 15.0,
+                         maximo: float = 260.0) -> None:
+    """Calcula una altura de fila que evite texto cortado en celdas con
+    wrap_text, en vez de dejar la altura por defecto (una sola línea) para
+    celdas que en la práctica tienen varios párrafos de texto citado."""
+    lineas_necesarias = 1
+    for col in range(1, columnas + 1):
+        valor = ws.cell(row=fila, column=col).value
+        if not valor:
+            continue
+        texto = str(valor)
+        ancho = max(_ancho_columna(ws, col), 4)
+        caracteres_por_linea = max(int(ancho * 1.8), 8)
+        for parrafo in texto.split("\n"):
+            lineas_necesarias = max(
+                lineas_necesarias,
+                -(-max(len(parrafo), 1) // caracteres_por_linea),  # ceil
+            )
+    ws.row_dimensions[fila].height = min(max(15.0, lineas_necesarias * alto_linea), maximo)
+
+
 def pintar_filas(ws, primera: int, ultima: int, columnas: int) -> None:
     for fila in range(primera, ultima + 1):
         for col in range(1, columnas + 1):
@@ -139,6 +200,14 @@ def pintar_filas(ws, primera: int, ultima: int, columnas: int) -> None:
             c.border = BORDE
             if fila % 2 == 0:
                 c.fill = PatternFill("solid", fgColor=GRIS)
+        ajustar_altura_fila(ws, fila, columnas)
+
+
+def activar_filtro_y_vista(ws, columnas: int, fila_cabecera: int = 1) -> None:
+    """Autofiltro sobre toda la tabla + vista con la cabecera inmovilizada
+    (freeze_panes ya se fija en escribir_cabecera)."""
+    ultima_col = get_column_letter(columnas)
+    ws.auto_filter.ref = f"A{fila_cabecera}:{ultima_col}{max(ws.max_row, fila_cabecera)}"
 
 
 def v(valor, defecto: str = NO_CONSTA):
@@ -261,8 +330,14 @@ def hoja_resumen(wb, datos: dict) -> None:
         ("COBERTURA", ""),
         (
             "Búsqueda complementaria independiente",
-            f"{len(cob.get('busquedas') or [])} búsquedas por CPV en el buscador oficial, "
-            "cruzadas contra el resultado"
+            (
+                lambda comp, bloq: (
+                    f"{NUM_BUSQUEDAS_FASE2_COMPLETADAS} búsquedas por CPV completadas en la Fase 2 "
+                    "y cruzadas contra el resultado, más "
+                    f"{bloq} búsquedas adicionales intentadas en la Fase 3 y bloqueadas por el "
+                    "buscador oficial (ver hoja 7) — estas últimas NO se cuentan como cobertura comprobada"
+                )
+            )(*contar_busquedas_completadas_bloqueadas(cob.get("busquedas") or []))
             if cob
             else "ver research/validation.md §8",
         ),
@@ -369,7 +444,7 @@ def fila_licitacion(i: int, r: dict, dossier: dict | None, pl: dict | None,
         v(b4.get("lugar_presentacion") or (dossier or {}).get("lugar_presentacion")),
         "Sí" if r.get("tiene_pcap") == "True" else "No",
         "Sí" if r.get("tiene_ppt") == "True" else "No",
-        v((pl or {}).get("naturaleza_del_contrato")),
+        etiqueta_naturaleza((pl or {}).get("naturaleza_del_contrato")),
         r.get("motivo_final"),
         "Sí" if (r.get("fuente"), r.get("expediente")) in verificados else "No",
         citas_a_texto(citas),
@@ -393,18 +468,19 @@ def hoja_licitaciones(wb, datos: dict) -> None:
             celda.hyperlink = r["enlace"]
             celda.font = Font(color="0563C1", underline="single", size=9)
 
-    pintar_filas(ws, 2, ws.max_row, len(CAB_LICITACIONES))
-    for fila in range(2, ws.max_row + 1):
-        for col in (9, 10, 11):
-            c = ws.cell(row=fila, column=col)
-            if isinstance(c.value, (int, float)):
-                c.number_format = "#,##0.00 €"
     ajustar_anchos(
         ws,
         {1: 4, 2: 24, 3: 52, 4: 38, 5: 8, 6: 14, 7: 34, 8: 56, 9: 16, 10: 16,
          11: 16, 12: 22, 13: 30, 14: 42, 15: 48, 16: 48, 17: 48, 18: 13, 19: 10,
          20: 34, 21: 7, 22: 7, 23: 26, 24: 60, 25: 12, 26: 40},
     )
+    pintar_filas(ws, 2, ws.max_row, len(CAB_LICITACIONES))
+    for fila in range(2, ws.max_row + 1):
+        for col in (9, 10, 11):
+            c = ws.cell(row=fila, column=col)
+            if isinstance(c.value, (int, float)):
+                c.number_format = "#,##0.00 €"
+    activar_filtro_y_vista(ws, len(CAB_LICITACIONES))
 
 
 def hoja_baremo(wb, datos: dict) -> None:
@@ -453,12 +529,14 @@ def hoja_baremo(wb, datos: dict) -> None:
             for col in range(1, len(cab) + 1):
                 ws.cell(row=ws.max_row, column=col).fill = PatternFill("solid", fgColor=AMBAR)
 
+    ajustar_anchos(ws, {1: 24, 2: 34, 3: 10, 4: 46, 5: 10, 6: 80, 7: 34})
     for fila in range(2, ws.max_row + 1):
         for col in range(1, len(cab) + 1):
             c = ws.cell(row=fila, column=col)
             c.alignment = Alignment(vertical="top", wrap_text=True)
             c.border = BORDE
-    ajustar_anchos(ws, {1: 24, 2: 34, 3: 10, 4: 46, 5: 10, 6: 80, 7: 34})
+        ajustar_altura_fila(ws, fila, len(cab))
+    activar_filtro_y_vista(ws, len(cab))
 
 
 def hoja_frontera_pendientes(wb, datos: dict) -> None:
@@ -506,8 +584,10 @@ def hoja_frontera_pendientes(wb, datos: dict) -> None:
     ).alignment = Alignment(wrap_text=True, vertical="top")
     ws.merge_cells(start_row=nota + 1, start_column=1, end_row=nota + 1, end_column=11)
 
-    pintar_filas(ws, 2, len(datos["frontera"]) + len(pend_dia) + 1, len(cab))
     ajustar_anchos(ws, {1: 14, 2: 24, 3: 52, 4: 36, 5: 8, 6: 14, 7: 16, 8: 7, 9: 62, 10: 62, 11: 34})
+    ultima_fila_tabla = len(datos["frontera"]) + len(pend_dia) + 1
+    pintar_filas(ws, 2, ultima_fila_tabla, len(cab))
+    ws.auto_filter.ref = f"A1:{get_column_letter(len(cab))}{ultima_fila_tabla}"
 
 
 def hoja_descartados(wb, datos: dict) -> None:
@@ -544,12 +624,14 @@ def hoja_descartados(wb, datos: dict) -> None:
     )).alignment = Alignment(wrap_text=True, vertical="top")
     ws.merge_cells(start_row=nota, start_column=1, end_row=nota, end_column=7)
 
+    ajustar_anchos(ws, {1: 26, 2: 56, 3: 38, 4: 8, 5: 16, 6: 44, 7: 76})
     for fila in range(2, len(revisados) + 2):
         for col in range(1, len(cab) + 1):
             c = ws.cell(row=fila, column=col)
             c.alignment = Alignment(vertical="top", wrap_text=True)
             c.border = BORDE
-    ajustar_anchos(ws, {1: 26, 2: 56, 3: 38, 4: 8, 5: 16, 6: 44, 7: 76})
+        ajustar_altura_fila(ws, fila, len(cab))
+    ws.auto_filter.ref = f"A1:{get_column_letter(len(cab))}{len(revisados) + 1}"
 
 
 def hoja_trazabilidad(wb, datos: dict) -> None:
@@ -570,6 +652,7 @@ def hoja_trazabilidad(wb, datos: dict) -> None:
                 d.get("sha256"), d.get("uri"),
             ])
 
+    ultima_fila_tabla = max(ws.max_row, 1)
     nota = ws.max_row + 2
     ws.cell(row=nota, column=1, value=(
         "Los dos ZIP de origen están identificados por su SHA-256 en CLAUDE.md. Se regeneran a "
@@ -579,6 +662,7 @@ def hoja_trazabilidad(wb, datos: dict) -> None:
     )).alignment = Alignment(wrap_text=True, vertical="top")
     ws.merge_cells(start_row=nota, start_column=1, end_row=nota, end_column=9)
 
+    ajustar_anchos(ws, {1: 26, 2: 14, 3: 46, 4: 8, 5: 11, 6: 8, 7: 26, 8: 54, 9: 60})
     for fila in range(2, ws.max_row + 1):
         for col in range(1, len(cab) + 1):
             c = ws.cell(row=fila, column=col)
@@ -586,7 +670,10 @@ def hoja_trazabilidad(wb, datos: dict) -> None:
             c.border = BORDE
             if col == 8:
                 c.font = Font(size=8)
-    ajustar_anchos(ws, {1: 26, 2: 14, 3: 46, 4: 8, 5: 11, 6: 8, 7: 26, 8: 54, 9: 60})
+        if fila <= ultima_fila_tabla:
+            ajustar_altura_fila(ws, fila, len(cab))
+    if ultima_fila_tabla >= 2:
+        ws.auto_filter.ref = f"A1:{get_column_letter(len(cab))}{ultima_fila_tabla}"
 
 
 def hoja_cobertura(wb, datos: dict) -> None:
@@ -615,9 +702,21 @@ def hoja_cobertura(wb, datos: dict) -> None:
         ("Contraste con la ficha oficial",
          f"{len(datos.get('verificaciones') or [])} expedientes verificados uno a uno vía navegador "
          "(fecha del anuncio de licitación e importes)."),
-        ("Búsqueda complementaria independiente",
-         f"{len(busquedas)} búsquedas por CPV en el buscador oficial, cruzadas contra el resultado; "
-         f"{len(no_rec)} expedientes no reconocidos investigados en el ZIP crudo."
+        ("Búsqueda complementaria — completadas",
+         f"{NUM_BUSQUEDAS_FASE2_COMPLETADAS} búsquedas por CPV completadas en la Fase 2 (1 CPV "
+         "destacado + 1 división genérica) y cruzadas contra el resultado — encontraron el bug "
+         f"real de colisión de ContractFolderID (expediente 2026-065). {len(no_rec)} expedientes "
+         "no reconocidos investigados uno a uno en el ZIP crudo."
+         if busquedas else "Ver research/validation.md §8."),
+        ("Búsqueda complementaria — intentadas y bloqueadas",
+         (
+             lambda comp, bloq: (
+                 f"{bloq} búsquedas adicionales por CPV (Fase 3) intentadas contra el buscador "
+                 f"oficial; las {bloq} devolvieron 'Request Rejected' del WAF en 15+ reintentos "
+                 "(support ID conservados en research/evidence/cobertura_ampliada_fase3.json). "
+                 "NO se cuentan como cobertura comprobada: están intentadas, no completadas."
+             )
+         )(*contar_busquedas_completadas_bloqueadas(busquedas))
          if busquedas else "Ver research/validation.md §8."),
         ("Auditoría interna",
          f"{(aud.get('resumen') or {}).get('criticos', '—')} hallazgos críticos, "

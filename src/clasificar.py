@@ -67,6 +67,29 @@ def aplicar_revision(dossier: dict) -> dict:
     dossier["ambito_confirmado"] = rev["ambito_confirmado"] if rev else None
     dossier["motivo_revision_manual"] = rev["motivo"] if rev else None
     dossier["verificado_oficialmente"] = bool(rev and rev.get("verificado_oficialmente"))
+    if rev and rev.get("documentos_obtenidos_manualmente"):
+        # El indicador de disponibilidad (tiene_pcap/tiene_ppt) se calcula a
+        # partir de las referencias del XML (LegalDocumentReference /
+        # TechnicalDocumentReference); si el documento se obtuvo por otra vía
+        # (p.ej. descarga manual tras el bloqueo de un reCAPTCHA) el indicador
+        # quedaría en falso aun teniendo el pliego ya analizado. Se corrige
+        # explícitamente aquí, documentando el motivo.
+        doc = rev["documentos_obtenidos_manualmente"]
+        if doc.get("pcap"):
+            dossier["pcap"] = (dossier.get("pcap") or []) + ["(obtenido manualmente, ver nota del pliego)"]
+        if doc.get("ppt"):
+            dossier["ppt"] = (dossier.get("ppt") or []) + ["(obtenido manualmente, ver nota del pliego)"]
+        dossier["documentos_obtenidos_manualmente_motivo"] = doc.get("motivo")
+
+    if rev and rev.get("forzar_revision"):
+        # Hallazgo manual sin señal automática de CPV/keyword (p.ej. el
+        # contenido relevante solo aparece en el PPT, no en el XML): se
+        # fuerza a que decidir_bucket() lo evalúe igual que si tuviera señal.
+        dossier["tiene_senal_ambito"] = True
+        dossier["ambito_motivos_automaticos"] = (
+            dossier.get("ambito_motivos_automaticos") or []
+        ) + ["forzado tras revisión manual del PCAP/PPT (sin señal CPV/keyword en el XML)"]
+        dossier["revisado_individualmente"] = True
 
     if rev and rev.get("correccion_importe"):
         corr = rev["correccion_importe"]
@@ -93,6 +116,15 @@ def decidir_bucket(d: dict) -> tuple[str, str]:
     tiene_senal = d.get("tiene_senal_ambito")
     importe_clase = d.get("importe_clase")
     lotes = d.get("tiene_lotes")
+
+    # Resolución final manual de un caso fronterizo por lotes (revisión
+    # post-entrega, paso 8+): anula el agrupado automático por lotes/ámbito
+    # para que un expediente ya investigado deje de depender indefinidamente
+    # de "frontera"/"pendientes". Ver src/revision_manual.py.
+    k = revision_manual.clave(d)
+    rev = revision_manual.REVISION.get(k)
+    if rev and rev.get("bucket_forzado"):
+        return rev["bucket_forzado"], f"resolución final de caso por lotes: {d.get('motivo_revision_manual')}"
 
     if not tiene_senal:
         return "excluidos", (

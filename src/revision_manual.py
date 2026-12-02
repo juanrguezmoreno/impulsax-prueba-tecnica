@@ -304,6 +304,20 @@ REVISION: dict[tuple[str, str], dict[str, object]] = {
             "importe_con_iva": 29040.0,
             "valor_estimado": 24000.0,
         },
+        "documentos_obtenidos_manualmente": {
+            "pcap": True,
+            "ppt": True,
+            "motivo": (
+                "El XML de la fuente 1044 no trae LegalDocumentReference ni "
+                "TechnicalDocumentReference para este expediente (limitación "
+                "de 'CODICE reducido' ya documentada), por lo que el indicador "
+                "automático de disponibilidad marcaría 'No' pese a que el PCAP "
+                "y el PPT SÍ existen y SÍ se analizaron (descargados con "
+                "Playwright desde la plataforma de Galicia, protegida con "
+                "reCAPTCHA v3; ver data/processed/pliegos/"
+                "1044_PcPG_2026_829652.json)."
+            ),
+        },
     },
     ("643", "1126.1026R"): {
         "ambito_confirmado": False,
@@ -325,14 +339,21 @@ REVISION: dict[tuple[str, str], dict[str, object]] = {
     },
     ("643", "2026000129/SERV/HAC"): {
         "ambito_confirmado": True,
+        "bucket_forzado": "licitaciones",
         "motivo": (
             "Mantenimiento de software explícito por nombre de producto: "
             "VIDsigner (firma electrónica biométrica) y Evalos 8 (control de "
             "presencia). Verificado en ficha oficial: Anuncio de Licitación "
             "24/11/2026 11:33:23, sin IVA 25.200,00 € (coincide exacto). Tiene "
-            "2 lotes (uno por cada aplicación) -> se separa a frontera.csv "
-            "por instrucción explícita sobre lotes, aunque ambos lotes son "
-            "claramente software."
+            "2 lotes (uno por cada aplicación). RESOLUCIÓN FINAL (revisión "
+            "post-entrega): se traslada de frontera.csv a licitaciones.csv "
+            "porque, a diferencia de otros casos fronterizos por lotes, "
+            "AMBOS lotes son mantenimiento de software (CPV 72500000 el "
+            "lote 1, CPV 72200000/72267000 el lote 2; ver pliego "
+            "643_2026000129_SERV_HAC.json) — no hay ningún lote de hardware "
+            "u otro ámbito no tecnológico que justifique mantenerlo "
+            "separado para revisión. El importe total (25.200 €, suma "
+            "exacta de los dos lotes) sigue siendo < 70.000 €."
         ),
         "verificado_oficialmente": True,
     },
@@ -368,16 +389,24 @@ REVISION: dict[tuple[str, str], dict[str, object]] = {
         "verificado_oficialmente": True,
     },
     ("643", "LIC_000014/2026"): {
-        "ambito_confirmado": None,
+        "ambito_confirmado": False,
+        "bucket_forzado": "excluidos",
         "motivo": (
             "Contrato mixto de 7 lotes: la mayoría son equipamiento informático "
             "(portátiles, sobremesa, monitores, red) y un lote incluye licencia "
             "de software Autocad LT. El objeto está dominado por hardware; el "
-            "componente de software es incidental. No se fuerza una decisión: "
-            "pendiente de criterio sobre si el componente de software basta "
-            "para incluir el conjunto. Verificado en ficha oficial: Anuncio de "
-            "Licitación 24/11/2026 15:13:09, sin IVA 15.185,56 € (coincide "
-            "exacto). Tiene 7 lotes."
+            "componente de software es incidental. RESOLUCIÓN FINAL (revisión "
+            "post-entrega, ya no se deja como pendiente indefinido): se "
+            "excluye del resultado. Motivo cuantitativo verificado en el "
+            "pliego (643_LIC_000014_2026.json): el lote de software (AutoCAD "
+            "LT) es 1.500,00 € de 15.185,56 € totales (9,9%); el 90,1% "
+            "restante son 6 lotes de hardware/accesorios sin relación con "
+            "desarrollo web, software a medida o IA. Un único lote de "
+            "licencia de software de dibujo, residual frente al objeto "
+            "mayoritariamente de hardware, no basta para considerar el "
+            "conjunto del contrato dentro del ámbito pedido. Verificado en "
+            "ficha oficial: Anuncio de Licitación 24/11/2026 15:13:09, sin "
+            "IVA 15.185,56 € (coincide exacto). Tiene 7 lotes."
         ),
         "verificado_oficialmente": True,
     },
@@ -448,6 +477,43 @@ REVISION: dict[tuple[str, str], dict[str, object]] = {
             "concreto); excluido solo por importe (1.937.180,53 € >= "
             "70.000 €), asi que no afecta al resultado."
         ),
+    },
+    # ---- hallazgo post-entrega (revision independiente del Excel) --------
+    # Sin señal automática (CPV único 79340000 = publicidad; el título usa
+    # "entorno digital", no "web"), por lo que decidir_bucket() lo habría
+    # excluido sin llegar a esta tabla. forzar_revision=True hace que
+    # clasificar.decidir_bucket lo evalúe igualmente (ver ese fichero).
+    ("1044", "2026-02"): {
+        "ambito_confirmado": True,
+        "forzar_revision": True,
+        "bucket_forzado": "licitaciones",
+        "motivo": (
+            "RESOLUCIÓN FINAL (segunda revisión independiente, 2026-12-01): "
+            "ámbito CONFIRMADO como contrato mixto de comunicación + "
+            "desarrollo web. El XML solo trae el CPV 79340000 (publicidad), "
+            "sin palabra 'web' en título/objeto, por lo que el cribado "
+            "automático no generó ninguna señal. Pero el PCAP remite "
+            "sistemáticamente a una Carátula/'Cuadro de Características' que "
+            "NO estaba referenciada en el XML ('anexos': []) ni visible en "
+            "la pestaña 'Objeto Contrato' de la ficha oficial; se localizó en "
+            "la pestaña 'Ficheros' de www.contratacion.euskadi.eus y se "
+            "descargó con Playwright. Esa Carátula (apartado A.1) declara "
+            "EXPLÍCITAMENTE 5 códigos CPV, confirmando tal cual la "
+            "afirmación original del usuario: 79340000 (publicidad, el único "
+            "que trae el XML), 79416000 (relaciones públicas), 79822500 "
+            "(diseño gráfico), 72413000 (diseño de sitios web) y 72421000 "
+            "(desarrollo de aplicaciones de Internet o intranet). Además, el "
+            "baremo oficial (apartado M) puntúa explícitamente 6 de 100 "
+            "puntos para 'Gestión del entorno web, digital y ecosistema "
+            "CRM', y el PPT (apartado 3.7) describe tareas reales de "
+            "desarrollo (nuevas páginas, nuevas funcionalidades, UX, SEO). "
+            "Se traslada de pendientes.csv a licitaciones.csv. Análisis "
+            "completo de los 4 bloques en "
+            "data/processed/pliegos/1044_2026-02.json. Fecha de publicación "
+            "(24/11/2026 12:28) e importe (42.000 € sin IVA) verificados en "
+            "la ficha oficial de Euskadi, coinciden con el XML."
+        ),
+        "verificado_oficialmente": True,
     },
 }
 
