@@ -272,3 +272,9 @@ sin ampliar la arquitectura y sin push. Resultado: **13 licitaciones**.
 - Tiempos: pipeline ~66 s (README decía ~65 s; unificado, no se re-midió).
 - No se ejecutó `src/pipeline.py`. Pendientes del usuario: grabar el vídeo y
   exportar la conversación. Fecha de cierre de 12/13 solo desde el XML.
+
+## 2026-12-02 (cont.) — Guion del vídeo eliminado
+
+Petición del usuario: eliminar `docs/guion_video.md`. Se borra el fichero y su
+referencia en el README; las menciones anteriores de esta bitácora quedan como
+registro histórico. El vídeo sigue pendiente de grabar por el usuario.

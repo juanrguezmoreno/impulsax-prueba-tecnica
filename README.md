@@ -115,7 +115,6 @@ output/
   licitaciones_24-11-2026_web_software_IA.xlsx   # el entregable
 docs/
   automatizacion.md          # propuesta de automatización diaria y escalado
-  guion_video.md             # guion del vídeo explicativo (2-4 min)
 ```
 
 ## Limitaciones declaradas (no se afirma cobertura completa sin evidencia)
