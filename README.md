@@ -1,7 +1,6 @@
 # Licitaciones del 24/11/2026 — desarrollo web, software e IA, importe < 70.000 €
 
 Prueba técnica para Forward Deployed Engineer (Impulsax). Enunciado oficial:
-https://impulsax.es/trabaja-con-nosotros/fde-licitaciones/
 
 > «Saca todas las licitaciones publicadas el 24 de noviembre de 2026 en España
 > relacionadas con desarrollo web, software e inteligencia artificial, con un

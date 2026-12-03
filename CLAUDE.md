@@ -12,8 +12,6 @@ Enunciado oficial, literal:
 > relacionadas con desarrollo web, software e inteligencia artificial, con un
 > importe inferior a 70.000 €.»
 
-Fuente: https://impulsax.es/trabaja-con-nosotros/fde-licitaciones/
-
 ### Los cuatro bloques exactos que hay que extraer de cada PCAP/PPT
 
 Literal del enunciado. **Respetar estos nombres y este agrupamiento**; no
